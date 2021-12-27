@@ -1,1 +1,1 @@
-Welcome to the SW wiki!
+**[Discord](https://discord.com/invite/9bjVggCmbF)**
