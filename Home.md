@@ -1,7 +1,7 @@
-**[Discord](https://discord.com/invite/9bjVggCmbF)**
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155758329105386/FC67A45346CEAF15C33FD7409F58D779F007F225/)
 
 Данная страница посвящена модификации Second Wind.
+**[Discord](https://discord.com/invite/9bjVggCmbF)**
 * [Непосредственно о моде](https://github.com/weyn666/SW/wiki/%D0%9E-%D0%BC%D0%BE%D0%B4%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8)
 
 **Здесь вы можете перейти к интересующей вас информацию по навигации.**
