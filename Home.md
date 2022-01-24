@@ -1,4 +1,4 @@
-![](https://steamuserimages-a.akamaihd.net/ugc/1839156659212061990/40FCB50280160220AAE4E4A8EC3B796ECE6DBE0E/)
+![](https://steamuserimages-a.akamaihd.net/ugc/1839156659212061990/40FCB50280160220AAE4E4A8EC3B796ECE6DBE0E/) 
 
 Данная страница посвящена модификации Second Wind.
 **[Discord](https://discord.com/invite/9bjVggCmbF)**
