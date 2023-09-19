@@ -1,2 +1,2 @@
-Welcome to Breaking Point Wiki!
+Welcome to Second Wind Wiki
 [](https://i.imgur.com/ZwNcvxK.png)
