@@ -1,2 +1,2 @@
-![](https://i.imgur.com/wwrlelw.png)
+![](https://i.imgur.com/ZwNcvxK.png)
 Second Wind Mod Wiki-page
