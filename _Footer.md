@@ -1,1 +1,1 @@
-# Welcome to Second Wind Wiki-page
+Welcome to Second Wind Wiki-page
