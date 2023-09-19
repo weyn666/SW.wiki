@@ -1,1 +1,0 @@
-Welcome to Second Wind Wiki-page
