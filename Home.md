@@ -1,3 +1,3 @@
-### Welcome to Second Wind Wiki Page
+### Second Wind Wiki
 
 ![](https://i.imgur.com/uWbx3uE.png)
