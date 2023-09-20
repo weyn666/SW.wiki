@@ -50,7 +50,7 @@ The box with the smallest capacity can be burned with matches.
 * Box of Nails **x2**
 * Small Wooden Pallet **x2**
 
-Example how the Military Crate looks (on the screenshot its Ranger crate):[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554730534/8031AA4463884DF17BA135E18F7CD2AC72A47EF9)
+Example how the Military Crate looks (on the screenshot its Ranger crate):[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554730534/8031AA4463884DF17BA135E18F7CD2AC72A47EF9/)
 
 ## **Military Cache**
 The largest storage capacity among the outside stashes, covered by the mesh net. It can be set on fire with matches.
@@ -62,7 +62,7 @@ The largest storage capacity among the outside stashes, covered by the mesh net.
 * Small Wooden Pallet **x4**
 * Netting Material **x2**
 
-Example how the Military Cache looks (on the screenshot its Ranger cache):[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554744213/ADE815AB31C064D9FDC8A7641C851D483BC97BC9)
+Example how the Military Cache looks (on the screenshot its Ranger cache):[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554744213/ADE815AB31C064D9FDC8A7641C851D483BC97BC9/)
 
 ## **Iron Safe**
 The medium storage capacity among all possible outside storages, it has password protection and can only be destroyed by an explosion. The safe can also be installed inside your house, unlike other indoor storages, the safe will can be not destroyed after a successful raid on your house (random). It will remain inside even when the haven will be unlocked.
