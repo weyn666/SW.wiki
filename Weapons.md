@@ -4,7 +4,7 @@
 | ![](https://i.imgur.com/qhHBCY8.png) | [Melee](https://github.com/weyn666/SW/wiki/Weapons#melee) |
 | ![](https://i.imgur.com/otklSPa.png) | [Pistols](https://github.com/weyn666/SW/wiki/Weapons#pistols) |
 | ![](https://i.imgur.com/r0HGUA7.png) | [SMG](https://github.com/weyn666/SW/wiki/Weapons#smgs) |
-| ![](https://i.imgur.com/BYjggZ9.png) | [Shotguns]() |
+| ![](https://i.imgur.com/BYjggZ9.png) | [Shotguns](https://github.com/weyn666/SW/wiki/Weapons#shotguns) |
 | ![](https://i.imgur.com/Gaz1yyF.png) | [WW2/Civilian Rifles]() |
 | ![](https://i.imgur.com/ZurYHeE.png) | [Assault Rifles]() |
 | ![](https://i.imgur.com/IWh5fOq.png) | [Machineguns]() |
