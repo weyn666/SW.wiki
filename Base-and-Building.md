@@ -17,7 +17,7 @@ You can have only one haven and you can lock it using the "**Blueprint Haven Loc
 * **Gun Cabinet**
 * **Iron Safe**
 
-_Scavengers build more capacious boxes, caches, or storage units of any type._
+_Scavengers build more capacious crates, caches or storage units of any type._
 
 _After you've finished looting all the necessary items do double-click on the blueprint and place your crate somewhere in a good spot._
 
