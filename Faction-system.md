@@ -1,13 +1,13 @@
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156659212061990/40FCB50280160220AAE4E4A8EC3B796ECE6DBE0E/)
 **Second Wind mod has four factions and seven classes.**
 
-* The first faction consists of [Rangers](https://i.imgur.com/sUwJvVF.jpg), [Nomads](https://i.imgur.com/f4tjf17.jpg) и [Survivalists](https://i.imgur.com/aP8xDSE.jpg), representing the "light side," "heroes," and "friendlies".
+* The first faction consists of [Rangers](https://github.com/weyn666/SW/wiki/Faction-system#-ranger), [Nomads](https://github.com/weyn666/SW/wiki/Faction-system#-nomad) and [Survivalists](https://github.com/weyn666/SW/wiki/Faction-system#-survivalist), representing the "light side," "heroes," and "friendlies".
 
-* The second faction includes an anarchic alliance by [Outlaws](https://i.imgur.com/gCROvz8.jpg) and [Scavengers](https://i.imgur.com/yZ8VOgV.jpg).
+* The second faction includes an anarchic alliance by [Outlaws](https://github.com/weyn666/SW/wiki/Faction-system#-outlaw) and [Scavengers](https://github.com/weyn666/SW/wiki/Faction-system#-scavenger).
 
-* The third faction is [Hunters](https://i.imgur.com/wwHZSKU.jpg), psychopaths, former military, and simply cold-blooded "the lawless murderers" of this world.
+* The third faction is [Hunters](https://github.com/weyn666/SW/wiki/Faction-system#-hunter), psychopaths, former military, and simply cold-blooded "the lawless murderers" of this world.
 
-* The fourth faction is represented by the [Undead](https://i.imgur.com/FKu8gcq.jpg), the undead are indeed a separate class that you can play as, with their unique abilities and opportunities.
+* The fourth faction is represented by the [Undead](https://github.com/weyn666/SW/wiki/Faction-system#-undead), the undead are indeed a separate class that you can play as, with their unique abilities and opportunities.
 
 
 **The progression for each class based on levels is as follows:**:
