@@ -20,7 +20,7 @@
 ## Throwable
 | Name | UI | Rarity | Radius | Effect |
 | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |
+|  | ![]() |  |  |  |
 
 ***
 
@@ -111,7 +111,6 @@
 ## Assault Rifles
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  | ![]() |  |  |  |  |  |  |
 | AKS-74U | ![](https://i.imgur.com/ltnUQM4.png) | Common | 5.45x39 | Low | PBS Suppressor | High | Low precision, -11% muzzle velocity |
 | AK-74 | ![](https://i.imgur.com/z5RMBHA.png) | Common | 5.45x39 | Low | PBS Suppressor, PSO Scopes | High | Low precision |
 | AK-107 | ![](https://i.imgur.com/MuL7x7M.png) | Common | 5.45x39 | Low | PBS Suppressor, Modern Scopes, Rifle Ghillie | Very High | Strong weapon control, Medium precision, +2% muzzle velocity |
@@ -135,6 +134,9 @@
 | M4 300 Masterkey | ![](https://i.imgur.com/aGVpyzY.png) | Rare | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes | High | - |
 | Sig Sauer MCX | ![](https://i.imgur.com/tuTZCEd.png) | Rare | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | - |
 | MX Carbine | ![](https://i.imgur.com/1Ho62nB.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Strong weapon control, -2% muzzle velocity |
+| MX Rifle | ![](https://i.imgur.com/VYnUkCb.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
+| MX SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/a/a4/Arma3-render-mxblack.png/revision/latest/scale-to-width-down/250?cb=20191019041539) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
+| MX GL Rifle | ![](https://i.imgur.com/qqCV8g5.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Fine weapon control |
 | ArmaLite AR-10 | ![](https://i.imgur.com/KvWldqH.png) | Common | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | Medium precision, +6% muzzle velocity |
 | FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | Common | 7.62x51 | High | Multicaliber Suppressor, Bipod | Very High | - |
 
@@ -144,17 +146,23 @@
 ## Machineguns
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  | ![]() |  |  |  |  |  |  |
+| M249 SAW | ![](https://i.imgur.com/b5dZSmK.png) | Rare | 5.56x45 | Medium | MG Suppressor, Most Modern Scopes, Bipod, Foregrip, Flashlight | Very High | Fine weapon control |
+| MX LMG | ![](https://i.imgur.com/zPoUlN7.png) | Rare | 6.5 | Medium | MG Suppressor, Most Modern Scopes, Bipod | High | Fine weapon control |
+| KAC Stoner96 | ![](https://static.wikia.nocookie.net/armedassault/images/0/0b/Arma3-render-mk200black.png/revision/latest/scale-to-width-down/250?cb=20190927132946) | Rare | 6.5 | Medium | MG Suppressor, Most Modern Scopes, Bipod | High | Fine weapon control |
+| Mk48 Mod 1 | ![](https://i.imgur.com/ZjOiMDO.png) | Rare | 7.62x51 | High | MG Suppressor, Most Modern Scopes, Bipod | Very High | - |
+| Negev NG7 LMG | ![](https://i.imgur.com/N2LEbQX.png) | Rare | 7.62x51 | High | MG Suppressor, Most Modern Scopes, Bipod | High | - |
+| M240 MMG | ![](https://i.imgur.com/ilwyVy1.png) | Very Rare | 7.62x51 | High | MG Suppressor, Most Modern Scopes, Bipod | High | +5% muzzle velocity |
 
 ***
 
 ## Enhanced Battle Rifles
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  | ![]() |  |  |  |  |  |  |
-| MX Rifle | ![](https://i.imgur.com/VYnUkCb.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
-| MX SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/a/a4/Arma3-render-mxblack.png/revision/latest/scale-to-width-down/250?cb=20191019041539) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
-| MX GL Rifle | ![](https://i.imgur.com/qqCV8g5.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Fine weapon control |
+| FNFAL MOD1 | ![](https://i.imgur.com/QQKuudw.png) | Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision |
+| Mk14 EBR | ![](https://i.imgur.com/FFiOJY9.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium+ precision |
+| HK417 EBR/SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/8/8b/Arma3-render-spar17khaki.png/revision/latest/scale-to-width-down/300?cb=20191006092802) | Very Rare | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium+ precision |
+| FN-SCAR Heavy | ![](https://i.imgur.com/qY2m262.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | High | Medium+ precision, +5% muzzle velocity |
+| AR-10 SPR MOD | ![](https://i.imgur.com/5rgJfGj.png) | Very Rare | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision |
 
 ***
 
@@ -168,7 +176,6 @@
 ## Sniper Rifles
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  | ![]() |  |  |  |  |  |  |
 | Remington Grendel | ![](https://i.imgur.com/nBBmFvY.png) | Rare | 6.5 | Low | Modern Scopes, Bipod, Rifle Ghillie | Low | Integrated Suppressor, A-class precision, Strong weapon control, +12% muzzle velocity |
 | Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | Common | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +6% muzzle velocity |
 | DVL-10 Saboteur | ![](https://i.imgur.com/WExh3P0.png) | Rare | 7.62x51 | Low | Modern Scopes, Bipod | Low | Integrated Suppressor, Medium precision, Increased weapon stability |
