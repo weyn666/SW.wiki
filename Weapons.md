@@ -146,7 +146,7 @@
 | M24A1 | ![](https://i.imgur.com/K34U7Gz.png) | Rare | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +12% muzzle velocity |
 | CZ-750 | ![](https://i.imgur.com/lxkHctY.png) | Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Very high precision, +8% muzzle velocity |
 | USMC M40A5 | ![](https://i.imgur.com/UZQPOsV.png) | Rare | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +14% muzzle velocity |
-| M24A2 SpecOps | ![](https://i.imgur.com/1OzAkOn.png) | Very Rare | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
+| M24A2 SpecOps | ![](https://i.imgur.com/1OzAkOn.png) | Rare | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
 | Barrett MRAD MC | ![](https://i.imgur.com/NE8HgYi.png) | Very Rare | 7.62x51, .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Multicaliber Support, Extreme precision, +7% muzzle velocity |
 | Haenel RS-9 | ![](https://i.imgur.com/Gkf3IPo.png) | Special | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration, +8% muzzle velocity |
 | Artic Warfare Super Magnum | ![](https://i.imgur.com/meMexLs.png) | Special | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
