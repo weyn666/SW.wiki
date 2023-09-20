@@ -73,8 +73,8 @@
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Lupara DB (Secondary) |![](https://i.imgur.com/7hGgBvh.png) | Common | .12 Gauge | High | No Attachment Support | Medium |
-| Remington 870 |![](https://i.imgur.com/Lro5pqG.png) | Common | .12 Gauge | High | No Attachment Support | Low |
-| M4 Benelli Super 90 |![](https://i.imgur.com/e8hyMn5.png) | Common | .12 Gauge | High | CQ Collimators | Medium |
+| Remington 870 |![](https://i.imgur.com/qRkrEvW.png) | Common | .12 Gauge | High | No Attachment Support | Low |
+| M4 Benelli Super 90 |![](https://i.imgur.com/5ZgaSGU.png) | Common | .12 Gauge | High | CQ Collimators | Medium |
 | AA-12 |![](https://i.imgur.com/pwmriH9.png) | Rare | .12 Gauge | High | No Attachment Support | Very High |
 
 ***
