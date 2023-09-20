@@ -74,3 +74,45 @@
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |  |  |  |  |  |  |  |
+
+***
+
+## Assault Rifles
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |
+
+***
+
+## Machineguns
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |
+
+***
+
+## Enhanced Battle Rifles
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |
+
+***
+
+## Marksman Rifles
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |
+
+***
+
+## Sniper Rifles
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |
+
+***
+
+## Throwable
+| Name | UI | Rarity | Radius |
+| :---: | :---: | :---: | :---: |
+|  |  |  |  |
