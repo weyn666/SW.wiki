@@ -20,7 +20,7 @@
 | Name | Rarity | Ammunition | Recoil | Attachments |
 | :---: | :---: | :---: | :---: | :---: |
 | Beretta M9 ![](https://i.imgur.com/6F9Aa50.png) | Common | 9x19mm | Low | 9mm Suppressors | 
-| Beretta M9Tac ![](https://i.imgur.com/G4qAP75.png)  | Rare | 9x19mm | Low(Medium in FullAuto) | 9mm Suppressors, Pistol Flashlights | 
+| Beretta M9Tac ![](https://i.imgur.com/G4qAP75.png)  | Rare | 9x19mm | Low(Medium in FullAuto) | 9mm Suppressors, Pistol Flashlight | 
 | Chiappa Rhino 44 ![](https://i.imgur.com/AnDiY9E.png) | Common | .44Magnum | High | Yorris, MRD Scopes | 
 | Colt 1911 Modern ![](https://i.imgur.com/Fgstp2p.png)  | Rare | .45ACP | Medium | .45 Suppressors | 
 | Custom 1911 TranQ ![](https://i.imgur.com/GudYaex.png) | Faction Specific | .45ACP & .45TranQ |  Low | .45 Suppressors | 
