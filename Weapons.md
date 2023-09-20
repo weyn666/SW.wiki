@@ -1,6 +1,7 @@
 # Navigation:
 | Type | Name |
 | :---: | :---: | 
+| ![](https://i.imgur.com/Jkcged2.png) ![](https://i.imgur.com/mUXlwfq.png) ![](https://i.imgur.com/bA4lxpE.png) | [Throwable](https://github.com/weyn666/SW/wiki/Weapons#throwable) |
 | ![](https://i.imgur.com/qhHBCY8.png) | [Melee](https://github.com/weyn666/SW/wiki/Weapons#melee) |
 | ![](https://i.imgur.com/otklSPa.png) | [Pistols](https://github.com/weyn666/SW/wiki/Weapons#pistols) |
 | ![](https://i.imgur.com/r0HGUA7.png) | [SMG](https://github.com/weyn666/SW/wiki/Weapons#smgs) |
@@ -11,7 +12,13 @@
 | ![](https://i.imgur.com/MtVyxk8.png) | [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
 | ![](https://i.imgur.com/MtVyxk8.png) | [Marksman Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
 | ![](https://i.imgur.com/VTMbw1a.png) | [Sniper Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
-| ![](https://i.imgur.com/Jkcged2.png) ![](https://i.imgur.com/mUXlwfq.png) ![](https://i.imgur.com/bA4lxpE.png) | [Throwable](https://github.com/weyn666/SW/wiki/Weapons#throwable) |
+
+***
+
+## Throwable
+| Name | UI | Rarity | Radius |
+| :---: | :---: | :---: | :---: |
+|  |  |  |  |
 
 ***
 
@@ -108,10 +115,3 @@
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |  |  |  |  |  |  |  |
-
-***
-
-## Throwable
-| Name | UI | Rarity | Radius |
-| :---: | :---: | :---: | :---: |
-|  |  |  |  |
