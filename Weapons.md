@@ -91,6 +91,7 @@
 | Springfield M1903 | ![](https://i.imgur.com/TEiPeFn.png) | Common | .30-06 | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | High precision |
 | M1 Garand | ![](https://i.imgur.com/uwPndE5.png) | Common | .30-06 | Medium | ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | High | - |
 | SVT-40 | ![](https://i.imgur.com/PaeyFOi.png) | Rare | 7.62x54 | Medium | PSO Scopes, Bipod, Rifle Ghillie | High | - |
+| M1918 BAR | ![](https://i.imgur.com/gJyLJwI.png) | Rare | .30-06 | High | ZeissZF42, Weaver4K, Unertl8x, Unertl32x Scopes, Rifle Ghillie | High | - |
 | PSE TAC Crossbow | ![](https://i.imgur.com/VvQT2gm.png) | Common | Various Bolts | Low | Most Modern Scopes | Low | - |
 | PSE TAC Elite Crossbow Digital Camo | ![](https://i.imgur.com/VvQT2gm.png) | Common | Various Bolts | Low | Most Modern Scopes | Low | +8% bolt velocity |
 | CZ-452 Varmint | ![](https://i.imgur.com/EJYwc0D.png) | Very Common | .22LRR | Low | .22 Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | High precision, +9% muzzle velocity |
@@ -110,33 +111,39 @@
 ## Assault Rifles
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |  |
+|  | ![]() |  |  |  |  |  |  |
 
 ***
 
 ## Machineguns
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |  |
+|  | ![]() |  |  |  |  |  |  |
 
 ***
 
 ## Enhanced Battle Rifles
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |  |
+|  | ![]() |  |  |  |  |  |  |
 
 ***
 
 ## Marksman Rifles
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |  |
+|  | ![]() |  |  |  |  |  |  |
 
 ***
 
 ## Sniper Rifles
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |  |
-| Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | Common | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low |  |
+|  | ![]() |  |  |  |  |  |  |
+| Remington Grendel | ![](https://i.imgur.com/nBBmFvY.png) | Rare | 6.5 | Low | Modern Scopes, Bipod, Rifle Ghillie | Low | Integrated Suppressor, A-class precision, Strong weapon control, +12% muzzle velocity |
+| Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | Common | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +6% muzzle velocity |
+| M24A1 | ![](https://i.imgur.com/K34U7Gz.png) | Rare | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +12% muzzle velocity |
+| USMC M40A5 | ![](https://i.imgur.com/UZQPOsV.png) | Rare | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +14% muzzle velocity |
+| M24A2 SpecOps | ![](https://i.imgur.com/1OzAkOn.png) | Very Rare | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
+| Barrett MRAD MC | ![](https://i.imgur.com/NE8HgYi.png) | Very Rare | 7.62x51, .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Multicaliber Support, Extreme precision, +7% muzzle velocity | 
+
