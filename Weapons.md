@@ -138,4 +138,4 @@
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |  |  |  |  |  |  |  |
-| Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | Rare | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low |
+| Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | Common | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low |
