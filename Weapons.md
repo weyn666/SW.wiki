@@ -44,3 +44,10 @@
 | Chiappa Rhino 44 |![](https://i.imgur.com/AnDiY9E.png) | Common- | .44Magnum | High | Yorris, MRD Scopes | 
 | Smith&Wesson .45 |![](https://i.imgur.com/LBJo4lS.png) | Common- | .45ACP Rounds | Low | No Attachment Support | 
 | Smith&Wesson .500 |![](https://i.imgur.com/Mq5N9oM.png) | Rare- | .500Magnum | High | M8 Pistol Scope | 
+
+### SMG's
+| Name | UI | Rarity | Ammunition | Recoil | Attachments |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| MP5 |![](https://i.imgur.com/1UuJ3K6.png) | Common | 9x19mm | Low | 9mm Suppressors, CQB Collimators |
+| Kriss Vector |![](#) | Common | .45ACP | Low | .45 Suppressors, CQB Collimators |
+| FN P90 |![](#) | Common | 5.7x28mm | Low | CQB Collimators |
