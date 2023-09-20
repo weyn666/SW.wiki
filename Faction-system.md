@@ -66,7 +66,7 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 * Killing other Rangers or allied classes.
 * Destroying stashes belonging to other Rangers or allied classes.
 * Shooting at dogs, whether they belong to you, other Rangers, or allied classes.
-* Tie or tranquilizing other Rangers or allied classes, especially allowing them to die in this state.
+* Tie or tranquilizing other Rangers or allied classes especially allowing them to die in this state.
 
 ***
 
@@ -100,7 +100,7 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 * Shooting at dogs, whether they belong to you, other Nomads, or allied classes.
 * Killing your own dog.
 * Allowing your dog to die.
-* Tie or tranquilizing other Nomads or allied classes, especially allowing them to die in this state.
+* Tie or tranquilizing other Nomads or allied classes especially allowing them to die in this state.
 
 ***
 
@@ -131,7 +131,7 @@ _In terms of gameplay: the Survivalist class is more oriented toward PvE compare
 * Killing other Survivalists or allied classes.
 * Destroying stashes belonging to other Survivalists or allied classes.
 * Shooting at dogs, whether they belong to you, other Survivalists, or allied classes.
-* Tie or tranquilizing other Survivalists or allied classes, especially allowing them to die in this state.
+* Tie or tranquilizing other Survivalists or allied classes especially allowing them to die in this state.
 * Dying by any reason, death results in significant penalties, so it's essential to avoid this.
 
 ***
@@ -151,66 +151,68 @@ The faction includes classes such as:
 
 **The Outlaws** - are post-apocalyptic anarchists trying to build their new world based on their own vision. They are bandits, raiders who prefer to engage in battles for influence and are loyal only to their ideology. They specialize in explosives, of various scales and methods. They have a fragile alliance with the Scavengers. They always have a grenade without a pin specially for you so do not trust them. They often work in groups.
 
-_In terms of gameplay: the Outlaws are a PVP class in their faction. If you want to actively create combat situations and fight, raid and use not only firearms but also explosives, this is class for you. Shooting other Outlaws has fewer consequences due to the anarchic nature of the faction, but I don't recommend using this as a way to resolve disputes, as it can still lead to you becoming a traitor. At higher levels, they have explosive vests and grenades, as well as custom backpacks. This class has a passive skill that reduces weapon recoil more and more with each level. 
+_In terms of gameplay: the Outlaws are a PVP class in their faction. If you want to actively create combat situations and fight, raid and use not only firearms but also explosives, this is class for you. Shooting other Outlaws has fewer consequences due to the anarchic nature of the faction, but I don't recommend using this as a way to resolve disputes, as it can still lead to you becoming a traitor. At higher levels, they have explosive vests and grenades, as well as custom backpacks. This class has a passive skill that reduces weapon recoil more and more with each level. IED drone perk is insane. 
 The Outlaw class is quite effective, especially in the early stages of the game._
 
 **Progress**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746364093/0B6FF05CF2F156BB494BE8AF65346A4185B6BB41/)
-* Оказывать самую разную помощь союзникам. Кормить, медицинская помощь.
-* Убивать вражеские классы, предателей, это пожалуй основной источник заработка очков.
-* Захватывать точки Стронгхолдов и продолжать их удерживать.
-* Разрушать тайники, транспорт любого класса.
-* Атаковать и убивать собак вражеских классов.
+* Provide various types of assistance to allies, such as providing food and offering medical aid, perform operations.
+* Kill enemy classes and traitors, as this is a primary source of earning points.
+* Capture Region points and holding them.
+* Destroy enemy class stashes and vehicles.
+* Kill enemy dogs.
+* Kill zombies and clear areas.
 
-**Чего не стоит делать? Регресс**
+**Regression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746367029/1DA1212376694E93C54FA01A36E53973C4E5BAB2/)
-* Оказывать помощь своим врагам. (Предатели вашего, союзнического класса в плане оказания помощи не являются врагами)
-* Любое взаимодействие, кооперация с вражескими классами, совместное передвижение в транспорте с ними.
-* Нанесение ранений Аутлоу, Скавенджерам.
-* Убийство других Аутлоу, Скавенджеров.
-* Стрельба по собакам Аутлоу, Скавенджеров.
-* Связывать, транквилизировать других Аутлоу, Скавенджеров, а темболее дать им погибнуть в этом состоянии.
-* Класть гранаты без чеки в рюкзаки союзников.
+* Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
+* Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
+* Injured Outlaws or Scavengers.
+* Killing other Outlaws or Scavengers.
+* Destroying stashes belonging to other Outlaws or Scavengers.
+* Shooting at dogs, whether they belong to you, other Outlaws or Scavengers.
+* Tie or tranquilizing other Outlaws or Scavengers especially allowing them to die in this state.
 
 ***
 
 ### 🠖 Scavenger
 ![](https://cdn.discordapp.com/attachments/879064505076838450/975483996228165632/SW2_Scavenger.png)
 
-**Скавенджер** - падальщики, мусорщики, собиратели. Ради добычи готовы на многое, настолько, что даже не брезгуют копаться в трупах, им без разницы где искать, главное результат. Их не волнует ничего и никто либо кроме добытого, имеют прикрытие со стороны Аутлоу что позволяет им более углубленно заниматься своими делами. Предпочитают разграбить и своровать без прямого контакта с другими классами. Имеют хрупкий союз с Аутлоу, благодаря котором они реализовывают свои делишки.
+**The Scavengers** - are looters, and opportunists. They are willing to do whatever it takes to obtain valuable items, even if it means rummaging through corpses. They don't care about where they search, the end result is all that matters to them. They are unconcerned about anyone or anything except what they have acquired. They have a cover provided by the Outlaws, allowing them to conduct their activities more extensively. Scavengers prefer looting and pilfering without direct contact with other classes. They have a fragile alliance with the Outlaws, which enables them to carry out their dirty activities.
 
-_Геймплейно: Данный класс подойдет тем, кто любит заниматься бесчисленным собирательством и не разбрасываться доброжелательностью, собирательство является основным путем прокачки, у этого класса есть все для этого, он имеет самые большие рюкзаки в моде, начиная с третьего уровня. Это достаточно подлый класс, не стоит думать что это какое-то подобие пацифистического Сурвивалиста, Скавенджер вполне может нанести вам ущерб и забрать ваш лут, чего стоит один лишь молотов от него. Вместительные рюкзаки скрываются под его перьевым гилли камуфляжем, что позволяет быть более скрытным и не показывать свой "ящик" на спине. Скавенджеры строят самые большие по вместительности ящики._
+_In terms of gameplay: this class is suitable for those who enjoy looting and aren't inclined to be overly friendly. Looting is the primary means of leveling up and this class is well-equipped for it. They have good backpacks for this starting from the third level. However, it's important to note that this class can be quite devious and you shouldn't think of them as a pacifistic Survivalists. Scavengers can inflict harm and take your loot. They have and use items like Molotov cocktails, Poison grenades. Their capacious backpacks are concealed under their feathered ghillie camouflage what allowing them to remain more covert and not reveal their "crate" on their back. Scavengers build the largest capacity stashes._
 
-**Как прокачать? Прогресс**
+**Progression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746374384/0469376402B5539F8C94D09AE763B169AAFCF2E0/)
-* Оказывать самую разную помощь союзникам. Кормить, медицинская помощь.
-* Лутать ящики, сумки, мешки, за одно лутание вы получаете определенное количество очков.
-* Лутать трупы. Проведите "захоронение" трупа и получите свои очки.
-* Убивать вражеские классы, предателей.
-* Захватывать точки Стронгхолдов и продолжать их удерживать.
-* Разрушать тайники, транспорт любого класса.
-* Атаковать и убивать собак вражеских классов.
+* Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
+* Looting. Loot everything what spawn on the map like boxes, bags.
+* Scavenging corpses by "Loot Remains" action to earn points.
+* Killing enemy classes and traitors.
+* Capture Region points and holding them.
+* Destroying stashes and vehicles of any class.
+* Kill enemy dogs.
+* Kill zombies and clear areas.
 
-**Чего не стоит делать? Регресс**
+**Regression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746377066/E0D82A77A2402AC7B32A120BB0A0744101417C7B/)
-* Умирать от игроков. Вы будете получать минус очков за смерть, с каждым уровнем минус увеличивается.
-* Оказывать помощь своим врагам. (Предатели вашего, союзнического класса в плане оказания помощи не являются врагами)
-* Любое взаимодействие, кооперация с вражескими классами, совместное передвижение в транспорте с ними.
-* Нанесение ранений Скавенджерам, Аутлоу.
-* Убийство других Скавенджеров, Аутлоу.
-* Стрельба по собакам Скавенджеров, Аутлоу.
-* Связывать, транквилизировать других Скавенджеров, Аутлоу, а тем более дать им погибнуть в этом состоянии.
+* Dying from players. You will receive minus of points for death, and the amount of minus increase with each level.
+* Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
+* Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
+* Injure Scavengers and Outlaws.
+* Killing other Scavengers and Outlaws.
+* Shooting at dogs, whether they belong to you, other Scavengers or Outlaws.
+* Tie or tranquilizing other Scavengers or Outlaws especially allowing them to die in this state.
 
 ***
 
-## Сталкер
+## Stalker
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746443794/50EFCC79C375039CC10B277952C03A6FFE5C818C/)
 
-Сторону сталкеров представляет один единственный класс:
+The Stalkers are represented by a single class:
 * Hunter
 
 ***
@@ -218,62 +220,59 @@ _Геймплейно: Данный класс подойдет тем, кто �
 ### 🠖 Hunter
 ![](https://cdn.discordapp.com/attachments/879064505076838450/975484033251303475/SW2_Hunter.png)
 
-**Хантеры** - своеобразные сталкеры, головорезы, психопаты и бывшие военные.
-Это "законные" убийцы в этом апокалиптическом мире. Их не волнует что вы чувствуете и думаете о них, их вообщем не волнует ничего кроме принесения страданий. Они живут ради убийств и зверств, за редким случаем Хантеров можно увидеть в группе из-за их беспощадного отношения к классам, даже по отношению к собственному. У них нет ценностей и идеи. Зачастую разделают вас заживо ради очков. Имеют увеличенную скорость перемещения. 
-Обладают превосходным хладнокровием, что позволяет им скрывать их сердцебиение от себе подобных, дабы не быть обнаруженным.[ПЛАНИРУЕМОЕ ДОПОЛНЕНИЕ]
+**The Hunters** - free for all class. Known for their ruthless and psychopathic tendencies. These biggest killers in the apocalyptic world are indifferent to how others feel or think about them and they are driven solely by the desire for violence and bloodshed. It's a rare moment to find Hunters in a group due to their merciless attitude toward all classes, even to other Hunters. They have no values or ideals. Hunters have increased movement speed and higher regeneration when consuming human meat. Additionally, they can hear the heartbeat of other players within a certain radius while under the influence of consuming human meat.
 
-_Геймплейно: Это буквально головорез, охотник, псих в одном флаконе. Самый чокнутый ПВП класс, вы стреляете во всех и все стреляют в вас. Данный класс рассчитан на опытных ПВП игроков, он требует большой внимательности потому что враги у вас повсюду, у вас нет союзников. Вы обладаете достаточно неплохой скоростью передвижения на старших уровнях и хорошей вместительностью ваших карманов. Можно обезвредить жертву с помощью метательного транквил шприца и хорошенько поживиться поинтами за счет разделки, но осторожнее, соблазн такой наживи может быть череват последствиями в виде пули от союзников вашей жертвы. Кстати, вы получаете минусы за смерть, начиная с первого уровня._
+_In terms of gameplay: this class is a literal headhunter, psychopath, and hunter all in one. It's best choice for FFA PvP playstyle, Hunter is the class where you're killing everyone and everyone want to kill you. This class is designed for experienced PvP players and requires great attention because enemies are everywhere, and you have no allies at least if you play solo. You have a pretty good movement speed at higher levels and excellent clothing capacity. You can tranq your victim with a throwable tranquilizer syringe and earn points for gutting. However be cautious because the temptation of such easy way can lead to consequences in the form of bullet rain from your target's allies :). Btw you start getting minus points for death starting from the first level._
 
-**Как прокачать? Прогресс**
+**Progression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746364093/0B6FF05CF2F156BB494BE8AF65346A4185B6BB41/)
-* Убивайте всех.
-* Разделывайте всех заживо предварительно обезвредив.
-* Разрушать точки Стронгхолдов.
-* Уничтожать тайники, транспорт.
-* Атаковать, убивать собак любого класса.
+* Kill them all.
+* Gut everyone after tranqing or tying them up.
+* Destroy Regions by fuel can and matchboxes.
+* Destroy any stashes, vehicles.
+* Kill player dogs.
+* Kill zombies and clear areas.
 
-**Чего не стоит делать? Регресс**
+**Regression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746367029/1DA1212376694E93C54FA01A36E53973C4E5BAB2/)
-* Оказывать помощь своим врагам.
-* Любое взаимодействие, кооперация с вражескими классами, совместное передвижение в транспорте с ними.
-* Умирать от игроков. Вы будете получать за это минус в зависимости от вашего уровня.
+* Providing assistance to enemies.
+* Any interaction, cooperation with enemy classes, ride together in the same vehicle with them.
+* Dying from other players.
 
 ***
 
-## Зомби
+## Zombies
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746447089/09AEC8A9DD9FF6C31B580776922E6D1DB351F518/)
 
-Зомби, нежить, помимо искусственного интеллекта эту сторону представляет игровой класс:
+Zombies, undeads, in addition to AI this side represents the game class:
 * Undead
 
 ### 🠖 Undead
 ![](https://cdn.discordapp.com/attachments/879064505076838450/975484063303467050/SW2_Undead.png)
 
-**Андед** - представители нежити, созывающие целые орды чтоб обернуть всех выживших в свои ряды. Зомби класс, достаточно сильные, имеющие как недостатки так и свои интересные возможности.
+**The Undeads** - representatives of the undead, gathering entire hordes to turn all survivors into zombies. A zombie class, quite powerful and for sure have own drawbacks but also have interesting abilities.
 
-_Геймплейно: Класс зомби, в котором вы можете развлекаться против игроков самыми различными методами, от попыток перекинуть на них машину, до натравливания на них орд зомби, либо просто заставить потратить все свои патроны и в последствии полакомится уже беззащитной жертвой. Класс имеет ограничение на слоты и доступен только по завершению прокачки до четвертого уровня на одном из классов. Не думайте что вы сможете за этот класс, летать, ездить на траспорте, это предусмотрено, только пешком, только хардкор :)_
-_Так же нельзя лутаться._
+_In terms of gameplay: zombie class in which you can have fun against players in various ways from attempting to flip a car onto them to unleashing a zombie hordes on them or simply forcing them to expend all ammo and then feasting on the defenseless victim. Don't think you can fly or drive vehicles while play this class. Additionally, you cannot loot._
 
-**Как прокачать? Прогресс**
+**Progression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746399867/A1107BF9AF8267030D67CBEAE90D9CD9686D1886/)
-* Инфицируйте выживших.
-* Поедайте тела выживших.
-* Устраивайте нашествия на Стронгхолды и разрушайте их.
+* Kill players and consume the bodies of victims.
 
-**Чего не стоит делать? Регресс**
+**Regression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746400671/A5BC529EDE9596506DD460C54DAFE514F146E0D7/)
-* Умирать никого не инфецировав, убив.
+* Dying without any impact.
 
-**Перки**
+**Perks**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746401303/20BDDAD6A636798BDA590FCF77838FDD606C4B8B/)
-* Усиленные прыжки. Как вверх так и рывки вперед.
-* Созвать орду зомби.
-* Увеличенная скорость передвижения.
-* Мощная атака способная опрокинуть транспорт.
-* Ускоренная регенерация. +25% с каждым уровнем.
-* Иммунитет к любым ранениям, падениям с высоты.
+* Enhanced jumps. Both upwards and forward leaps.
+* Call a horde of zombies.
+* Increased movement speed.
+* Regeneration. With each level the regeneration rate increases.
+* Powerful attack capable of overturning vehicles.
+* Accelerated regeneration. +25% with each level.
+* Immunity to any injuries, also from damage by falling from heights.
