@@ -41,7 +41,7 @@
 ## Pistols
 | Name | UI | Rarity | Ammunition | Recoil | Attachments |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Makarov PM |![](https://i.imgur.com/ZMdxVkP.png) | Common | 9mm Makarov | Low | No Attachment Support | 
+| Makarov PM |![](https://i.imgur.com/nh7OV3u.png) | Common | 9mm Makarov | Low | No Attachment Support | 
 | Glock 17 |![](https://i.imgur.com/yc7jMpj.png) | Common | 9x19mm | Low | 9mm Suppressors | 
 | Glock 18 |![](https://i.imgur.com/2FmWFrP.png) | Rare | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors | 
 | Beretta M9 |![](https://i.imgur.com/6F9Aa50.png) | Common | 9x19mm | Low | 9mm Suppressors | 
