@@ -1,35 +1,36 @@
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156659212061990/40FCB50280160220AAE4E4A8EC3B796ECE6DBE0E/)
-**Итак, в моде присутствует четыре фракции, семь классов.**
+**Second Wind mod has four factions and seven classes.**
 
-* Первая состоит из [Ренджеров](https://github.com/weyn666/SW/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2#-ranger), [Номадов](https://github.com/weyn666/SW/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2#-nomad) и [Сурвивалистов](https://github.com/weyn666/SW/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2#-survivalist), это эдакая "светлая сторона", "герои", "френдли".
+* The first faction consists of [Rangers](https://i.imgur.com/sUwJvVF.jpg), [Nomads](https://i.imgur.com/f4tjf17.jpg) и [Survivalists](https://i.imgur.com/aP8xDSE.jpg), representing the "light side," "heroes," and "friendlies".
 
-* Вторая включает в себя анархический союз из [Аутлоу](https://github.com/weyn666/SW/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2#-outlaw) и [Скавенджеров](https://github.com/weyn666/SW/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2#-scavenger).
+* The second faction includes an anarchic alliance by [Outlaws](https://i.imgur.com/gCROvz8.jpg) and [Scavengers](https://i.imgur.com/yZ8VOgV.jpg).
 
-* Третья это [Хантеры](https://github.com/weyn666/SW/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2#-hunter), психопаты, бывшие военные и просто хладнокровные "законные убийцы" этого мира.
+* The third faction is [Hunters](https://i.imgur.com/wwHZSKU.jpg), psychopaths, former military, and simply cold-blooded "the lawless murderers" of this world.
 
-* Четвертую сторону представляет класс [Андед](https://github.com/weyn666/SW/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2#-undead), нежить, зомби. Да, это отдельный класс, за который можно играть и иметь неплохие такие возможности.
+* The fourth faction is represented by the [Undead](https://i.imgur.com/FKu8gcq.jpg), the undead are indeed a separate class that you can play as, with their unique abilities and opportunities.
 
 
-**Прогрессия каждого класса по уровням**:
-* Для получения второго уровня необходимо 1500+ очков
-* Для получения третьего уровня необходимо 5000+ очков
-* Для получения четвертого уровня необходимо 10000+ очков
+**The progression for each class based on levels is as follows:**:
+* To reach the second level, you need 1500+ points.
+* To reach the third level, you need 5000+ points.
+* To reach the fourth level, you need 10000+ points.
 
-**Это важно**:
-Если кто-то знает прежний опыт в брекинг поинте, то не по наслышке знает о том, какой плохой была реализация системы классов, которая позволяла играть совместно за разные стороны и обманывать игроков самыми различными методами.
+**Important**:
+If someone has prior experience with the Breaking Point mod, they are likely familiar with the vulnerabilities of the faction system, which allowed players to collaborate between hostile classes and deceive other players using various methods.
 
-**Что же сейчас**?
+**What about now**?
 
-Данная модификация уже учла ошибки своего предшественника и по горькому опыту базового мода были сделаны выводы, за совместную игру в смешанных группах игроки будут прилично так наказываться различными штрафами за все взаимодействия друг с другом, будучи противоположными классами. Начиная от простого кормления, медицинской помощи до штрафов за совместное перемещение в транспортных средствах. Штрафы не маленькие, советую подумать прежде чем начинать играть в смешанной группе.
-Да, наказания вполне оправданы за подобную игру, ведь такой стиль разрушает атмосферу и значимость системы классов.
+Second Wind mod has already fixed this mistakes, and based on the bitter experience of the BP mod, lessons have been learned. For cooperative play in mixed groups, players will be penalized significantly for all interactions with each other when they are opposite classes. This includes anything from simple sharing of items and medical assistance to penalties for riding in vehicles together. The penalties are not insignificant, so it's advisable to think carefully before starting to play in a mixed group.
+
+Yes, the penalties are fully justified for such gameplay because it disrupts the atmosphere and significance of the class system.
 
 ***
-# Фракции
+# Factions
 
-## Светлая сторона
+## The Alliance
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746422145/07416AF7E5B8842D1588A216C55B94CE654C960B/)
 
-В состав альянса входят такие классы как:
+The alliance includes classes such as:
 * Ranger
 * Nomad
 * Survivalist
@@ -37,67 +38,67 @@
 ***
 
 ### 🠖 Ranger
-![](https://cdn.discordapp.com/attachments/879064505076838450/975483873632878672/SW2_Ranger.png)
+![](https://i.imgur.com/sUwJvVF.jpg)
 
-**Ренджеры** - своеобразные представители закона на этом беззаконии апокалипсиса, готовые оказать помощь всем нуждающимся и наказать преступников. Это доблесть и честь.
-Эти ребята имеют эксклюзивный перк брони, так же имеют неплохой медицинский стартап, а на 3м и 4м уровнях вовсе обретают ремень с медицинским подсумком, который довольно эффективен и замещает большое количество медицины. Имеют при себе пистолеты на спауне.
+**Rangers** - a are a unique representation of law and order in this lawless apocalypse world, ready to help those in need and punish criminals. It's all about valor and honor.
+These individuals have an exclusive armor perk and also start with decent medical equipment. On the 3rd and 4th levels, they even acquire a medical belt, which is quite effective and can replace a substantial amount of medical supplies. They spawn with different pistols.
 
-_Геймплейно: Это "танк" своей стороны, класс более подходит под активный боевой стиль, но нужно быть внимательным к своим целям, если убить союзника то можно получить большой минус в прогрессии и стать предателем, потому рекомендую ознакомится с тем как выглядят ваши союзники и собственно ваш класс, от предателя до четвертого уровня._
+_In terms of gameplay, the Ranger class can be considered the "tank/fighter" of their faction. This class is more suited for an active combat style, but players need to be attentive to their targets. Accidentally killing a teammate can result in a significant progression penalty and label you as a traitor. Recommended to know the appearance of your allies and your class, from a traitor to the fourth level._
 
-**Как прокачать? Прогресс**
+**Progression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746314655/1E5CDBA7C030895190EF27404DB8FF9677915FCA/)
 
-* Оказывать самую разную помощь союзникам. Кормить, медицинская помощь.
-* Убивать вражеские классы, предателей, это пожалуй основной источник заработка очков.
-* Захватывать точки Стронгхолдов и продолжать их удерживать.
-* Разрушать тайники, транспорт вражеских классов.
-* Атаковать, убивать собак вражеских классов.
+* Provide various types of assistance to allies, such as providing food and offering medical aid, perform operations.
+* Kill enemy classes and traitors, as this is a primary source of earning points.
+* Capture Region points and holding them.
+* Destroy enemy class stashes and vehicles.
+* Kill enemy dogs.
 
-**Чего не стоит делать? Регресс**
+**Regression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746321435/11BD47543767FE82D5C99D62B3FE155461052C11/)
 
-* Оказывать помощь своим врагам. (Предатели вашего, союзнического класса в плане оказания помощи не являются врагами)
-* Любое взаимодействие, кооперация с вражескими классами, совместное передвижение в транспорте с ними.
-* Нанесение ранений Ренджерам, союзникам.
-* Убийство других Ренджеров, союзнических классов.
-* Разрушение тайников других Ренджеров, союзников.
-* Стрельба по собакам Ренджеров, союзников.
-* Связывать, транквилизировать других Ренджеров, союзников, а темболее дать им погибнуть в этом состоянии.
+* Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
+* Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
+* Inflicting injuries on Rangers or allied classes.
+* Killing other Rangers or allied classes.
+* Destroying stashes belonging to other Rangers or allied classes.
+* Shooting at Ranger or allied classes dogs.
+* Restraining or tranquilizing other Rangers or allied classes, especially allowing them to die in this state.
 
 ***
 
 ### 🠖 Nomad
-![](https://cdn.discordapp.com/attachments/879064505076838450/975483905840939008/SW2_Nomad.png)
+![](https://i.imgur.com/f4tjf17.jpg)
 
-**Номады** - это кочевники, путешественники и имеют достаточную подготовку к этому. Эти ребята не любят задерживаться на долго в одном месте, они постоянно в движении и странствии. Единственный класс который имеет собственную собаку сразу на спауне, которая кстати очень даже полезна и ее польза с каждым уровнем только увеличивается. Чем старше уровнем персонаж, тем более опытный его четырехлапый друг. При себе на спауне имеют некоторые припасы для выживания и охотничье ружье. На 3м, 4м уровнях имеют кастомный Номад Пэк с внушительной вместимостью. Единственный класс который может восстанавливать свое здоровья при отдыхе на 100%, данная возможность так же предусматривает саму скорость восстановления, она увеличивается с каждым уровнем.
+**Nomads** - are wanderers, travelers, and are well-prepared for their lifestyle. They don't like staying in one place for too long, they are constantly on the move and exploring. This is the only class that starts with own dog right from the spawn, which is very useful and becomes even more so as the character levels up. The higher the character's level, the more experienced their four-legged companion becomes. They also have some survival supplies and a hunting rifles at spawn. On the 3rd and 4th levels Nomads have a custom Nomad Allice Pack with impressive carrying capacity. The Nomad class is the only one with an ability that includes a higher speed of healing during rest, which increases with each level. At levels 3 and 4 Nomads have a passive healing perk with really good ratio, that works without the need for resting.
 
-_Геймплейно: Этот класс вмещает неплохое соотношение боевого класса и исследователя, что дополняется собакой, хороший само-хиллер и имеет один из крутых рюкзаков для спауна. Следует быть внимательным к своей собаке во время боев, если ее убьют вы можете потерять определенное количество очков._
+_In terms of gameplay: this class offers a good balance between combat capabilities and exploration, complemented by their trusty dog. They are effective at self-healing and come equipped with one of the best spawn backpacks. However, players should exercise caution and protect their dog during battles, as losing the dog can result in losing a certain number of points._
 
-**Как прокачать? Прогресс**
+**Progression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746334547/B46D4C2EED28FB7D91056498E1469897726843E4/)
-* Оказывать самую разную помощь союзникам. Кормить, медицинская помощь.
-* Следить за своей собакой. Кормить ее. (Малый, но всегда актуальный и доступный прогресс)
-* Убивать вражеские классы, предателей.
-* Захватывать точки Стронгхолдов и продолжать их удерживать.
-* Разрушать тайники, транспорт вражеских классов.
-* Атаковать и убивать собак вражеских классов.
-* Охотится и разделывать дичь.
+* Provide various types of assistance to allies, such as providing food and offering medical aid, perform operation.
+* Care for and feed your dog. (Small but always relevant and accessible action for progression)
+* Kill enemy classes and traitors.
+* Capture Region points and holding them.
+* Destroy stashes of enemy classes and their vehicles.
+* Kill enemy dogs.
+* Hunt and gut animals.
 
-**Чего не стоит делать? Регресс**
+**Regression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746337096/467BA8AD2FBB5490B8EC1AAD24DEF24CF6C4A921/)
-* Оказывать помощь своим врагам. (Предатели вашего, союзнического класса в плане оказания помощи не являются врагами)
-* Любое взаимодействие, кооперация с вражескими классами, совместное передвижение в транспорте с ними.
-* Нанесение ранений Номадам, союзникам.
-* Убийство других Номадов, союзнических классов.
-* Разрушение тайников других Номадов, союзников.
-* Стрельба по собакам, своей, других Номадов, союзников.
-* Убийство своей собаки.
-* Смерть собаки.
-* Связывать, транквилизировать других Номадов, союзников, а темболее дать им погибнуть в этом состоянии.
+Providing assistance to their enemies. (Traitors from your own allied class are not considered enemies when it comes to providing assistance.)
+Any interaction or cooperation with enemy classes, including traveling in vehicles with them.
+Inflicting injuries on Nomads or allied classes.
+Killing other Nomads or allied classes.
+Destroying stashes belonging to other Nomads or allied classes.
+Shooting at dogs, whether they belong to you, other Nomads, or allied classes.
+Killing your own dog.
+Allowing your dog to die.
+Restraining or tranquilizing other Nomads or allied classes, especially allowing them to die in this state.
 
 ***
 
