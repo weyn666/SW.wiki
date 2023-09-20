@@ -27,15 +27,14 @@
 ## Melee
 | Name | UI | Rarity | Damage |
 | :---: | :---: | :---: | :---: |
-| Club |![](https://i.imgur.com/0gpD5W5.png) | Common | High |
-| Crowbar |![](https://i.imgur.com/kpDLBXZ.png) | Common | Medium |
-| Hatchet |![](https://i.imgur.com/gsdJnEp.png) | Rare | Very High |
-| Sledgehammer | ![](https://i.imgur.com/bZytPBX.png) | Rare | High |
-| Modified Sledgehammer |![](https://i.imgur.com/bZytPBX.png) | Rare | High |
-| Katana |![](https://i.imgur.com/gjnxres.png) | Very Rare | Very High |
-| Machete |![](https://i.imgur.com/cyod2ha.png) | Very Rare | Very High |
-| Pickaxe |![](https://i.imgur.com/UrLNl37.png) | Common | High |
-| Shovel |![](https://i.imgur.com/tDPvVW2.png) | Common | Medium |
+| Club |![](https://i.imgur.com/ZN0BE7T.png) | Common | High |
+| Crowbar |![](https://i.imgur.com/P4S9SVY.png) | Common | Medium |
+| Hatchet |![](https://i.imgur.com/y0OOpOM.png) | Rare | Very High |
+| Sledgehammer | ![](https://i.imgur.com/xCVUq5D.png) | Rare | High |
+| Modified Sledgehammer |![](https://i.imgur.com/xCVUq5D.png) | Rare | High |
+| Katana |![](https://i.imgur.com/HOjJPSa.png) | Very Rare | Very High |
+| Pickaxe |![](https://i.imgur.com/d0umt7I.png) | Common | High |
+| Shovel |![](https://i.imgur.com/ulH72Pn.png) | Common | Medium |
 
 ***
 
