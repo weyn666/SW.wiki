@@ -87,4 +87,4 @@ It has good storage capacity but is more suitable for storing ammo, weapons and 
 
 Example how the Gun Cabinet looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554788440/4C8132D26E6AAE90B8122590C72A1733209193E1/)
 
-_**Inside your haven you can also install various barrels for water, fuel. A stove that can cook meat.**_
+_**You can also install various barrels for water, fuel inside your haven. A stove that can cook meat.**_
