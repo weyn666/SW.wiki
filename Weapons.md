@@ -61,27 +61,27 @@
 ***
 
 ## SMG
-| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| MP5 |![](https://i.imgur.com/nAXOcDe.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium |
-| Kriss Vector |![](https://i.imgur.com/YjZk4W8.png) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators | Very High |
-| FN P90 |![](https://i.imgur.com/ReL9jRl.png) | Rare | 5.7x28mm | Low | CQ Collimators | Very High |
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| MP5 |![](https://i.imgur.com/nAXOcDe.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium |  |
+| Kriss Vector |![](https://i.imgur.com/YjZk4W8.png) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators | Very High |  |
+| FN P90 |![](https://i.imgur.com/ReL9jRl.png) | Rare | 5.7x28mm | Low | CQ Collimators | Very High |  |
 
 ***
 
 ## Shotguns
-| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Lupara DB (Secondary) |![](https://i.imgur.com/7hGgBvh.png) | Very Common | .12 Gauge | High | No Attachment Support | Medium |
-| Remington 870 |![](https://i.imgur.com/qRkrEvW.png) | Very Common | .12 Gauge | High | No Attachment Support | Low |
-| M4 Benelli Super 90 |![](https://i.imgur.com/5ZgaSGU.png) | Common | .12 Gauge | High | CQ Collimators | Medium |
-| AA-12 |![](https://i.imgur.com/pwmriH9.png) | Rare | .12 Gauge | High | No Attachment Support | Very High |
+| Remington 870 |![](https://i.imgur.com/qRkrEvW.png) | Very Common | .12 Gauge | High | No Attachment Support | Low |  |
+| M4 Benelli Super 90 |![](https://i.imgur.com/5ZgaSGU.png) | Common | .12 Gauge | High | CQ Collimators | Medium |  |
+| AA-12 |![](https://i.imgur.com/pwmriH9.png) | Rare | .12 Gauge | High | No Attachment Support | Very High |  |
 
 ***
 
 ## WW2/Civilian Weapons
-| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Winchester 1866 | ![](https://i.imgur.com/PMaWnXQ.png) | Very Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium |
 | Winchester 1866 Collector | ![](https://i.imgur.com/YoqFi1J.png) | Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium |
 | Winchester 1886 Short | ![](https://i.imgur.com/ZBx5STH.png) | Rare | .45-70 | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium |
@@ -107,35 +107,35 @@
 ***
 
 ## Assault Rifles
-| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |  |
 
 ***
 
 ## Machineguns
-| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |  |
 
 ***
 
 ## Enhanced Battle Rifles
-| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |  |
 
 ***
 
 ## Marksman Rifles
-| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |  |
 
 ***
 
 ## Sniper Rifles
-| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |
-| Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | Common | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low |
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |  |  |  |
+| Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | Common | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low |  |
