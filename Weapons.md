@@ -1,19 +1,19 @@
 # Navigation:
-| Type | Name |
-| :---: | :---: | 
-| ![](https://i.imgur.com/Jkcged2.png) ![](https://i.imgur.com/mUXlwfq.png) ![](https://i.imgur.com/bA4lxpE.png) | [Throwable](https://github.com/weyn666/SW/wiki/Weapons#throwable) |
-| ![](https://i.imgur.com/qhHBCY8.png) | [Melee](https://github.com/weyn666/SW/wiki/Weapons#melee) |
-| ![](https://i.imgur.com/otklSPa.png) | [Pistols](https://github.com/weyn666/SW/wiki/Weapons#pistols) |
-| ![](https://i.imgur.com/r0HGUA7.png) | [SMG](https://github.com/weyn666/SW/wiki/Weapons#smgs) |
-| ![](https://i.imgur.com/BYjggZ9.png) | [Shotguns](https://github.com/weyn666/SW/wiki/Weapons#shotguns) |
-| ![](https://i.imgur.com/Gaz1yyF.png) | [WW2/Civilian Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
-| ![](https://i.imgur.com/ZurYHeE.png) | [Assault Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
-| ![](https://i.imgur.com/IWh5fOq.png) | [Machineguns](https://github.com/weyn666/SW/wiki/Weapons#machineguns) |
-| ![](https://i.imgur.com/MtVyxk8.png) | [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
-| ![](https://i.imgur.com/MtVyxk8.png) | [Marksman Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
-| ![](https://i.imgur.com/VTMbw1a.png) | [Sniper Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
-| ![](#) | [Toolbelts](#) |
-| ![](#) | [Scopes](#) |
+| Type |
+| :---: | 
+| [Throwable](https://github.com/weyn666/SW/wiki/Weapons#throwable) |
+| [Melee](https://github.com/weyn666/SW/wiki/Weapons#melee) |
+| [Pistols](https://github.com/weyn666/SW/wiki/Weapons#pistols) |
+| [SMG](https://github.com/weyn666/SW/wiki/Weapons#smgs) |
+| [Shotguns](https://github.com/weyn666/SW/wiki/Weapons#shotguns) |
+| [WW2/Civilian Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
+| [Assault Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
+| [Machineguns](https://github.com/weyn666/SW/wiki/Weapons#machineguns) |
+| [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
+| [Marksman Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
+| [Sniper Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
+| [Toolbelts](#) |
+| [Scopes](#) |
 
 ***
 
