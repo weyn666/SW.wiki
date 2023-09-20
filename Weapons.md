@@ -14,7 +14,9 @@
 | ![](https://i.imgur.com/Jkcged2.png) ![](https://i.imgur.com/mUXlwfq.png) ![](https://i.imgur.com/bA4lxpE.png)| [Explosives]() |  |
 | ![](https://i.imgur.com/SEqMaLl.png) | [Throwable]() |
 
-### Melee
+***
+
+## Melee
 | Name | UI | Rarity | Damage |
 | :---: | :---: | :---: | :---: |
 | Club |![](https://i.imgur.com/ZN0BE7T.png) | Common | High |
@@ -26,7 +28,9 @@
 | Pickaxe |![](https://i.imgur.com/d0umt7I.png) | Common | High |
 | Shovel |![](https://i.imgur.com/ulH72Pn.png) | Common | Medium |
 
-### Pistols
+***
+
+## Pistols
 | Name | UI | Rarity | Ammunition | Recoil | Attachments |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | Makarov PM |![](https://i.imgur.com/ZMdxVkP.png) | Common | 9mm Makarov | Low | No Attachment Support | 
@@ -45,9 +49,21 @@
 | Smith&Wesson .45 |![](https://i.imgur.com/LBJo4lS.png) | Common | .45ACP Rounds | Low | No Attachment Support | 
 | Smith&Wesson .500 |![](https://i.imgur.com/Mq5N9oM.png) | Rare | .500Magnum | High | M8 Pistol Scope | 
 
-### SMG
+***
+
+## SMG
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | MP5 |![](https://i.imgur.com/1UuJ3K6.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium |
 | Kriss Vector |![](#) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators | Very High |
 | FN P90 |![](#) | Rare | 5.7x28mm | Low | CQ Collimators | Very High |
+
+***
+
+## Shotguns
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Lupara DB (Secondary) |![](https://i.imgur.com/IxaaCAt.png) | Common | .12 Gauge | High | No Attachment Support | Medium |
+| Remington 870 |![](https://i.imgur.com/Lro5pqG.png) | Common | .12 Gauge | High | No Attachment Support | Low |
+| M4 Benelli Super 90 |![](https://i.imgur.com/e8hyMn5.png) | Common | .12 Gauge | High | CQ Collimators | Medium |
+| AA-12 |![](#) | Rare | .12 Gauge | High | No Attachment Support | Very High |
