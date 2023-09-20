@@ -45,7 +45,7 @@
 | Glock 17 |![](https://i.imgur.com/8P9h5pO.png) | Very Common | 9x19mm | Low | 9mm Suppressors | 
 | Glock 18 |![](https://i.imgur.com/3OLk3jw.png) | Common | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors | 
 | Beretta M9 |![](https://i.imgur.com/6F9Aa50.png) | Very Common | 9x19mm | Low | 9mm Suppressors | 
-| Sig Sauer P220 |![](https://i.imgur.com/gTw9B4R.png) | Common | 9x19mm | Low | 9mm Suppressors | 
+| Sig Sauer P220 |![](https://static.wikia.nocookie.net/armedassault/images/9/98/Arma3-render-rook40.png/revision/latest/scale-to-width-down/300?cb=20190927135415) | Common | 9x19mm | Low | 9mm Suppressors | 
 | Beretta M9Tac |![](https://i.imgur.com/iTvK5EY.png)  | Rare | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors, Pistol Flashlight | 
 | Micro Uzi |![](https://i.imgur.com/uiIUrWO.png) | Rare | 9x19mm | Low | 9mm Suppressors, Pistol Flashlight | 
 | Colt M1911 |![](https://i.imgur.com/PG0WdqL.png)| Very Common | .45ACP |  Low | .45 Suppressors | 
