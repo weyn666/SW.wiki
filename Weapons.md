@@ -21,16 +21,16 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Makarov PM ![](https://i.imgur.com/ZMdxVkP.png) | Common | 9mm Makarov | Low | No Attachment Support | 
 | Glock 17 ![](https://i.imgur.com/yc7jMpj.png) | Common | 9x19mm | Low | 9mm Suppressors | 
-| Glock 18 ![](https://i.imgur.com/2FmWFrP.png) | Rare | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors | 
+| Glock 18 ![](https://i.imgur.com/2FmWFrP.png) | Rare- | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors | 
 | Beretta M9 ![](https://i.imgur.com/6F9Aa50.png) | Common | 9x19mm | Low | 9mm Suppressors | 
-| Beretta M9Tac ![](https://i.imgur.com/G4qAP75.png)  | Rare | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors, Pistol Flashlight | 
+| Beretta M9Tac ![](https://i.imgur.com/G4qAP75.png)  | Rare- | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors, Pistol Flashlight | 
 | Micro Uzi ![](https://i.imgur.com/865UKdk.png) | Rare | 9x19mm | Low | 9mm Suppressors, Pistol Flashlight | 
 | Colt M1911 ![](https://i.imgur.com/bsX2MjE.png)| Common | .45ACP |  Low | .45 Suppressors | 
 | Custom 1911 TranQ ![](https://i.imgur.com/GudYaex.png) | Faction Specific | .45ACP & .45TranQ |  Low | .45 Suppressors | 
-| Colt 1911 Modern ![](https://i.imgur.com/Fgstp2p.png)  | Rare | .45ACP | Medium | .45 Suppressors | 
-| FNP Tac45 ![](https://i.imgur.com/OLx4pUr.png)  | Rare | .45ACP | Medium | .45 Suppressors | 
+| Colt 1911 Modern ![](https://i.imgur.com/Fgstp2p.png)  | Rare- | .45ACP | Medium | .45 Suppressors | 
+| FNP Tac45 ![](https://i.imgur.com/OLx4pUr.png)  | Rare- | .45ACP | Medium | .45 Suppressors | 
 | Walter PPK ![](https://i.imgur.com/8SWy3Kc.png) | Rare | 7,65x17Browning | Very Low | Integrated Suppressor, No Attachment Support | |  
 | Skorpion vz.61 ![](https://i.imgur.com/16gnXHH.png) | Rare | 7,65x17Browning | Low | No Attachment Support | 
-| Chiappa Rhino 44 ![](https://i.imgur.com/AnDiY9E.png) | Common | .44Magnum | High | Yorris, MRD Scopes | 
-| Smith&Wesson .45 ![](https://i.imgur.com/LBJo4lS.png) | Common | .45ACP Rounds | Low | No Attachment Support | 
-| Smith&Wesson .500 ![](https://i.imgur.com/Mq5N9oM.png) | Rare | .500Magnum | High | M8 Pistol Scope | 
+| Chiappa Rhino 44 ![](https://i.imgur.com/AnDiY9E.png) | Common- | .44Magnum | High | Yorris, MRD Scopes | 
+| Smith&Wesson .45 ![](https://i.imgur.com/LBJo4lS.png) | Common- | .45ACP Rounds | Low | No Attachment Support | 
+| Smith&Wesson .500 ![](https://i.imgur.com/Mq5N9oM.png) | Rare- | .500Magnum | High | M8 Pistol Scope | 
