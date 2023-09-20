@@ -1,7 +1,7 @@
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156659212061990/40FCB50280160220AAE4E4A8EC3B796ECE6DBE0E/)
 **Second Wind mod has four factions and seven classes.**
 
-* The first faction consists of [Rangers](https://github.com/weyn666/SW/wiki/Faction-system#-ranger), [Nomads](https://github.com/weyn666/SW/wiki/Faction-system#-nomad) and [Survivalists](https://github.com/weyn666/SW/wiki/Faction-system#-survivalist), representing the "light side," "heroes," and "friendlies".
+* The first faction consists of [Rangers](https://github.com/weyn666/SW/wiki/Faction-system#-ranger), [Nomads](https://github.com/weyn666/SW/wiki/Faction-system#-nomad) and [Survivalists](https://github.com/weyn666/SW/wiki/Faction-system#-survivalist), representing the "heroes", and "friendlies".
 
 * The second faction includes an anarchic alliance by [Outlaws](https://github.com/weyn666/SW/wiki/Faction-system#-outlaw) and [Scavengers](https://github.com/weyn666/SW/wiki/Faction-system#-scavenger).
 
