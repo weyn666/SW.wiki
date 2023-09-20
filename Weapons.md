@@ -63,45 +63,46 @@
 ## SMG
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| MP5 |![](https://i.imgur.com/nAXOcDe.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium |  |
-| Kriss Vector |![](https://i.imgur.com/YjZk4W8.png) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators | Very High |  |
-| FN P90 |![](https://i.imgur.com/ReL9jRl.png) | Rare | 5.7x28mm | Low | CQ Collimators | Very High |  |
+| MP5 |![](https://i.imgur.com/nAXOcDe.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium | Fine weapon control, +10% muzzle velocity |
+| Kriss Vector |![](https://i.imgur.com/YjZk4W8.png) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators | Very High | Fine weapon control, +10% muzzle velocity |
+| FN P90 |![](https://i.imgur.com/ReL9jRl.png) | Rare | 5.7x28mm | Low | CQ Collimators | Very High | Fine weapon control, +15% muzzle velocity |
 
 ***
 
 ## Shotguns
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Lupara DB (Secondary) |![](https://i.imgur.com/7hGgBvh.png) | Very Common | .12 Gauge | High | No Attachment Support | Medium |
-| Remington 870 |![](https://i.imgur.com/qRkrEvW.png) | Very Common | .12 Gauge | High | No Attachment Support | Low |  |
-| M4 Benelli Super 90 |![](https://i.imgur.com/5ZgaSGU.png) | Common | .12 Gauge | High | CQ Collimators | Medium |  |
-| AA-12 |![](https://i.imgur.com/pwmriH9.png) | Rare | .12 Gauge | High | No Attachment Support | Very High |  |
+| Lupara DB (Secondary) |![](https://i.imgur.com/7hGgBvh.png) | Very Common | .12 Gauge | High | No Attachment Support | Medium | - |
+| Remington 870 |![](https://i.imgur.com/qRkrEvW.png) | Very Common | .12 Gauge | High | No Attachment Support | Low | - |
+| M4 Benelli Super 90 |![](https://i.imgur.com/5ZgaSGU.png) | Common | .12 Gauge | High | CQ Collimators | Medium | - |
+| AA-12 |![](https://i.imgur.com/pwmriH9.png) | Rare | .12 Gauge | Low | No Attachment Support | Very High | Fine weapon stability |
 
 ***
 
 ## WW2/Civilian Weapons
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Winchester 1866 | ![](https://i.imgur.com/PMaWnXQ.png) | Very Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium |
-| Winchester 1866 Collector | ![](https://i.imgur.com/YoqFi1J.png) | Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium |
-| Winchester 1886 Short | ![](https://i.imgur.com/ZBx5STH.png) | Rare | .45-70 | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium |
-| Lee Enfield Old | ![](https://i.imgur.com/XA6nHEX.png) | Common | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium |
-| Lee Enfield Collector | ![](https://i.imgur.com/Jh5My5u.png) | Common | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium |
-| Kar98k | ![](https://i.imgur.com/Xe2Bh2p.png) | Common | 7.92x57Mauser | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low |
-| Springfield M1903 | ![](https://i.imgur.com/TEiPeFn.png) | Common | .30-06 | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low |
-| M1 Garand | ![](https://i.imgur.com/uwPndE5.png) | Common | .30-06 | Medium | ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | High |
-| SVT-40 | ![](https://i.imgur.com/PaeyFOi.png) | Rare | 7.62x54 | Medium | PSO Scopes, Bipod, Rifle Ghillie | High |
-| PSE TAC Crossbow | ![](https://i.imgur.com/VvQT2gm.png) | Common | Various Bolts | Low | Most Modern Scopes | Low |
-| CZ-452 Varmint | ![](https://i.imgur.com/EJYwc0D.png) | Very Common | .22LRR | Low | .22 Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
-| Ruger 10/22 Carabine | ![](https://i.imgur.com/o5qpE6o.png) | Very Common | .22LRR | Low | .22 Suppressor, Most Modern Scopes, Bipod, Rifle Ghillie | High |
-| Remington Model 7 | ![](https://i.imgur.com/Fch4u8b.png) | Common | .223 | Low | Hunting Suppressor, MRT, WeaverK4, ZeissZF42, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
-| Remington Model CDL | ![](https://i.imgur.com/EQX6iD8.png) | Rare | .223 | Low | Hunting Suppressor, MRT, WeaverK4, ZeissZF42, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
-| Remington 300 | ![](https://i.imgur.com/aLCvmou.png) | Common | .300Blackout | Low | 5.56 Suppressors, Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low |
-| Old CZ-550 | ![](https://i.imgur.com/Wu6up7M.png) | Common | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
-| CZ-MC550 | ![](https://i.imgur.com/HRcGlWV.png) | Common | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
-| Winchester 70 | ![](https://i.imgur.com/15ebggm.png) | Rare | .30-06 | Medium | Hunting Suppressor, Multicaliber Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
-| Winchester 70 Match Grade | ![](https://i.imgur.com/fRopz0P.png) | Very Rare | .300Winmag | High | Hunting Suppressor, Multicaliber Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
-| CZ-HA550 Hunter | ![](https://i.imgur.com/m15L8Kj.png) | Very Rare | .300Winmag | Medium | Hunting Suppressor, Multicaliber Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
+| Winchester 1866 | ![](https://i.imgur.com/PMaWnXQ.png) | Very Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | +11% muzzle velocity |
+| Winchester 1866 Collector | ![](https://i.imgur.com/YoqFi1J.png) | Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control, +14% muzzle velocity |
+| Winchester 1886 Short | ![](https://i.imgur.com/ZBx5STH.png) | Rare | .45-70 | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control |
+| Lee Enfield Old | ![](https://i.imgur.com/XA6nHEX.png) | Common | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | -8% muzzle velocity |
+| Lee Enfield Collector | ![](https://i.imgur.com/Jh5My5u.png) | Common | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | High precision |
+| Kar98k | ![](https://i.imgur.com/Xe2Bh2p.png) | Common | 7.92x57Mauser | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | - |
+| Springfield M1903 | ![](https://i.imgur.com/TEiPeFn.png) | Common | .30-06 | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | High precision |
+| M1 Garand | ![](https://i.imgur.com/uwPndE5.png) | Common | .30-06 | Medium | ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | High | - |
+| SVT-40 | ![](https://i.imgur.com/PaeyFOi.png) | Rare | 7.62x54 | Medium | PSO Scopes, Bipod, Rifle Ghillie | High | - |
+| PSE TAC Crossbow | ![](https://i.imgur.com/VvQT2gm.png) | Common | Various Bolts | Low | Most Modern Scopes | Low | - |
+| PSE TAC Elite Crossbow Digital Camo | ![](https://i.imgur.com/VvQT2gm.png) | Common | Various Bolts | Low | Most Modern Scopes | Low | +8% bolt velocity |
+| CZ-452 Varmint | ![](https://i.imgur.com/EJYwc0D.png) | Very Common | .22LRR | Low | .22 Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | High precision, +9% muzzle velocity |
+| Ruger 10/22 Carbine | ![](https://i.imgur.com/o5qpE6o.png) | Very Common | .22LRR | Low | .22 Suppressor, Most Modern Scopes, Bipod, Rifle Ghillie | High | - |
+| Remington Model 7 | ![](https://i.imgur.com/Fch4u8b.png) | Common | .223 | Low | Hunting Suppressor, MRT, WeaverK4, ZeissZF42, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | High weapon stability, +4% muzzle velocity |
+| Remington Model CDL | ![](https://i.imgur.com/EQX6iD8.png) | Rare | .223 | Low | Hunting Suppressor, MRT, WeaverK4, ZeissZF42, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | High precision, Fine weapon stability, +4% muzzle velocity |
+| Remington Model 300 | ![](https://i.imgur.com/aLCvmou.png) | Common | .300Blackout | Low | 5.56 Suppressors, Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +8% muzzle velocity |
+| Old CZ-550 | ![](https://i.imgur.com/Wu6up7M.png) | Common | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | - |
+| CZ-MC550 | ![](https://i.imgur.com/HRcGlWV.png) | Common | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | - |
+| Winchester 70 | ![](https://i.imgur.com/15ebggm.png) | Rare | .30-06 | Medium | Hunting Suppressor, Multicaliber Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | A-class precision, Fine weapon control, +8% muzzle velocity |
+| Winchester 70 Super Grade | ![](https://i.imgur.com/fRopz0P.png) | Very Rare | .300Winmag | High | Hunting Suppressor, Multicaliber Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Strong weapon stability, +9% muzzle velocity |
+| CZ-HA550 Hunter | ![](https://i.imgur.com/m15L8Kj.png) | Very Rare | .300Winmag | Medium | Hunting Suppressor, Multicaliber Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +7% muzzle velocity |
 
 
 ***
