@@ -82,7 +82,7 @@
 ## WW2/Civilian Weapons
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  |  |  |  |  |  |  |
+| CZ-452 Varmint | ![](https://i.imgur.com/EJYwc0D.png) | Very Common | .22LRR | Low | .22 Suppressor, MRT, Unertl4x, Unertl8x, Unertl32x, VX2, VX3 | Low |
 
 ***
 
