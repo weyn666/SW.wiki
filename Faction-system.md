@@ -40,7 +40,7 @@ The alliance includes classes such as:
 ### 🠖 Ranger
 ![](https://i.imgur.com/sUwJvVF.jpg)
 
-**The Rangers** - a are a unique representation of law and order in this lawless apocalypse world, ready to help those in need and punish criminals. It's all about valor and honor.
+**The Rangers** - are a unique representation of law and order in this lawless apocalypse world, ready to help those in need and punish criminals. It's all about valor and honor.
 These individuals have an exclusive armor perk and also start with decent medical equipment. On the 3rd and 4th levels, they even acquire a medical belt, which is quite effective and can replace a substantial amount of medical supplies. They spawn with different pistols.
 
 _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of their faction. This class is more suited for an active combat style, but players need to be attentive to their targets. Accidentally killing a teammate can result in a significant progression penalty and label you as a traitor. Recommended to know the appearance of your allies and your class, from a traitor to the fourth level._
