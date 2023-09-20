@@ -52,7 +52,7 @@
 | Custom 1911 TranQ |![](https://i.imgur.com/PH4Gpuj.png) | Faction Specific | .45ACP & .45TranQ |  Low | .45 Suppressors | 
 | Colt 1911 Modern |![](https://i.imgur.com/hEXGffm.png)  | Rare | .45ACP | Medium | .45 Suppressors | 
 | FNP Tac45 |![](https://i.imgur.com/q47Vdzn.png)  | Rare | .45ACP | Medium | .45 Suppressors, MRD, Yorris Collimators | 
-| Walter PPK |![](https://i.imgur.com/ZPRD9wa.png) | Rare | 7,65x17Browning | Very Low | Integrated Suppressor, No Attachment Support | |  
+| Walter PPK |![](https://i.imgur.com/ZPRD9wa.png) | Very Rare | 7,65x17Browning | Very Low | Integrated Suppressor, No Attachment Support | |  
 | Skorpion vz.61 |![](https://i.imgur.com/XB0kaN1.png) | Very Rare | 7,65x17Browning | Low | No Attachment Support | 
 | Chiappa Rhino 44 |![](https://i.imgur.com/lYbbWP0.png) | Common | .44Magnum | High | Yorris, MRD Collimators | 
 | Smith&Wesson .45 |![](https://i.imgur.com/EhLUS9H.png) | Common | .45ACP Rounds | Low | No Attachment Support | 
