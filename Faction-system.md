@@ -43,7 +43,7 @@ The alliance includes classes such as:
 **Rangers** - a are a unique representation of law and order in this lawless apocalypse world, ready to help those in need and punish criminals. It's all about valor and honor.
 These individuals have an exclusive armor perk and also start with decent medical equipment. On the 3rd and 4th levels, they even acquire a medical belt, which is quite effective and can replace a substantial amount of medical supplies. They spawn with different pistols.
 
-_In terms of gameplay, the Ranger class can be considered the "tank/fighter" of their faction. This class is more suited for an active combat style, but players need to be attentive to their targets. Accidentally killing a teammate can result in a significant progression penalty and label you as a traitor. Recommended to know the appearance of your allies and your class, from a traitor to the fourth level._
+_In terms of gameplay: the Ranger class can be considered the "tank/fighter" of their faction. This class is more suited for an active combat style, but players need to be attentive to their targets. Accidentally killing a teammate can result in a significant progression penalty and label you as a traitor. Recommended to know the appearance of your allies and your class, from a traitor to the fourth level._
 
 **Progression**
 
@@ -61,11 +61,11 @@ _In terms of gameplay, the Ranger class can be considered the "tank/fighter" of 
 
 * Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
 * Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
-* Inflicting injuries on Rangers or allied classes.
+* Injured Rangers or allied classes.
 * Killing other Rangers or allied classes.
 * Destroying stashes belonging to other Rangers or allied classes.
-* Shooting at Ranger or allied classes dogs.
-* Restraining or tranquilizing other Rangers or allied classes, especially allowing them to die in this state.
+* Shooting at dogs, whether they belong to you, other Rangers, or allied classes.
+* Tie or tranquilizing other Rangers or allied classes, especially allowing them to die in this state.
 
 ***
 
@@ -90,29 +90,29 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 **Regression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746337096/467BA8AD2FBB5490B8EC1AAD24DEF24CF6C4A921/)
-Providing assistance to their enemies. (Traitors from your own allied class are not considered enemies when it comes to providing assistance.)
-Any interaction or cooperation with enemy classes, including traveling in vehicles with them.
-Inflicting injuries on Nomads or allied classes.
-Killing other Nomads or allied classes.
-Destroying stashes belonging to other Nomads or allied classes.
-Shooting at dogs, whether they belong to you, other Nomads, or allied classes.
-Killing your own dog.
-Allowing your dog to die.
-Restraining or tranquilizing other Nomads or allied classes, especially allowing them to die in this state.
+* Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
+* Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
+* Injure Nomads or allied classes.
+* Killing other Nomads or allied classes.
+* Destroying stashes belonging to other Nomads or allied classes.
+* Shooting at dogs, whether they belong to you, other Nomads, or allied classes.
+* Killing your own dog.
+* Allowing your dog to die.
+* Tie or tranquilizing other Nomads or allied classes, especially allowing them to die in this state.
 
 ***
 
 ### 🠖 Survivalist
 ![](https://cdn.discordapp.com/attachments/879064505076838450/975483934546735205/survivalist.jpg)
 
-**Сурвивалист** - призраки, обитатели лесных фаун и пацифисты, но если потребуется они могут постоять за себя, не стоит думать что они не несут угрозы. Этот класс любит оставаться без внимания от человеческих глаз, предпочитает оставаться в дали от полей сражений и активных точек на карте и умеет хорошо прятаться, в этом деле ему очень хорошо служит его гилли костюм. Имеют при себе транквилизирующую амуницию, оружие. Передвигаются более выгодно среди зомби нежели другие классы.
+**Survivalists** - are like ghosts, inhabitants of the wilderness and pacifists but if necessary they can defend themselves. Don't assume they pose no threat. This class prefers to remain unnoticed by human eyes, staying away from battlefields and active map points and excels at hiding aided by their ghillie suit. They carry tranquilizing ammunition and weaponry. They move more stealthily among zombies than other classes.
 
-_Геймплейно: Это в большей степени ПВЕ класс нежели остальные, он хорошо подходит тем кто любит много путешествовать по карте и мало воевать, не быть инициатором каких либо агрессивных действий. Имеет гиллик начиная со второго уровня, имеет маскировку от зомби. Получает большие штрафы за смерть, по любой причине. Будьте осторожны, это сложный класс, если не понимать его концепцию правильно. Имеет транквил болты и пистолет, позволяющий обезвреживать игроков, но не играйте этим против союзников, это может сыграть с вами плохую шутку и вы потеряете свои очки._
+_In terms of gameplay: the Survivalist class is more oriented toward PvE compared to other classes. It is well-suited for players who enjoy exploring the map extensively and not engaging in big combat, preferring not to initiate any aggressive actions. They have a ghillie suit starting from the second level and are effectively camouflaged from zombies. However, they incur significant penalties for death regardless of the cause. It's important to be cautious when playing this class as it can be challenging to grasp its concept correctly. They have tranquilizer bolts and a pistol (spawn with the tranq pistol start from level 2), which allows them to incapacitate players, but it's essential not to use this against allies as it can negatively impact your points._
 
-**Как прокачать? Прогресс**
+**Progression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746347758/64DBE70CF1C098DE55524855295BF397014614D6/)
-* Оказывать самую разную помощь союзникам. Кормить, медицинская помощь.
+* Provide various types of assistance to allies, such as providing food and offering medical aid, perform operation.
 * Убивать вражеские классы, предателей. Незначительный, нежелательный способ прогресса.
 * Просто жить, максимально долго, насколько это возможно!
 * Охотиться и разделывать дичь.
