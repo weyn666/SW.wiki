@@ -20,6 +20,9 @@ After destroying the haven, some crates may have been destroyed by explosions, w
 ***
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156124554700992/8DB3C4F561324F41821DDC6F1740D811D64F131A/)
+
+**In the Second Wind mod there is the possibility to build various types of storage for collect items. The total limit on the servers goes up to 14 storages for each player, including both indoor and outdoor storage containers.**
+
 **Caches, crates or stashes, safes that are created exclusively outside your haven**:
 * **Military Crate**
 * **Military Cache**
