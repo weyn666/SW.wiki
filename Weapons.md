@@ -63,7 +63,7 @@
 ## SMG
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| MP5 |![](https://i.imgur.com/1UuJ3K6.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium |
+| MP5 |![](https://i.imgur.com/nAXOcDe.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium |
 | Kriss Vector |![](https://i.imgur.com/YjZk4W8.png) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators | Very High |
 | FN P90 |![](https://i.imgur.com/ReL9jRl.png) | Rare | 5.7x28mm | Low | CQ Collimators | Very High |
 
@@ -72,10 +72,10 @@
 ## Shotguns
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Lupara DB (Secondary) |![](#) | Common | .12 Gauge | High | No Attachment Support | Medium |
+| Lupara DB (Secondary) |![](https://i.imgur.com/7hGgBvh.png) | Common | .12 Gauge | High | No Attachment Support | Medium |
 | Remington 870 |![](https://i.imgur.com/Lro5pqG.png) | Common | .12 Gauge | High | No Attachment Support | Low |
 | M4 Benelli Super 90 |![](https://i.imgur.com/e8hyMn5.png) | Common | .12 Gauge | High | CQ Collimators | Medium |
-| AA-12 |![](#) | Rare | .12 Gauge | High | No Attachment Support | Very High |
+| AA-12 |![](https://i.imgur.com/pwmriH9.png) | Rare | .12 Gauge | High | No Attachment Support | Very High |
 
 ***
 
