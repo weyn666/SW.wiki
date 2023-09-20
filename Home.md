@@ -1,4 +1,3 @@
-### **Second Wind Wiki**
 This wiki page is still in development, so some info may change at any time.
 ![](https://i.imgur.com/uWbx3uE.png)
 ***
