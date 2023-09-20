@@ -62,7 +62,7 @@ The smallest capacity among all outside storages but it has very good camouflage
 Example how the Secret Stash looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554765548/382F39EA40AFD367B10463A326F18392EF5FD31C/)
 ***
 
-# Indoor storages:
+# Haven storages:
 ## **Chest**. 
 It has good storage capacity and you can get one for free when you locked own haven.
 
