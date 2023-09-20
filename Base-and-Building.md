@@ -1,4 +1,5 @@
 **Lock your own base**
+
 Houses available to be locked as havens. All houses can be reinforced 7 times. All can be raided and destroyed.
 There are more than 30 types of houses on different maps which can be locked as havens.
 ![](https://cdn.discordapp.com/attachments/927808416200667168/927808555543830558/houses.png)
