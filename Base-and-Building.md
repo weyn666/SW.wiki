@@ -3,6 +3,8 @@
 Houses available to be locked as havens. All houses can be reinforced 7 times. All can be raided and destroyed.
 There are more than 30 types of houses on different maps which can be locked as havens.
 ![](https://cdn.discordapp.com/attachments/927808416200667168/927808555543830558/houses.png)
+You can have only one haven, lock and take it by "Blueprint Haven Locking Kit" which you have in your inventory at the spawn.
+When you complete locking your own haven you get a free storage to store your items. Of course, you can build new storage using blueprints.
 ***
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156124554700992/8DB3C4F561324F41821DDC6F1740D811D64F131A/)
 **Caches, crates or stashes, safes that are created exclusively outside your haven**:
