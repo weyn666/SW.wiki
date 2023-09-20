@@ -4,7 +4,21 @@ Houses available to be locked as havens. All houses can be reinforced 7 times. A
 There are more than 30 types of houses on different maps which can be locked as havens.
 ![](https://cdn.discordapp.com/attachments/927808416200667168/927808555543830558/houses.png)
 You can have only one haven and you can lock it using the "**Blueprint Haven Locking Kit**" that you have in your inventory when you spawn. When you complete locking your own haven you receive a free storage to store your items. Of course you can also build new storage using blueprints.
+
+## **Base Raiding**:
+**You need to destroy all levels of reinforcement to complete a haven raid.**
+Theoretically, it's possible to destroy all levels of haven reinforcement in one game session but this is quite difficult.. To destroy a haven, you can use various vehicles (which should be fully fueled) or crafted explosives available to the Outlaw class. An AT mine, Rambo bolts, or GL grenades can also be effective. The effectiveness of a vehicle explosion is determined by the capacity of the fuel tank, the larger the fuel tank, the more fuel it can store, resulting in bigger and more powerful damage from the explosion. Fuel trucks and heavy military vehicles are suitable for this purpose, but you can also achieve the same result with a large number of civilian vehicles.
+
+**Have you made several big explosions, but the haven is still looks okay and closed?**
+It's possible that this haven has several levels of reinforcement. You can tell this by the fact that the house immediately restores its original shape, whole. To destroy the house, you need to continue attacking it until it is completely destroyed. At that point, its shape will no longer return to its original form. 
+
+**So we destroyed the haven, and it should show us the loot inside, but it's empty. What should we do?**
+After destroying the haven, some crates may have been destroyed by explosions, while others will be given to you as a reward. There is a ~50% chance of some crates exploding. However, we recommend checking the haven again after a server restart, as some crates may load in after.
+
+**We recommend reinforcing your havens. Having an unprotected haven or have only one level of protection can be very risky.**
+
 ***
+
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156124554700992/8DB3C4F561324F41821DDC6F1740D811D64F131A/)
 **Caches, crates or stashes, safes that are created exclusively outside your haven**:
 * **Military Crate**
