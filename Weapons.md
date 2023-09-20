@@ -1,7 +1,7 @@
 # Navigation:
 | Type | Name |
 | :---: | :---: | 
-| ![](https://i.imgur.com/qhHBCY8.png) | [Melee]() |
+| ![](https://i.imgur.com/qhHBCY8.png) | [Melee](https://github.com/weyn666/SW/wiki/Weapons#melee) |
 | ![](https://i.imgur.com/otklSPa.png) | [Pistols]() |
 | ![](https://i.imgur.com/r0HGUA7.png) | [SMG]() |
 | ![](https://i.imgur.com/BYjggZ9.png) | [Shotguns]() |
