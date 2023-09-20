@@ -46,8 +46,8 @@
 | Smith&Wesson .500 |![](https://i.imgur.com/Mq5N9oM.png) | Rare- | .500Magnum | High | M8 Pistol Scope | 
 
 ### SMG's
-| Name | UI | Rarity | Ammunition | Recoil | Attachments |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| MP5 |![](https://i.imgur.com/1UuJ3K6.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators |
-| Kriss Vector |![](#) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators |
-| FN P90 |![](#) | Common | 5.7x28mm | Low | CQ Collimators |
+| Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| MP5 |![](https://i.imgur.com/1UuJ3K6.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium |
+| Kriss Vector |![](#) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators | Very High |
+| FN P90 |![](#) | Common | 5.7x28mm | Low | CQ Collimators | High |
