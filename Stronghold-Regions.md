@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/hJfejBO.jpg)
-### Stronghold Regions.
+### Stronghold Regions
 
 **Stronghold Regions** - is a region on the map that needs to be captured and holding by your faction. To have your faction control a region, you need to have a majority of captured points within the radius of one region and wait for the capturing process to complete.
 By controlling a region your faction receives a bonus to the number of points earned for killing enemy classes. Additionally, you will have a passive income of a certain number of points approximately every 15 minutes. You will also have the ability to call an airdrop from time to time, which has a certain cooldown time.
