@@ -142,7 +142,7 @@
 |  | ![]() |  |  |  |  |  |  |
 | Remington Grendel | ![](https://i.imgur.com/nBBmFvY.png) | Rare | 6.5 | Low | Modern Scopes, Bipod, Rifle Ghillie | Low | Integrated Suppressor, A-class precision, Strong weapon control, +12% muzzle velocity |
 | Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | Common | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +6% muzzle velocity |
-| DVL-10 Saboteur | ![](https://i.imgur.com/WExh3P0.png) | Rare | 7.62x51 | Low | Modern Scopes, Bipod | Integrated Suppressor, Medium precision, Increased weapon stability |
+| DVL-10 Saboteur | ![](https://i.imgur.com/WExh3P0.png) | Rare | 7.62x51 | Low | Modern Scopes, Bipod | Low | Integrated Suppressor, Medium precision, Increased weapon stability |
 | M24A1 | ![](https://i.imgur.com/K34U7Gz.png) | Rare | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +12% muzzle velocity |
 | CZ-750 | ![](https://i.imgur.com/lxkHctY.png) | Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Very high precision, +8% muzzle velocity |
 | USMC M40A5 | ![](https://i.imgur.com/UZQPOsV.png) | Rare | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +14% muzzle velocity |
