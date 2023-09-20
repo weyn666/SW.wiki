@@ -40,7 +40,7 @@ The alliance includes classes such as:
 ### 🠖 Ranger
 ![](https://i.imgur.com/sUwJvVF.jpg)
 
-**Rangers** - a are a unique representation of law and order in this lawless apocalypse world, ready to help those in need and punish criminals. It's all about valor and honor.
+**The Rangers** - a are a unique representation of law and order in this lawless apocalypse world, ready to help those in need and punish criminals. It's all about valor and honor.
 These individuals have an exclusive armor perk and also start with decent medical equipment. On the 3rd and 4th levels, they even acquire a medical belt, which is quite effective and can replace a substantial amount of medical supplies. They spawn with different pistols.
 
 _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of their faction. This class is more suited for an active combat style, but players need to be attentive to their targets. Accidentally killing a teammate can result in a significant progression penalty and label you as a traitor. Recommended to know the appearance of your allies and your class, from a traitor to the fourth level._
@@ -54,6 +54,7 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 * Capture Region points and holding them.
 * Destroy enemy class stashes and vehicles.
 * Kill enemy dogs.
+* Kill zombies and clear areas.
 
 **Regression**
 
@@ -72,7 +73,7 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 ### 🠖 Nomad
 ![](https://i.imgur.com/f4tjf17.jpg)
 
-**Nomads** - are wanderers, travelers, and are well-prepared for their lifestyle. They don't like staying in one place for too long, they are constantly on the move and exploring. This is the only class that starts with own dog right from the spawn, which is very useful and becomes even more so as the character levels up. The higher the character's level, the more experienced their four-legged companion becomes. They also have some survival supplies and a hunting rifles at spawn. On the 3rd and 4th levels Nomads have a custom Nomad Allice Pack with impressive carrying capacity. The Nomad class is the only one with an ability that includes a higher speed of healing during rest, which increases with each level. At levels 3 and 4 Nomads have a passive healing perk with really good ratio, that works without the need for resting.
+**The Nomads** - are wanderers, travelers, and are well-prepared for their lifestyle. They don't like staying in one place for too long, they are constantly on the move and exploring. This is the only class that starts with own dog right from the spawn, which is very useful and becomes even more so as the character levels up. The higher the character's level, the more experienced their four-legged companion becomes. They also have some survival supplies and a hunting rifles at spawn. On the 3rd and 4th levels Nomads have a custom Nomad Allice Pack with impressive carrying capacity. The Nomad class is the only one with an ability that includes a higher speed of healing during rest, which increases with each level. At levels 3 and 4 Nomads have a passive healing perk with really good ratio, that works without the need for resting.
 
 _In terms of gameplay: this class offers a good balance between combat capabilities and exploration, complemented by their trusty dog. They are effective at self-healing and come equipped with one of the best spawn backpacks. However, players should exercise caution and protect their dog during battles, as losing the dog can result in losing a certain number of points._
 
@@ -86,6 +87,7 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 * Destroy stashes of enemy classes and their vehicles.
 * Kill enemy dogs.
 * Hunt and gut animals.
+* Kill zombies and clear areas.
 
 **Regression**
 
@@ -105,7 +107,7 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 ### 🠖 Survivalist
 ![](https://cdn.discordapp.com/attachments/879064505076838450/975483934546735205/survivalist.jpg)
 
-**Survivalists** - are like ghosts, inhabitants of the wilderness and pacifists but if necessary they can defend themselves. Don't assume they pose no threat. This class prefers to remain unnoticed by human eyes, staying away from battlefields and active map points and excels at hiding aided by their ghillie suit. They carry tranquilizing ammunition and weaponry. They move more stealthily among zombies than other classes.
+**The Survivalists** - are like ghosts, inhabitants of the wilderness and pacifists but if necessary they can defend themselves. Don't assume they pose no threat. This class prefers to remain unnoticed by human eyes, staying away from battlefields and active map points and excels at hiding aided by their ghillie suit. They carry tranquilizing ammunition and weaponry. They move more stealthily among zombies than other classes.
 
 _In terms of gameplay: the Survivalist class is more oriented toward PvE compared to other classes. It is well-suited for players who enjoy exploring the map extensively and not engaging in big combat, preferring not to initiate any aggressive actions. They have a ghillie suit starting from the second level and are effectively camouflaged from zombies. However, they incur significant penalties for death regardless of the cause. It's important to be cautious when playing this class as it can be challenging to grasp its concept correctly. They have tranquilizer bolts and a pistol (spawn with the tranq pistol start from level 2), which allows them to incapacitate players, but it's essential not to use this against allies as it can negatively impact your points._
 
@@ -113,32 +115,32 @@ _In terms of gameplay: the Survivalist class is more oriented toward PvE compare
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746347758/64DBE70CF1C098DE55524855295BF397014614D6/)
 * Provide various types of assistance to allies, such as providing food and offering medical aid, perform operation.
-* Убивать вражеские классы, предателей. Незначительный, нежелательный способ прогресса.
-* Просто жить, максимально долго, насколько это возможно!
-* Охотиться и разделывать дичь.
-* Захватывать точки Стронгхолдов и продолжать их удерживать.
-* Разрушать тайники, транспорт вражеских классов.
-* Атаковать и убивать собак вражеских классов.
+* Killing enemy classes and traitors. Is a less significant and undesirable way to progress.
+* Simply stay alive and survive as long as possible is a primary goal.
+* Kill zombies and clear areas.
+* Capturing Stronghold points and continuing to hold them.
+* Destroying stashes belonging to enemy classes and their vehicles.
+* Attacking and eliminating enemy class dogs.
 
-**Чего не стоит делать? Регресс**
+**Regression**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746350833/9BB95A39582276CBB993727BFC9E75D8F38771B1/)
-* Оказывать помощь своим врагам. (Предатели вашего, союзнического класса в плане оказания помощи не являются врагами)
-* Любое взаимодействие, кооперация с вражескими классами, совместное передвижение в транспорте с ними.
-* Нанесение ранений Сурвивалистам, союзникам.
-* Убийство других Сурвивалистов, союзнических классов.
-* Разрушение тайников других Сурвивалистов, союзников.
-* Стрельба по собакам Сурвивалистов, союзников.
-* Связывать, транквилизировать других Ренджеров, союзников, а темболее дать им погибнуть в этом состоянии.
-* Умирать, за это получаете огромные минуса.
+* Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
+* Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
+* Injure Survivalists or allied classes.
+* Killing other Survivalists or allied classes.
+* Destroying stashes belonging to other Survivalists or allied classes.
+* Shooting at dogs, whether they belong to you, other Survivalists, or allied classes.
+* Tie or tranquilizing other Survivalists or allied classes, especially allowing them to die in this state.
+* Dying by any reason, death results in significant penalties, so it's essential to avoid this.
 
 ***
 
-## Анархический союз
+## The Anarchy
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746437168/F624EFAF446251EBF55567150A28C79B83A23348/)
 
-Анархический союз, построенный на отрицании важности правил, безвластии и свободе действий.
-В состав фракции входят такие классы как:
+An anarchic alliance built on the denial of the importance of rules, lack of authority, and freedom of action. 
+The faction includes classes such as:
 * Outlaw
 * Scavenger
 
@@ -147,11 +149,12 @@ _In terms of gameplay: the Survivalist class is more oriented toward PvE compare
 ### 🠖 Outlaw
 ![](https://cdn.discordapp.com/attachments/879064505076838450/975483967736274944/SW2_Outlaw.png)
 
-**Аутлоу** - анархисты постапокалипсиса, пытающиеся построить свой новый мир на своих законах. Бандиты и рейдеры, грабители. Предпочитают вести бои за влияние, верны только своей идеологии. Специалисты по взрывам, самых разных масштабов и методов. Имеют хрупкий союз с Скавенджерами. У них всегда найдется граната без чеки специально для вас. Нередко работают в группах.
+**The Outlaws** - are post-apocalyptic anarchists trying to build their new world based on their own vision. They are bandits, raiders who prefer to engage in battles for influence and are loyal only to their ideology. They specialize in explosives, of various scales and methods. They have a fragile alliance with the Scavengers. They always have a grenade without a pin specially for you so do not trust them. They often work in groups.
 
-_Геймплейно: Это боевой класс своей стороны, если вы хотите активно создавать конфликтные ситуации, рейдить, с применением не только оружия, а и взрывов то это для вас. Стрельба по другим Аутлоу имеет меньшие последствия в силу анархичности, но не советую этим пользоваться и решать спорные ситуации именно так, вы все еще можете уверенно прийти к статусу трейтора. Имеют взрывной жилет на старших уровнях и гранаты на старте, собственные кастомные рюкзаки. Класс неплох и даже очень эффективен на начальных стадиях игры._
+_In terms of gameplay: the Outlaws are a PVP class in their faction. If you want to actively create combat situations and fight, raid and use not only firearms but also explosives, this is class for you. Shooting other Outlaws has fewer consequences due to the anarchic nature of the faction, but I don't recommend using this as a way to resolve disputes, as it can still lead to you becoming a traitor. At higher levels, they have explosive vests and grenades, as well as custom backpacks. This class has a passive skill that reduces weapon recoil more and more with each level. 
+The Outlaw class is quite effective, especially in the early stages of the game._
 
-**Как прокачать? Прогресс**
+**Progress**
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746364093/0B6FF05CF2F156BB494BE8AF65346A4185B6BB41/)
 * Оказывать самую разную помощь союзникам. Кормить, медицинская помощь.
