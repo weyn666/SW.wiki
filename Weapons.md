@@ -41,19 +41,19 @@
 ## Pistols
 | Name | UI | Rarity | Ammunition | Recoil | Attachments |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Makarov PM |![](https://i.imgur.com/nh7OV3u.png) | Common | 9mm Makarov | Low | No Attachment Support | 
-| Glock 17 |![](https://i.imgur.com/8P9h5pO.png) | Common | 9x19mm | Low | 9mm Suppressors | 
-| Glock 18 |![](https://i.imgur.com/3OLk3jw.png) | Rare | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors | 
-| Beretta M9 |![](https://i.imgur.com/6F9Aa50.png) | Common | 9x19mm | Low | 9mm Suppressors | 
+| Makarov PM |![](https://i.imgur.com/nh7OV3u.png) | Very Common | 9mm Makarov | Low | No Attachment Support | 
+| Glock 17 |![](https://i.imgur.com/8P9h5pO.png) | Very Common | 9x19mm | Low | 9mm Suppressors | 
+| Glock 18 |![](https://i.imgur.com/3OLk3jw.png) | Common | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors | 
+| Beretta M9 |![](https://i.imgur.com/6F9Aa50.png) | Very Common | 9x19mm | Low | 9mm Suppressors | 
 | Sig Sauer P220 |![](https://i.imgur.com/gTw9B4R.png) | Common | 9x19mm | Low | 9mm Suppressors | 
 | Beretta M9Tac |![](https://i.imgur.com/iTvK5EY.png)  | Rare | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors, Pistol Flashlight | 
 | Micro Uzi |![](https://i.imgur.com/uiIUrWO.png) | Rare | 9x19mm | Low | 9mm Suppressors, Pistol Flashlight | 
-| Colt M1911 |![](https://i.imgur.com/PG0WdqL.png)| Common | .45ACP |  Low | .45 Suppressors | 
+| Colt M1911 |![](https://i.imgur.com/PG0WdqL.png)| Very Common | .45ACP |  Low | .45 Suppressors | 
 | Custom 1911 TranQ |![](https://i.imgur.com/PH4Gpuj.png) | Faction Specific | .45ACP & .45TranQ |  Low | .45 Suppressors | 
 | Colt 1911 Modern |![](https://i.imgur.com/hEXGffm.png)  | Rare | .45ACP | Medium | .45 Suppressors | 
 | FNP Tac45 |![](https://i.imgur.com/q47Vdzn.png)  | Rare | .45ACP | Medium | .45 Suppressors, MRD, Yorris Collimators | 
 | Walter PPK |![](https://i.imgur.com/ZPRD9wa.png) | Rare | 7,65x17Browning | Very Low | Integrated Suppressor, No Attachment Support | |  
-| Skorpion vz.61 |![](https://i.imgur.com/XB0kaN1.png) | Rare | 7,65x17Browning | Low | No Attachment Support | 
+| Skorpion vz.61 |![](https://i.imgur.com/XB0kaN1.png) | Very Rare | 7,65x17Browning | Low | No Attachment Support | 
 | Chiappa Rhino 44 |![](https://i.imgur.com/lYbbWP0.png) | Common | .44Magnum | High | Yorris, MRD Collimators | 
 | Smith&Wesson .45 |![](https://i.imgur.com/EhLUS9H.png) | Common | .45ACP Rounds | Low | No Attachment Support | 
 | Colt Python .500 |![](https://i.imgur.com/WCqsvFG.png) | Rare | .500Magnum | High | M8 Pistol Scope | 
