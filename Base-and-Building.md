@@ -11,6 +11,7 @@ You can have only one haven and you can lock it using the "**Blueprint Haven Loc
 * **Military Cache**
 * **Iron Safe** (the only one that has an exception and also can be created inside your home)
 * **Secret Stash**
+
 _After you've gathered all the necessary items do double-click on the blueprint and place your crate in a suitable location._
 
 **Storages that are exclusively installed inside your haven**:
