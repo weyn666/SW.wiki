@@ -26,7 +26,7 @@
 | Custom 1911 TranQ ![](https://i.imgur.com/GudYaex.png) | Faction Specific | .45ACP & .45TranQ |  Low | .45 Suppressors | 
 | FNP Tac45 ![](https://i.imgur.com/OLx4pUr.png)  | Rare | [.45ACP | Medium | .45 Suppressors | 
 | Glock 17 ![](https://i.imgur.com/yc7jMpj.png) | Common | 9x19mm | Low | 9mm Suppressors | 
-| Glock 18 ![](https://i.imgur.com/2FmWFrP.png) | Rare | 9x19mm | Low (Medium in FullAuto) | [9mm Suppressors | 
+| Glock 18 ![](https://i.imgur.com/2FmWFrP.png) | Rare | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors | 
 | Colt M1911 ![](https://i.imgur.com/bsX2MjE.png)| Common | .45ACP |  Low | .45 Suppressors | 
 | Makarov PM ![](https://i.imgur.com/ZMdxVkP.png) | Common | 9mm Makarov | Low | No Attachment Support | 
 | Micro Uzi ![](https://i.imgur.com/865UKdk.png) | Rare | [9x19mm | Low | 9mm Suppressors, Pistol Flashlight | 
