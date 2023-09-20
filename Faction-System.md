@@ -10,7 +10,7 @@
 * The fourth faction is represented by the [Undead](https://github.com/weyn666/SW/wiki/Faction-system#-undead), the undead are indeed a separate class that you can play as, with their unique abilities and opportunities.
 
 
-**The progression for each class based on levels is as follows:**:
+**The progression for each class based on levels is as follows**:
 * To reach the second level, you need 1500+ points.
 * To reach the third level, you need 5000+ points.
 * To reach the fourth level, you need 10000+ points.
