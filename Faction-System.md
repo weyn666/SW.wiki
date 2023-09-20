@@ -178,7 +178,7 @@ The Outlaw class is quite effective, especially in the early stages of the game.
 ***
 
 ### 🠖 Scavenger
-![](https://cdn.discordapp.com/attachments/879064505076838450/975483996228165632/SW2_Scavenger.png)
+![](https://i.imgur.com/yZ8VOgV.jpg)
 
 **The Scavengers** - are looters, and opportunists. They are willing to do whatever it takes to obtain valuable items, even if it means rummaging through corpses. They don't care about where they search, the end result is all that matters to them. They are unconcerned about anyone or anything except what they have acquired. They have a cover provided by the Outlaws, allowing them to conduct their activities more extensively. Scavengers prefer looting and pilfering without direct contact with other classes. They have a fragile alliance with the Outlaws, which enables them to carry out their dirty activities.
 
@@ -250,7 +250,7 @@ Zombies, undeads, in addition to AI this side represents the game class:
 * Undead
 
 ### 🠖 Undead
-![](https://cdn.discordapp.com/attachments/879064505076838450/975484063303467050/SW2_Undead.png)
+![](https://i.imgur.com/FKu8gcq.jpg)
 
 **The Undeads** - representatives of the undead, gathering entire hordes to turn all survivors into zombies. A zombie class, quite powerful and for sure have own drawbacks but also have interesting abilities.
 
