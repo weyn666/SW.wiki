@@ -63,8 +63,8 @@
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | MP5 |![](https://i.imgur.com/1UuJ3K6.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium |
-| Kriss Vector |![](#) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators | Very High |
-| FN P90 |![](#) | Rare | 5.7x28mm | Low | CQ Collimators | Very High |
+| Kriss Vector |![](https://i.imgur.com/YjZk4W8.png) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators | Very High |
+| FN P90 |![](https://i.imgur.com/ReL9jRl.png) | Rare | 5.7x28mm | Low | CQ Collimators | Very High |
 
 ***
 
