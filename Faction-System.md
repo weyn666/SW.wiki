@@ -40,7 +40,7 @@ The alliance includes classes such as:
 ### 🠖 Ranger
 ![](https://i.imgur.com/sUwJvVF.jpg)
 
-**The Rangers** - are a unique representation of law and order in this lawless apocalypse world, ready to help those in need and punish criminals. It's all about valor and honor.
+**The Rangers** - a unique representation of law and order in this lawless apocalypse world, ready to help those in need and punish criminals. It's all about valor and honor.
 The Rangers have an exclusive armor perk and also start with decent medical equipment. On the 3rd and 4th levels, they even acquire a medical belt, which is quite effective and can replace a substantial amount of medical supplies. They spawn with different pistols.
 
 _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of their faction. This class is more suited for an active combat style, but players need to be attentive to their targets. Accidentally killing a teammate can result in a significant progression penalty and label you as a traitor. Recommended to know the appearance of your allies and your class, from a traitor to the fourth level._
@@ -73,7 +73,7 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 ### 🠖 Nomad
 ![](https://i.imgur.com/f4tjf17.jpg)
 
-**The Nomads** - are wanderers, travelers, and are well-prepared for their lifestyle. They don't like staying in one place for too long, they are constantly on the move and exploring. This is the only class that starts with own dog right from the spawn, which is very useful and becomes even more so as the character levels up. The higher the character's level, the more experienced their four-legged companion becomes. They also have some survival supplies and a hunting rifles at spawn. On the 3rd and 4th levels Nomads have a custom Nomad Allice Pack with impressive carrying capacity. The Nomad class is the only one with an ability that includes a higher speed of healing during rest, which increases with each level. At levels 3 and 4 Nomads have a passive healing perk with really good ratio, that works without the need for resting.
+**The Nomads** - wanderers, travelers, and are well-prepared for their lifestyle. They don't like staying in one place for too long, they are constantly on the move and exploring. This is the only class that starts with own dog right from the spawn, which is very useful and becomes even more so as the character levels up. The higher the character's level, the more experienced their four-legged companion becomes. They also have some survival supplies and a hunting rifles at spawn. On the 3rd and 4th levels Nomads have a custom Nomad Allice Pack with impressive carrying capacity. The Nomad class is the only one with an ability that includes a higher speed of healing during rest, which increases with each level. At levels 3 and 4 Nomads have a passive healing perk with really good ratio, that works without the need for resting.
 
 _In terms of gameplay: this class offers a good balance between combat capabilities and exploration, complemented by their trusty dog. They are effective at self-healing and come equipped with one of the best spawn backpacks. However, players should exercise caution and protect their dog during battles, as losing the dog can result in losing a certain number of points._
 
@@ -107,7 +107,7 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 ### 🠖 Survivalist
 ![](https://i.imgur.com/aP8xDSE.jpg)
 
-**The Survivalists** - are like ghosts, inhabitants of the wilderness and pacifists but if necessary they can defend themselves. Don't assume they pose no threat. This class prefers to remain unnoticed by human eyes, staying away from battlefields and active map points and excels at hiding aided by their ghillie suit. They carry tranquilizing ammunition and weaponry. They move more stealthily among zombies than other classes.
+**The Survivalists** - ghosts, inhabitants of the wilderness and pacifists but if necessary they can defend themselves. Don't assume they pose no threat. This class prefers to remain unnoticed by human eyes, staying away from battlefields and active map points and excels at hiding aided by their ghillie suit. They carry tranquilizing ammunition and weaponry. They move more stealthily among zombies than other classes.
 
 _In terms of gameplay: the Survivalist class is more oriented toward PvE compared to other classes. It is well-suited for players who enjoy exploring the map extensively and not engaging in big combat, preferring not to initiate any aggressive actions. They have a ghillie suit starting from the second level and are effectively camouflaged from zombies. However, they incur significant penalties for death regardless of the cause. It's important to be cautious when playing this class as it can be challenging to grasp its concept correctly. They have tranquilizer bolts and a pistol (spawn with the tranq pistol start from level 2), which allows them to incapacitate players, but it's essential not to use this against allies as it can negatively impact your points._
 
@@ -149,7 +149,7 @@ The faction includes classes such as:
 ### 🠖 Outlaw
 ![](https://i.imgur.com/gCROvz8.jpg)
 
-**The Outlaws** - are post-apocalyptic anarchists trying to build their new world based on their own vision. They are bandits, raiders who prefer to engage in battles for influence and are loyal only to their ideology. They specialize in explosives, of various scales and methods. They have a fragile alliance with the Scavengers. They always have a grenade without a pin specially for you so do not trust them. They often work in groups.
+**The Outlaws** - post-apocalyptic anarchists trying to build their new world based on their own vision. They are bandits, raiders who prefer to engage in battles for influence and are loyal only to their ideology. They specialize in explosives, of various scales and methods. They have a fragile alliance with the Scavengers. They always have a grenade without a pin specially for you so do not trust them. They often work in groups.
 
 _In terms of gameplay: the Outlaws are a PVP class in their faction. If you want to actively create combat situations and fight, raid and use not only firearms but also explosives, this is class for you. Shooting other Outlaws has fewer consequences due to the anarchic nature of the faction, but I don't recommend using this as a way to resolve disputes, as it can still lead to you becoming a traitor. At higher levels, they have explosive vests and grenades, as well as custom backpacks. This class has a passive skill that reduces weapon recoil more and more with each level. IED drone perk is insane. 
 The Outlaw class is quite effective, especially in the early stages of the game._
