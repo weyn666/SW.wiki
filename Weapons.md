@@ -155,4 +155,4 @@
 | Barrett M82A1 | ![](https://i.imgur.com/gW7sZu7.png) | Very Rare | .50BMG | Very High | Modern Scopes, Bipod, Rifle Ghillie | High | Anti-vehicle, Low precision |
 | Accuracy International AW50 | ![](https://i.imgur.com/aWIDNi3.png) | Special | .50BMG | High | .50 Elite Alpha Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
 | Drake Stalker Mk15 Slam | ![](https://i.imgur.com/wtYLa9C.png) | Special | .50BMG | High | .50 Elite Alpha Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
-| GM-6 Lynx | ![]() | Special | 12.7x108 | Very High | Modern Scopes | Medium | Extreme precision, Anti-materiel |
+| GM-6 Lynx | ![](https://steamuserimages-a.akamaihd.net/ugc/941707357838308790/D066016CA87E320E607D59E4A386C74959A1C012/) | Special | 12.7x108 | Very High | Modern Scopes | Medium | Extreme precision, Anti-materiel |
