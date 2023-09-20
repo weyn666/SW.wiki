@@ -99,8 +99,8 @@
 | Remington 300 | ![](https://i.imgur.com/aLCvmou.png) | Common | .300Blackout | Low | 5.56 Suppressors, Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low |
 | Old CZ-550 | ![](https://i.imgur.com/Wu6up7M.png) | Common | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
 | CZ-MC550 | ![](https://i.imgur.com/HRcGlWV.png) | Common | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
-| Winchester 70 | ![](https://i.imgur.com/15ebggm.png) | Rare | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
-| Winchester 70 Match Grade | ![](https://i.imgur.com/fRopz0P.png) | Very Rare | .300Winmag | High | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
+| Winchester 70 | ![](https://i.imgur.com/15ebggm.png) | Rare | .30-06 | Medium | Hunting Suppressor, Multicaliber Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
+| Winchester 70 Match Grade | ![](https://i.imgur.com/fRopz0P.png) | Very Rare | .300Winmag | High | Hunting Suppressor, Multicaliber Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
 | CZ-HA550 Hunter | ![](https://i.imgur.com/m15L8Kj.png) | Very Rare | .300Winmag | Medium | Hunting Suppressor, Multicaliber Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low |
 
 
