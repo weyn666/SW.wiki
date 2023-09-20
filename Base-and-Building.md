@@ -17,7 +17,7 @@ _After you've finished looting all the necessary items do double-click on the bl
 
 ***
 # Outside stashes:
-## **Military Crate**. 
+## **Military Crate**
 The box with the smallest capacity can be burned with matches.
 
 **To create you need to have**:
@@ -28,7 +28,7 @@ The box with the smallest capacity can be burned with matches.
 
 Example how the Military Crate looks (on the screenshot its Ranger crate):[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554730534/8031AA4463884DF17BA135E18F7CD2AC72A47EF9)
 
-## **Military Cache**. 
+## **Military Cache**
 The largest storage capacity among the outside stashes, covered by the mesh net. It can be set on fire with matches.
 
 **To create you need to have**:
@@ -40,7 +40,7 @@ The largest storage capacity among the outside stashes, covered by the mesh net.
 
 Example how the Military Cache looks (on the screenshot its Ranger cache):[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554744213/ADE815AB31C064D9FDC8A7641C851D483BC97BC9)
 
-## **Iron Safe**. 
+## **Iron Safe**
 The medium storage capacity among all possible outside storages, it has password protection and can only be destroyed by an explosion. The safe can also be installed inside your house, unlike other indoor storages, the safe will can be not destroyed after a successful raid on your house (random). It will remain inside even when the haven will be unlocked.
 
 **To create you need to have**:
@@ -50,7 +50,7 @@ The medium storage capacity among all possible outside storages, it has password
 
 Example how the Safe looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554756013/84681639FE7E92623462307CB671F39ABFDCE295/)
 
-## **Secret Stash** .
+## **Secret Stash**
 The smallest capacity among all outside storages but it has very good camouflage.
 
 **To create you need to have**:
@@ -63,7 +63,7 @@ Example how the Secret Stash looks:[SCREEN](https://steamuserimages-a.akamaihd.n
 ***
 
 # Haven storages:
-## **Chest**. 
+## **Chest**
 It has good storage capacity and you can get one for free when you locked own haven.
 
 **To create you need to have**:
@@ -75,7 +75,7 @@ It has good storage capacity and you can get one for free when you locked own ha
 
 Example how the Chest looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554779848/4BDCD227585E066B927570B72E818460C1ACE9A5/)
 
-## **Gun Cabinet**. 
+## **Gun Cabinet**
 It has good storage capacity but is more suitable for storing ammo, weapons and modules for them.
 
 **To create you need to have**:
