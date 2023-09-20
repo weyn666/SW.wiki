@@ -105,7 +105,7 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 ***
 
 ### 🠖 Survivalist
-![](https://cdn.discordapp.com/attachments/879064505076838450/975483934546735205/survivalist.jpg)
+![](https://i.imgur.com/aP8xDSE.jpg)
 
 **The Survivalists** - are like ghosts, inhabitants of the wilderness and pacifists but if necessary they can defend themselves. Don't assume they pose no threat. This class prefers to remain unnoticed by human eyes, staying away from battlefields and active map points and excels at hiding aided by their ghillie suit. They carry tranquilizing ammunition and weaponry. They move more stealthily among zombies than other classes.
 
@@ -147,7 +147,7 @@ The faction includes classes such as:
 ***
 
 ### 🠖 Outlaw
-![](https://cdn.discordapp.com/attachments/879064505076838450/975483967736274944/SW2_Outlaw.png)
+![](https://i.imgur.com/gCROvz8.jpg)
 
 **The Outlaws** - are post-apocalyptic anarchists trying to build their new world based on their own vision. They are bandits, raiders who prefer to engage in battles for influence and are loyal only to their ideology. They specialize in explosives, of various scales and methods. They have a fragile alliance with the Scavengers. They always have a grenade without a pin specially for you so do not trust them. They often work in groups.
 
@@ -218,7 +218,7 @@ The Stalkers are represented by a single class:
 ***
 
 ### 🠖 Hunter
-![](https://cdn.discordapp.com/attachments/879064505076838450/975484033251303475/SW2_Hunter.png)
+![](https://i.imgur.com/wwHZSKU.jpg)
 
 **The Hunters** - free for all class. Known for their ruthless and psychopathic tendencies. These biggest killers in the apocalyptic world are indifferent to how others feel or think about them and they are driven solely by the desire for violence and bloodshed. It's a rare moment to find Hunters in a group due to their merciless attitude toward all classes, even to other Hunters. They have no values or ideals. Hunters have increased movement speed and higher regeneration when consuming human meat. Additionally, they can hear the heartbeat of other players within a certain radius while under the influence of consuming human meat.
 
