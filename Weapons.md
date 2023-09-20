@@ -170,6 +170,20 @@
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |  | ![]() |  |  |  |  |  |  |
+| Mk12 SPR | ![](https://i.imgur.com/02HfbBA.png) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, +2% muzzle velocity |
+| Mk12 SPR Mod 1 | ![](https://i.imgur.com/lDDR1Hn.png) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, Fine weapon control, +5% muzzle velocity |
+| MX Marksman | ![](https://i.imgur.com/ZgnEPVD.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
+| MXM SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/4/43/Arma3-render-mxmblack.png/revision/latest/scale-to-width-down/250?cb=20191019041630) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
+| M14 DMR | ![](https://i.imgur.com/kwPIPBT.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision, +1% muzzle velocity |
+| M14 RIS DMR | ![](https://i.imgur.com/kwPIPBT.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, Fine weapon stability, +1% muzzle velocity |
+| G36 DMR | ![](https://i.imgur.com/H9jG8YD.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision, High fire rate |
+| M21 Super Match | ![](https://i.imgur.com/BQmASkJ.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, +3% muzzle velocity |
+| M25 White Feather | ![](https://i.imgur.com/WCBnvrL.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, +4% muzzle velocity |
+| SR-25 | ![](https://i.imgur.com/pKA0MML.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +4% muzzle velocity |
+| M110 SASS | ![](https://i.imgur.com/EU5hMT9.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +5% muzzle velocity |
+| SVD | ![](https://i.imgur.com/5DEZbgS.png) | Rare | 7.62x54 | Medium | Rotor43 Suppressor, PSO Scopes, Bipod, Rifle Ghillie | Medium | High precision, +2% muzzle velocity |
+| SVDM | ![](https://i.imgur.com/ZDingJO.png) | Very Rare | 7.62x54 | Low | Rotor43 Suppressor, Modern Scopes, Rifle Ghillie | Medium | A-class precision, +4% muzzle velocity |
+| SVDK | ![](https://i.imgur.com/AXdPWGp.png) | Very Rare | 9.3x64 | High | Modern Scopes, Bipod, Rifle Ghillie | Medium | Armor penetration, Medium precision |
 
 ***
 
