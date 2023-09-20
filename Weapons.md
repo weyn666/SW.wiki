@@ -45,7 +45,7 @@
 | Smith&Wesson .45 |![](https://i.imgur.com/LBJo4lS.png) | Common | .45ACP Rounds | Low | No Attachment Support | 
 | Smith&Wesson .500 |![](https://i.imgur.com/Mq5N9oM.png) | Rare | .500Magnum | High | M8 Pistol Scope | 
 
-### SMG's
+### SMG
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | MP5 |![](https://i.imgur.com/1UuJ3K6.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators | Medium |
