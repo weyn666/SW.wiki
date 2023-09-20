@@ -16,9 +16,9 @@
 ***
 
 ## Throwable
-| Name | UI | Rarity | Radius |
-| :---: | :---: | :---: | :---: |
-|  |  |  |  |
+| Name | UI | Rarity | Radius | Effect |
+| :---: | :---: | :---: | :---: | :---: |
+|  |  |  |  |  |
 
 ***
 
