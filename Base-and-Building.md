@@ -7,15 +7,15 @@ You can have only one haven and you can lock it using the "**Blueprint Haven Loc
 ***
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156124554700992/8DB3C4F561324F41821DDC6F1740D811D64F131A/)
 **Caches, crates or stashes, safes that are created exclusively outside your haven**:
-* Military Crate
-* Military Cache
-* Iron Safe (the only one that has an exception and also can be created inside your home)
-* Stash
+* **Military Crate**
+* **Military Cache**
+* **Iron Safe** (the only one that has an exception and also can be created inside your home)
+* **Secret Stash**
 
 **Storages that are exclusively installed inside your haven**:
-* Chest
-* Gun Cabinet
-* Iron Safe
+* **Chest**
+* **Gun Cabinet**
+* **Iron Safe**
 
 _Scavengers build more capacious boxes, caches, or storage units of any type._
 
