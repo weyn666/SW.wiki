@@ -1,41 +1,36 @@
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155758329075621/CA487179638B26CF4DB81C3090BCBA863E05D7C9/)
-### Группы
-В моде представлена возможность кооперироваться в группу, возможность работает исключительно внутри своей фракции, вражеские классы не могут присоединится к группе.
+### Groups
+Second Wind mod has the possibility to cooperate in a group, the possibility works exclusively between players of same faction, players from hostile factions cannot join the group.
 
-Чтобы создать группу вам нужно подойти к игроку и отправить ему предложение присоединится к вам через "Add Group". Приглашать игроков может любой участник вашей группы.
-Из группы можно выйти с помощью горячей клавиши (настраивается в настройках клавиатуры, пункт "SecondWind Controls" - "Leave Group").
+To create a group, you need to approach a player and send them an invitation to join you through action "**Add to Group**".
+Any member of your group can invite other players from your faction. You can exit the group using a hotkey (configurable in the game keyboard settings in"**!SECOND WIND**" tab - "**Leave Group**" key).
 
-Будучи в группе вы можете наблюдать значки класса ваших товарищей это позволяет гораздо проще ориентироваться в самых разных ситуациях. Значки товарищей видно начиная с дистанции 1.500м, значки и ник с 1.000м, так же видно значок когда ваш товарищ находится в транспорте.
+While you in a group, you can observe the class icons of group members, which makes it much easier to orient yourself in various situations. You can see your teammates icons starting from a distance of 1500 meters, their icons and usernames from 1000 meters, and you can also see the icon when your teammates in a vehicle.
 
-### Легионы
-Легионы это те же кланы, юниты, создаваемые как с помощью сайта armasquads так и через arma units. Позволяет наблюдать значки ваших товарищей сразу же после захода на сервер и без лишних действий с добавлениями в группу.
+### Legions
+Legions/clans/squads can be created either through the **armasquads** website or through **armaunits**. Legions allow you to observe the icons of your teammates immediately upon joining the server, without the need for additional actions such as adding them to a group.
+**Note**: A legion will not display the icon of your squadmates if they are playing for an enemy faction.
 
-Легионы всегда отображаются при "осмотре" тела, потому ваши противники заведомо могут понимать сколько участников в вашей перестрелке, если осмотрят тело вашего легионера.
-По остальному функционалу легион ничем не отличается, просто является более комфортным, но имеет вот такой вот нюанс в виде малейшей информации, простая группа не дает такой информации.
-
-Примечание
-Легион не будет отображать значок вашего друга, если он играет за вражескую фракцию.
-
-### Методы создания легиона
-**Есть два способа создать собственный легион**:
+### How to create
+**There are two ways to create your own legion**:
 
 **Arma Units**
-1. Заходим на https://units.arma3.com/
-2. Авторизируемся через стим.
-3. Создаем собственный отряд.
-4. Обязательно заполняем поле с эмейл адресом.
-5. Приглашаем, принимаем ваших друзей в отряд.
-6. При запуске Армы, в лаунчере выбираем ваш созданный отряд.
-7. Проверяем наш отряд в настройках игрового профиля, вкладка отряд.
-8. Заходим, играем и видим значки.
+1. Go to https://units.arma3.com/.
+2. Log in through Steam.
+3. Create your own unit.
+4. Make sure to fill in the email address field.
+5. Invite and accept your friends into the unit.
+6. When launching Arma, in the launcher, select your created unit.
+7. Check your unit in the game profile settings, under the "Unit" tab.
+8. Join the server, play, and enjoy the capabilities of the legion.
 
 
 **Armasquads**
-1. Заходим на https://armasquads.com/
-2. Проходим легкую регистрацию и авторизируемся на аккаунт.
-3. В меню что в правой верхней части сайта выбираем вкладку "Squads".
-4. Ждем на кнопку создания отряда.
-5. Заполняем все важные поля на свой вкус, тут логотип и эмейл не обязателен как в случае с арма юнитс.
-6. После завершения мы видим наш отряд, нас интересует ссылка на него, именно ее нам нужно будет давать всем кого мы хотим добавить в легион.
+1. Go to https://armasquads.com/
+2. Complete a simple registration and log in to your account.
+3. In the menu located in the upper right corner of the website, select the "Squads" tab.
+4. Click on the "Create Squad" button.
+5. Fill in all the important fields to your liking; here, the logo and email are not mandatory, unlike in the case of ArmA Units.
+6. After completing this you will see your new squad, and what interests us is the link to it. This link you will need to give to anyone you want to add to the legion. Of course, you will need to add each member on the website.
 
-**Ссылка вставляется в поле URL Отряда, которое находится в настройках игрового профиля, вкладка отряд. Взамен нам требуется айди персонажа (циферки что в неизменяемом поле рядом) чтоб добавить нашего друга в легион на сайте через вкладку "Members".**
+**You need to put squad link into the "Unit URL" field, which can be found in the game profile settings, under the "Unit" tab. You will need the character's ID (the numbers in the unchangeable field nearby) to add your friend or yourself to the legion on the website through the "Members" tab.**
