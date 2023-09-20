@@ -48,6 +48,6 @@
 ### SMG's
 | Name | UI | Rarity | Ammunition | Recoil | Attachments |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| MP5 |![](https://i.imgur.com/1UuJ3K6.png) | Common | 9x19mm | Low | 9mm Suppressors, CQB Collimators |
-| Kriss Vector |![](#) | Common | .45ACP | Low | .45 Suppressors, CQB Collimators |
+| MP5 |![](https://i.imgur.com/1UuJ3K6.png) | Common | 9x19mm | Low | 9mm Suppressors, CQ Collimators |
+| Kriss Vector |![](#) | Common | .45ACP | Low | .45 Suppressors, CQ Collimators |
 | FN P90 |![](#) | Common | 5.7x28mm | Low | CQB Collimators |
