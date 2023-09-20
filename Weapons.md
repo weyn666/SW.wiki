@@ -18,7 +18,7 @@
 
 ### Pistols
 | Name | Rarity | Ammunition | Recoil | Attachments |
-| :---: | :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: |
 |  [Beretta M9](#) ![](https://i.imgur.com/6F9Aa50.png) | Common | 9x19mm | Low | 9mm Suppressors | 
 | [Beretta M9 Tactical](#) ![](https://i.imgur.com/G4qAP75.png)  | Very Rare | 9x19mm | Medium Low | 9mm Suppressors, Pistol Flashlights | 
 |  [Chiappa Rhino 44](#) ![](https://i.imgur.com/AnDiY9E.png) | Common | .44Magnum | High | ![](https://i.imgur.com/Q6zYX6v.jpg) | Yorris, MRD | 
