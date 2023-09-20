@@ -1,4 +1,4 @@
-# Weapons type list:
+# Navigation:
 | Type | Name |
 | :---: | :---: | 
 | ![](https://i.imgur.com/qhHBCY8.png) | [Melee]() |
