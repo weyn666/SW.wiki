@@ -45,7 +45,7 @@
 | Glock 17 |![](https://i.imgur.com/yc7jMpj.png) | Common | 9x19mm | Low | 9mm Suppressors | 
 | Glock 18 |![](https://i.imgur.com/2FmWFrP.png) | Rare | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors | 
 | Beretta M9 |![](https://i.imgur.com/6F9Aa50.png) | Common | 9x19mm | Low | 9mm Suppressors | 
-| Sig Sauer P220 |![](https://i.imgur.com/Q6o2XqBs.png) | Common | 9x19mm | Low | 9mm Suppressors | 
+| Sig Sauer P220 |![](https://i.imgur.com/Q6o2XqB.png) | Common | 9x19mm | Low | 9mm Suppressors | 
 | Beretta M9Tac |![](https://i.imgur.com/G4qAP75.png)  | Rare | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors, Pistol Flashlight | 
 | Micro Uzi |![](https://i.imgur.com/865UKdk.png) | Rare | 9x19mm | Low | 9mm Suppressors, Pistol Flashlight | 
 | Colt M1911 |![](https://i.imgur.com/bsX2MjE.png)| Common | .45ACP |  Low | .45 Suppressors | 
