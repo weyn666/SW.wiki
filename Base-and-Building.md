@@ -21,7 +21,7 @@ After destroying the haven, some crates may have been destroyed by explosions, w
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156124554700992/8DB3C4F561324F41821DDC6F1740D811D64F131A/)
 
-**In the Second Wind mod there is the possibility to build various types of storage for collect items. The total limit on the servers goes up to 14 storages for each player, including both indoor and outdoor storage containers.**
+**In the Second Wind mod there is the possibility to build various types of storages. The total limit on the servers goes up to 14 storages for each player, including both indoor and outdoor storage containers.**
 
 **Caches, crates or stashes, safes that are created exclusively outside your haven**:
 * **Military Crate**
@@ -88,7 +88,7 @@ Example how the Secret Stash looks:[SCREEN](https://steamuserimages-a.akamaihd.n
 
 # Haven storages:
 ## **Chest**
-It has good storage capacity and you can get one for free when you locked own haven.
+It has good storage capacity and you get one for free when you create your haven.
 
 **To create you need to have**:
 * Blueprint Haven Chest
@@ -100,7 +100,7 @@ It has good storage capacity and you can get one for free when you locked own ha
 Example how the Chest looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554779848/4BDCD227585E066B927570B72E818460C1ACE9A5/)
 
 ## **Gun Cabinet**
-It has good storage capacity but is more suitable for storing ammo, weapons and modules for them.
+It has good storage capacity but is more suitable for storing ammo, weapons and attachments for them.
 
 **To create you need to have**:
 * Blueprint Haven Gun Cabinet
