@@ -5,7 +5,7 @@ There are more than 30 types of houses on different maps which can be locked as 
 ![](https://cdn.discordapp.com/attachments/927808416200667168/927808555543830558/houses.png)
 You can have only one haven and you can lock it using the "**Blueprint Haven Locking Kit**" that you have in your inventory when you spawn. When you complete locking your own haven you receive a free storage to store your items. Of course you can also build new storage using blueprints.
 
-## **Base Raiding**:
+## **Base Raiding**
 **You need to destroy all levels of reinforcement to complete a haven raid.**
 Theoretically, it's possible to destroy all levels of haven reinforcement in one game session but this is quite difficult.. To destroy a haven, you can use various vehicles (which should be fully fueled) or crafted explosives available to the Outlaw class. An AT mine, Rambo bolts, or GL grenades can also be effective. The effectiveness of a vehicle explosion is determined by the capacity of the fuel tank, the larger the fuel tank, the more fuel it can store, resulting in bigger and more powerful damage from the explosion. Fuel trucks and heavy military vehicles are suitable for this purpose, but you can also achieve the same result with a large number of civilian vehicles.
 
