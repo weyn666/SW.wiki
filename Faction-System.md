@@ -70,8 +70,8 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 
 **Ranger like all other classes have the ability to wear custom clothing at level 4.**
 **Custom clothing that can be found in loot**:
-[Ranger level 4 (Classic)](https://i.imgur.com/r3HfcAU.png)
-[Ranger level 4 (Shirt)](https://i.imgur.com/o9939KF.png)
+* [Ranger level 4 (Classic)](https://i.imgur.com/r3HfcAU.png)
+* [Ranger level 4 (Shirt)](https://i.imgur.com/o9939KF.png)
 
 ***
 
