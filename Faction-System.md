@@ -70,8 +70,8 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 
 **Ranger like all other classes have the ability to wear custom clothing at level 4.**
 **Custom clothing that can be found in loot**:
-![Ranger level 4 (Classic)](https://i.imgur.com/r3HfcAU.png)
- Ranger level 4 (Shirt) | ![](https://i.imgur.com/o9939KF.png) |
+[Ranger level 4 (Classic)](https://i.imgur.com/r3HfcAU.png)
+[Ranger level 4 (Shirt)](https://i.imgur.com/o9939KF.png)
 
 ***
 
@@ -109,9 +109,8 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 
 **Nomad like all other classes have the ability to wear custom clothing at level 4.**
 **Custom clothing that can be found in loot**:
-| Name | Visual | Name | Visual |
-| :---: | :---: | :---: | :---: |
-| Nomad level 4 (Desert) | ![](https://i.imgur.com/65FRAjV.png) | Nomad level 4 (Camo) | ![](https://i.imgur.com/zBNGn7Z.png) |
+[Nomad level 4 (Desert)](https://i.imgur.com/65FRAjV.png)
+[Nomad level 4 (Camo)](https://i.imgur.com/zBNGn7Z.png)
 
 ***
 
@@ -191,9 +190,9 @@ The Outlaw class is quite effective, especially in the early stages of the game.
 
 **Outlaw like all other classes have the ability to wear custom clothing at level 4.**
 **Custom clothing that can be found in loot**:
-| Name | Visual | Name | Visual | Name | Visual |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| Outlaw level 4 (Warlord) | ![](https://i.imgur.com/JIJBV8i.png) | Outlaw level 4 (Classic(Woodland)) | ![](https://i.imgur.com/s9IkIAw.png) | Outlaw level 4 (Classic(Takistan)) | ![](https://i.imgur.com/3PooiCI.png) |
+[Outlaw level 4 (Warlord)](https://i.imgur.com/JIJBV8i.png)
+[Outlaw level 4 (Classic(Woodland))](https://i.imgur.com/s9IkIAw.png)
+[Outlaw level 4 (Classic(Takistan))](https://i.imgur.com/3PooiCI.png)
 
 ***
 
@@ -229,10 +228,10 @@ _In terms of gameplay: this class is suitable for those who enjoy looting and ar
 
 **Scavenger like all other classes have the ability to wear custom clothing at level 4.**
 **Custom clothing that can be found in loot**:
-| Name | Visual | Name | Visual | Name | Visual | Name | Visual |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Scavenger level 4 (Crow) | ![](https://i.imgur.com/jjzPXeP.png) | Scavenger level 4 (Strands) | ![](https://i.imgur.com/aiGvWMj.png) | Scavenger level 4 (Snow) Only for winter maps | ![](https://i.imgur.com/2aTp7mM.png) | Scavenger level 4 (FullJungle)
-Only for Tanoa | ![](https://i.imgur.com/jMCPIgN.png) |
+[Scavenger level 4 (Crow)](https://i.imgur.com/jjzPXeP.png)
+[Scavenger level 4 (Strands)](https://i.imgur.com/aiGvWMj.png)
+[Scavenger level 4 (Snow) Only for winter maps](https://i.imgur.com/2aTp7mM.png)
+[Scavenger level 4 (FullJungle) Only for Tanoa](https://i.imgur.com/jMCPIgN.png)
 
 ***
 
@@ -270,9 +269,10 @@ _In terms of gameplay: this class is a literal headhunter, psychopath, and hunte
 
 **Hunter like all other classes have the ability to wear custom clothing at level 4.**
 **Custom clothing that can be found in loot**:
-| Name | Visual | Name | Visual | Name | Visual | Name | Visual |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Hunter level 4 (Tiger Stripe) | ![](https://i.imgur.com/Kh7bcbI.png) | Hunter level 4 (Desert DDPAT) | ![](https://i.imgur.com/tbJFC8l.png) | Hunter level 4 (Classic(Urban)) | ![](https://i.imgur.com/NI4OoPs.png) | Hunter level 4 (Classic(Bloody Marpat)) | ![](https://i.imgur.com/VSKNsH2.png) |
+[Hunter level 4 (Tiger Stripe)](https://i.imgur.com/Kh7bcbI.png)
+[Hunter level 4 (Desert DDPAT)](https://i.imgur.com/tbJFC8l.png)
+[Hunter level 4 (Classic(Urban))](https://i.imgur.com/NI4OoPs.png)
+[Hunter level 4 (Classic(Bloody Marpat))](https://i.imgur.com/VSKNsH2.png)
 
 ***
 
