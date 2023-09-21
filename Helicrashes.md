@@ -3,7 +3,7 @@ Helicrashes - events that happens during the game session between restarts. At h
 Helicrashes always spawn with a group of zombies, so sometimes you need to work a bit to get the loot. :)
 
 **Sometimes you can find rare weapons there, such as:**
-* GM-6 Lynx - .50BMG
+* GM-6 Lynx - 12.7x108
 * Cheytac M200 - .408Chey
 * AWSM - .338 Lapua Magnum
 * Haenel RS-9 - .338 Lapua Magnum
