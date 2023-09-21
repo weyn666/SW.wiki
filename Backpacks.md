@@ -1,7 +1,6 @@
 **From smaller to bigger capacity**
 | Name | UI | Rarity | Capacity | Mass |
 | :---: | :---: | :---: | :---: | :---: |
-|  | ![](#) |  |  |  |
 | Civilian Backpack | ![](https://i.imgur.com/JJIPMBa.png) | Very Common | 100 | 80 |
 | Old Camping Backpack | ![](https://i.imgur.com/Gt7vegs.png) | Faction Specific | 110 | 70 |
 | Sport Bag | ![](https://i.imgur.com/eoGstt6.png) | Very Common | 120 | 80 |
