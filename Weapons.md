@@ -12,8 +12,7 @@
 | [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
 | [Marksman Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
 | [Sniper Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
-| [Toolbelts](#) |
-| [Scopes](#) |
+| [Ammo](#) |
 
 ***
 
