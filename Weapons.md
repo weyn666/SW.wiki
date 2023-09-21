@@ -169,7 +169,6 @@
 ## Marksman Rifles
 | Name | UI | Rarity | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|  | ![]() |  |  |  |  |  |  |
 | Mk12 SPR | ![](https://i.imgur.com/02HfbBA.png) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, +2% muzzle velocity |
 | Mk12 SPR Mod 1 | ![](https://i.imgur.com/lDDR1Hn.png) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, Fine weapon control, +5% muzzle velocity |
 | MX Marksman | ![](https://i.imgur.com/ZgnEPVD.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
