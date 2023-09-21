@@ -230,7 +230,7 @@ _In terms of gameplay: this class is suitable for those who enjoy looting and ar
 
 **Scavenger like all other classes have the ability to wear custom clothing at level 4.**
 **Custom clothing that can be found in loot**:
-| Name | Visual | Name | Visual | Name | Visual |
+| Name | Visual | Name | Visual | Name | Visual | Name | Visual |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Scavenger level 4 (Crow) | ![](https://i.imgur.com/jjzPXeP.png) | Scavenger level 4 (Strands) | ![](https://i.imgur.com/aiGvWMj.png) | Scavenger level 4 (Snow) Only for winter maps | ![](https://i.imgur.com/2aTp7mM.png) | Scavenger level 4 (FullJungle)
 Only for Tanoa | ![](https://i.imgur.com/jMCPIgN.png) |
@@ -271,7 +271,7 @@ _In terms of gameplay: this class is a literal headhunter, psychopath, and hunte
 
 **Hunter like all other classes have the ability to wear custom clothing at level 4.**
 **Custom clothing that can be found in loot**:
-| Name | Visual | Name | Visual | Name | Visual |
+| Name | Visual | Name | Visual | Name | Visual | Name | Visual |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Hunter level 4 (Tiger Stripe) | ![](https://i.imgur.com/Kh7bcbI.png) | Hunter level 4 (Desert DDPAT) | ![](https://i.imgur.com/tbJFC8l.png) | Hunter level 4 (Classic(Urban)) | ![](https://i.imgur.com/NI4OoPs.png) | Hunter level 4 (Classic(Bloody Marpat)) | ![](https://i.imgur.com/VSKNsH2.png) |
 
