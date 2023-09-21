@@ -68,8 +68,8 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 * Shooting at dogs, whether they belong to you, other Rangers, or allied classes.
 * Tie or tranquilizing other Rangers or allied classes especially allowing them to die in this state.
 
-Ranger like all other classes have the ability to wear custom clothing at level 4.
-Custom clothing that can be found in loot:
+**Ranger like all other classes have the ability to wear custom clothing at level 4.**
+**Custom clothing that can be found in loot**:
 | Name | Visual | Name | Visual |
 | :---: | :---: | :---: | :---: |
 | Ranger level 4 (Classic) | ![](https://i.imgur.com/r3HfcAU.png) | Ranger level 4 (Shirt) | ![](https://i.imgur.com/o9939KF.png) |
@@ -108,8 +108,8 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 * Allowing your dog to die.
 * Tie or tranquilizing other Nomads or allied classes especially allowing them to die in this state.
 
-Nomad like all other classes have the ability to wear custom clothing at level 4.
-Custom clothing that can be found in loot:
+**Nomad like all other classes have the ability to wear custom clothing at level 4.**
+**Custom clothing that can be found in loot**:
 | Name | Visual | Name | Visual |
 | :---: | :---: | :---: | :---: |
 | Nomad level 4 (Desert) | ![](https://i.imgur.com/65FRAjV.png) | Nomad level 4 (Camo) | ![](https://i.imgur.com/zBNGn7Z.png) |
@@ -146,8 +146,8 @@ _In terms of gameplay: the Survivalist class is more oriented toward PvE compare
 * Tie or tranquilizing other Survivalists or allied classes especially allowing them to die in this state.
 * Dying by any reason, death results in significant penalties, so it's essential to avoid this.
 
-Survivalist like all other classes have the ability to wear custom clothing at level 4.
-Survivalist have A LOT of different camo variations for their ghillies that can be found in loot.
+**Survivalist like all other classes have the ability to wear custom clothing at level 4.**
+**Survivalist have A LOT of different camo variations for their ghillies that can be found in loot.**
 
 ***
 
@@ -190,8 +190,8 @@ The Outlaw class is quite effective, especially in the early stages of the game.
 * Shooting at dogs, whether they belong to you, other Outlaws or Scavengers.
 * Tie or tranquilizing other Outlaws or Scavengers especially allowing them to die in this state.
 
-Outlaw like all other classes have the ability to wear custom clothing at level 4.
-Custom clothing that can be found in loot:
+**Outlaw like all other classes have the ability to wear custom clothing at level 4.**
+**Custom clothing that can be found in loot**:
 | Name | Visual | Name | Visual | Name | Visual |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | Outlaw level 4 (Warlord) | ![](https://i.imgur.com/JIJBV8i.png) | Outlaw level 4 (Classic(Woodland)) | ![](https://i.imgur.com/s9IkIAw.png) | Outlaw level 4 (Classic(Takistan)) | ![](https://i.imgur.com/3PooiCI.png) |
@@ -228,8 +228,8 @@ _In terms of gameplay: this class is suitable for those who enjoy looting and ar
 * Shooting at dogs, whether they belong to you, other Scavengers or Outlaws.
 * Tie or tranquilizing other Scavengers or Outlaws especially allowing them to die in this state.
 
-Scavenger like all other classes have the ability to wear custom clothing at level 4.
-Custom clothing that can be found in loot:
+**Scavenger like all other classes have the ability to wear custom clothing at level 4.**
+**Custom clothing that can be found in loot**:
 | Name | Visual | Name | Visual | Name | Visual |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Scavenger level 4 (Crow) | ![](https://i.imgur.com/jjzPXeP.png) | Scavenger level 4 (Strands) | ![](https://i.imgur.com/aiGvWMj.png) | Scavenger level 4 (Snow) Only for winter maps | ![](https://i.imgur.com/2aTp7mM.png) | Scavenger level 4 (FullJungle)
@@ -269,8 +269,8 @@ _In terms of gameplay: this class is a literal headhunter, psychopath, and hunte
 * Any interaction, cooperation with enemy classes, ride together in the same vehicle with them.
 * Dying from other players.
 
-Hunter like all other classes have the ability to wear custom clothing at level 4.
-Custom clothing that can be found in loot:
+**Hunter like all other classes have the ability to wear custom clothing at level 4.**
+**Custom clothing that can be found in loot**:
 | Name | Visual | Name | Visual | Name | Visual |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Hunter level 4 (Tiger Stripe) | ![](https://i.imgur.com/Kh7bcbI.png) | Hunter level 4 (Desert DDPAT) | ![](https://i.imgur.com/tbJFC8l.png) | Hunter level 4 (Classic(Urban)) | ![](https://i.imgur.com/NI4OoPs.png) | Hunter level 4 (Classic(Bloody Marpat)) | ![](https://i.imgur.com/VSKNsH2.png) |
