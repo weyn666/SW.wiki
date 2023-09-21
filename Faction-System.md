@@ -68,6 +68,11 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 * Shooting at dogs, whether they belong to you, other Rangers, or allied classes.
 * Tie or tranquilizing other Rangers or allied classes especially allowing them to die in this state.
 
+| Name | Visual |
+| :---: | :---: |
+| Ranger level 4 (Classic) | ![](https://i.imgur.com/r3HfcAU.png) |
+| Ranger level 4 (Shirt) | ![](https://i.imgur.com/o9939KF.png) |
+
 ***
 
 ### 🠖 Nomad
