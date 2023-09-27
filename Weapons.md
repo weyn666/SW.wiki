@@ -55,7 +55,8 @@
 | Skorpion vz.61 |![](https://i.imgur.com/XB0kaN1.png) | Very Rare | 7,65x17Browning | Low | No Attachment Support | 
 | Chiappa Rhino |![](https://i.imgur.com/lYbbWP0.png) | Common | .44Magnum | High | Yorris, MRD Collimators | 
 | Smith&Wesson .45 |![](https://i.imgur.com/EhLUS9H.png) | Common | .45ACP Rounds | Low | No Attachment Support | 
-| Smith&Wesson .500 |![](https://i.imgur.com/WCqsvFG.png) | Rare | .500Magnum | High | M8 Pistol Scope | 
+| Smith&Wesson .500 |![](https://i.imgur.com/WCqsvFG.png) | Rare | .500Magnum | High | M8 Pistol Scope |
+| Reserved |![]() | Rare | * | High | M8 Pistol Scope, Yorris | 
 
 ***
 
