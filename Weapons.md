@@ -56,7 +56,7 @@
 | Chiappa Rhino |![](https://i.imgur.com/lYbbWP0.png) | Common | .44Magnum | High | Yorris, MRD Collimators | 
 | Smith&Wesson .45 |![](https://i.imgur.com/EhLUS9H.png) | Common | .45ACP Rounds | Low | No Attachment Support | 
 | Smith&Wesson .500 |![](https://i.imgur.com/WCqsvFG.png) | Rare | .500Magnum | High | M8 Pistol Scope |
-| Reserved |![]() | Rare | * | High | M8 Pistol Scope, Yorris | 
+| Desert Eagle |![](https://i.imgur.com/mNP1Aiy.png) | Very Rare | .50AE | High | M8 Pistol Scope, Yorris | 
 
 ***
 
@@ -85,6 +85,7 @@
 | Winchester 1866 | ![](https://i.imgur.com/PMaWnXQ.png) | Very Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | +11% muzzle velocity |
 | Winchester 1866 Collector | ![](https://i.imgur.com/YoqFi1J.png) | Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control, +14% muzzle velocity |
 | Winchester 1886 Short | ![](https://i.imgur.com/ZBx5STH.png) | Rare | .45-70 | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control |
+| Marlin 337 CMR | ![](https://i.imgur.com/bdffmDe.png) | Very Rare | .30-06 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod | Medium | +18% muzzle velocity |
 | Lee Enfield Old | ![](https://i.imgur.com/XA6nHEX.png) | Common | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | -8% muzzle velocity |
 | Lee Enfield Collector | ![](https://i.imgur.com/Jh5My5u.png) | Common | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | High precision |
 | Kar98k | ![](https://i.imgur.com/Xe2Bh2p.png) | Common | 7.92x57Mauser | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | - |
@@ -152,7 +153,7 @@
 | Mk48 Mod 1 | ![](https://i.imgur.com/ZjOiMDO.png) | Rare | 7.62x51 | High | MG Suppressor, Most Modern Scopes, Bipod | Very High | - |
 | Negev NG7 LMG | ![](https://i.imgur.com/N2LEbQX.png) | Rare | 7.62x51 | High | MG Suppressor, Most Modern Scopes, Bipod | High | - |
 | M240 MMG | ![](https://i.imgur.com/ilwyVy1.png) | Very Rare | 7.62x51 | High | MG Suppressor, Most Modern Scopes, Bipod | High | +5% muzzle velocity |
-
+| LWMMG | ![](https://i.imgur.com/k63MKGw.png) | Special | .338 Norma Magnum | High | MG Suppressor, Most Modern Scopes, Bipod | Medium | - |
 ***
 
 ## Enhanced Battle Rifles
