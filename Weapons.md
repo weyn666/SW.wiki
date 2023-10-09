@@ -3,7 +3,7 @@
 | :---: | 
 | [Throwable](https://github.com/weyn666/SW/wiki/Weapons#throwable) |
 | [Melee](https://github.com/weyn666/SW/wiki/Weapons#melee) |
-| [Pistols](https://github.com/weyn666/SW/wiki/Weapons#pistols) |
+| [Secondary](https://github.com/weyn666/SW/wiki/Weapons#pistols) |
 | [SMG](https://github.com/weyn666/SW/wiki/Weapons#smgs) |
 | [Shotguns](https://github.com/weyn666/SW/wiki/Weapons#shotguns) |
 | [WW2/Civilian Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
@@ -37,7 +37,7 @@
 
 ***
 
-## Pistols
+## Secondary Weapons
 | Name | UI | Rarity | Ammunition | Recoil | Attachments |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | Makarov PM |![](https://i.imgur.com/nh7OV3u.png) | Very Common | 9mm Makarov | Low | No Attachment Support | 
@@ -56,7 +56,8 @@
 | Chiappa Rhino |![](https://i.imgur.com/lYbbWP0.png) | Common | .44Magnum | High | Yorris, MRD Collimators | 
 | Smith&Wesson .45 |![](https://i.imgur.com/EhLUS9H.png) | Common | .45ACP Rounds | Low | No Attachment Support | 
 | Smith&Wesson .500 |![](https://i.imgur.com/WCqsvFG.png) | Rare | .500Magnum | High | M8 Pistol Scope |
-| Desert Eagle |![](https://i.imgur.com/mNP1Aiy.png) | Very Rare | .50AE | High | M8 Pistol Scope, Yorris | 
+| Desert Eagle |![](https://i.imgur.com/mNP1Aiy.png) | Very Rare | .50AE | High | M8 Pistol Scope, Yorris |
+| GL-06 | ![](https://i.imgur.com/SV3CTv2.png) | Special | HE Shell | Medium | CQ Collimators |
 
 ***
 
