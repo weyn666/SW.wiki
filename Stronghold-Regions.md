@@ -9,7 +9,7 @@ By controlling a region your faction receives a bonus to the number of points ea
 * All the classes presented in the mod, except for the Undead, can interact with Strongholds.
 * All classes, except for the Hunter, can recapture and call for airdrops and get passive point reward for holding the region.
 
-### Airdrops and their value
+### Airdrops
 **At the terminal/central marker of each region you can call airdrop with a certain cooldown period.**
 **The airdrop crates contain a variety of items, including food, ammunition, suppressors, various medical supplies, high-quality scopes, excellent weapons, and even body armor with different protection classes.**
 
