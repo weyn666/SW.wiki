@@ -4,7 +4,7 @@
 | [Throwable](https://github.com/weyn666/SW/wiki/Weapons#throwable) |
 | [Melee](https://github.com/weyn666/SW/wiki/Weapons#melee) |
 | [Secondary](https://github.com/weyn666/SW/wiki/Weapons#secondary-weapons) |
-| [SMG](https://github.com/weyn666/SW/wiki/Weapons#smgs) |
+| [SMG](https://github.com/weyn666/SW/wiki/Weapons#smg) |
 | [Shotguns](https://github.com/weyn666/SW/wiki/Weapons#shotguns) |
 | [WW2/Civilian Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
 | [Assault Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
