@@ -13,6 +13,8 @@ By controlling a region your faction receives a bonus to the number of points ea
 **At the terminal/central marker of each region you can call airdrop with a certain cooldown period.**
 **The airdrop crates contain a variety of items, including food, ammunition, suppressors, various medical supplies, high-quality scopes, excellent weapons, and even body armor with different protection classes.**
 
+Airdrops has two colors, depending on which faction controlled and called the airdrop. The loot in these airdrops is the same.
+
 **Some instances of quite rare weapons that you can find inside the airdrop**:
 * Barrett M82A1 - .50Cal
 * Barrett MRAD MC - .300Win and .308Win(7.62x51)
