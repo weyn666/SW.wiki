@@ -46,7 +46,6 @@ The box with the smallest capacity can be burned with matches.
 
 **To create you need to have**:
 * Blueprint (Military Crate)
-* Hammer
 * Box of Nails **x2**
 * Small Wooden Pallet **x2**
 
@@ -57,7 +56,6 @@ The largest storage capacity among the outside stashes, covered by the mesh net.
 
 **To create you need to have**:
 * Blueprint (Military Cache)
-* Hammer
 * Box of Nails **x4**
 * Small Wooden Pallet **x4**
 * Netting Material **x2**
@@ -92,7 +90,6 @@ It has good storage capacity and you get one for free when you create your haven
 
 **To create you need to have**:
 * Blueprint Haven Chest
-* Hammer
 * Box of Nails **x2**
 * Wooden Pallet **x2**
 * Reinforced Steel **x2**
@@ -104,7 +101,6 @@ It has good storage capacity but is more suitable for storing ammo, weapons and 
 
 **To create you need to have**:
 * Blueprint Haven Gun Cabinet
-* Hammer
 * Box of Nails **x2**
 * Reinforced Steel **x3**
 * Fiberglass **x2**
