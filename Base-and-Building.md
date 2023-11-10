@@ -26,7 +26,6 @@ After destroying the haven, some crates may have been destroyed by explosions, w
 **Caches, crates or stashes, safes that are created exclusively outside your haven**:
 * **Military Crate**
 * **Military Cache**
-* **Iron Safe** (the only one that has an exception and also can be created inside your home)
 * **Secret Stash**
 
 _After you've gathered all the necessary items do double-click on the blueprint and place your crate in a suitable location._
@@ -62,16 +61,6 @@ The largest storage capacity among the outside stashes, covered by the mesh net.
 
 Example how the Military Cache looks (on the screenshot its Ranger cache):[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554744213/ADE815AB31C064D9FDC8A7641C851D483BC97BC9/)
 
-## **Iron Safe**
-The medium storage capacity among all possible outside storages, it has password protection and can only be destroyed by an explosion. The safe can also be installed inside your house, unlike other indoor storages, the safe will can be not destroyed after a successful raid on your house (random). It will remain inside even when the haven will be unlocked.
-
-**To create you need to have**:
-* Blueprint (Cast Iron Safe)
-* Blowtorch
-* Reinforced Steel **x4**
-
-Example how the Safe looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554756013/84681639FE7E92623462307CB671F39ABFDCE295/)
-
 ## **Secret Stash**
 The smallest capacity among all outside storages but it has very good camouflage.
 
@@ -106,5 +95,16 @@ It has good storage capacity but is more suitable for storing ammo, weapons and 
 * Fiberglass **x2**
 
 Example how the Gun Cabinet looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554788440/4C8132D26E6AAE90B8122590C72A1733209193E1/)
+
+
+## **Iron Safe**
+The medium storage capacity, it has password protection and can only be destroyed by an explosion. Sometimes it can remain inside even when the haven will be raided.
+
+**To create you need to have**:
+* Blueprint (Cast Iron Safe)
+* Blowtorch
+* Reinforced Steel **x4**
+
+Example how the Safe looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554756013/84681639FE7E92623462307CB671F39ABFDCE295/)
 
 _**Inside your haven, you can also install various barrels for water and fuel, as well as a stove for cooking meat.**_
