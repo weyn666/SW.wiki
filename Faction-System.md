@@ -115,7 +115,7 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 ***
 
 ### 🠖 Survivalist
-![](https://i.imgur.com/aP8xDSE.jpg)
+![](https://i.imgur.com/eJKJxfA.jpg)
 
 **The Survivalists** - ghosts, inhabitants of the wilderness and pacifists but if necessary they can defend themselves. Don't assume they pose no threat. This class prefers to remain unnoticed by human eyes, staying away from battlefields and active map points and excels at hiding aided by their ghillie suit. They carry tranquilizing ammunition and weaponry. They move more stealthily among zombies than other classes.
 
