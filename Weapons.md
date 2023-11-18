@@ -10,7 +10,7 @@
 | [Assault Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
 | [Machineguns](https://github.com/weyn666/SW/wiki/Weapons#machineguns) |
 | [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
-| [Marksman Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
+| [Marksman Rifles](https://github.com/weyn666/SW/wiki/Weapons#marksman-rifles) |
 | [Sniper Rifles](https://github.com/weyn666/SW/wiki/Weapons#sniper-rifles) |
 | [Ammo](#) |
 
