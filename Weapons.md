@@ -203,6 +203,7 @@
 | FN Ballista | ![](https://i.imgur.com/cjW0K2D.png) | Rare | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
 | Barrett MRAD MC | ![](https://i.imgur.com/NE8HgYi.png) | Very Rare | 7.62x51, .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Multicaliber Support, Extreme precision, +7% muzzle velocity |
 | Barrett M82A1 | ![](https://i.imgur.com/gW7sZu7.png) | Very Rare | .50BMG | Very High | Modern Scopes, Bipod, Rifle Ghillie | High | Anti-vehicle, Low precision |
+| Barrett M98B | ![](https://i.imgur.com/E3Augx5.png) | Special | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
 | Haenel RS-9 | ![](https://i.imgur.com/Gkf3IPo.png) | Special | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration, +8% muzzle velocity |
 | Artic Warfare Super Magnum | ![](https://i.imgur.com/meMexLs.png) | Special | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
 | Thor THR408 McS | ![](https://i.imgur.com/Us8hsDF.png) | Special | .408Chey | High| .408Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | High precision, Anti-materiel |
