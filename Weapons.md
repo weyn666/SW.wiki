@@ -139,6 +139,7 @@
 | MX Rifle | ![](https://i.imgur.com/VYnUkCb.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
 | MX SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/a/a4/Arma3-render-mxblack.png/revision/latest/scale-to-width-down/250?cb=20191019041539) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
 | MX GL Rifle | ![](https://i.imgur.com/qqCV8g5.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Fine weapon control |
+| Type 115 | ![](https://static.wikia.nocookie.net/armedassault/images/1/1b/Arma3-render-type115black.png/revision/latest?cb=20191004201518) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes| Very High | High fire ratio, Underbarrel .50BW |
 | ArmaLite AR-10 | ![](https://i.imgur.com/KvWldqH.png) | Common | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | Medium precision, +6% muzzle velocity |
 | FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | Common | 7.62x51 | High | Multicaliber Suppressor, Bipod | Very High | - |
 
@@ -173,6 +174,7 @@
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Mk12 SPR | ![](https://i.imgur.com/02HfbBA.png) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, +2% muzzle velocity |
 | Mk12 SPR Mod 1 | ![](https://i.imgur.com/lDDR1Hn.png) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, Fine weapon control, +5% muzzle velocity |
+| QBU-88 | ![](https://static.wikia.nocookie.net/armedassault/images/9/92/Arma3-render-cmr76black.png/revision/latest/scale-to-width-down/1000?cb=20191006090259) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes| High | High precision, Fine weapon control, +8% muzzle velocity |
 | MX Marksman | ![](https://i.imgur.com/ZgnEPVD.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
 | MXM SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/4/43/Arma3-render-mxmblack.png/revision/latest/scale-to-width-down/250?cb=20191019041630) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
 | M14 DMR | ![](https://i.imgur.com/kwPIPBT.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision, +1% muzzle velocity |
