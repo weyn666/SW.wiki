@@ -200,7 +200,7 @@
 | M24A1 | ![](https://i.imgur.com/K34U7Gz.png) | Rare | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +12% muzzle velocity |
 | CZ-750 | ![](https://i.imgur.com/lxkHctY.png) | Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Very high precision, +8% muzzle velocity |
 | USMC M40A5 | ![](https://i.imgur.com/oj6NEK4.png) | Rare | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +14% muzzle velocity |
-| SV-98M | ![](https://i.imgur.com/rIOiTc7.png) | Rare | 7.62x54 | Low | Rotor43 Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | High precision, +7% muzzle velocity |
+| SV-98M | ![](https://i.imgur.com/rIOiTc7.png) | Very Rare | 7.62x54 | Low | Rotor43 Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | High precision, +7% muzzle velocity |
 | M24A2 SpecOps | ![](https://i.imgur.com/1OzAkOn.png) | Rare | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
 | FN Ballista | ![](https://i.imgur.com/cjW0K2D.png) | Rare | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
 | Barrett Mk22 MRAD | ![](https://i.imgur.com/NE8HgYi.png) | Very Rare | 7.62x51, .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Multicaliber Support, Extreme precision, +7% muzzle velocity |
