@@ -120,12 +120,12 @@
 | VZ.58 | ![](https://i.imgur.com/iIF1hXd.png) | Common | 7.62x39 | Medium | PSO Scopes | Medium | - |
 | AKM RIS | ![](https://i.imgur.com/kTOS11V.png) | Rare | 7.62x39 | Medium | Modern Scopes, Bipod, Rifle Ghillie | Medium | Fine weapon control, +2% muzzle velocity |
 | AK-12 SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/5/57/Arma3-render-ak12glblack.png/revision/latest/scale-to-width-down/300?cb=20191006080718) | Rare | 7.62x39 | Medium | Multicaliber Suppressor, Modern Scopes | Medium | Increased weapon control |
-| AR-15 | ![](https://i.imgur.com/O1CJ13Z.png) | Very Common | 5.56x45 | Low | Bipod | Medium | -4% muzzle velocity |
+| M16 | ![](https://i.imgur.com/O1CJ13Z.png) | Very Common | 5.56x45 | Low | Bipod | Medium | -4% muzzle velocity |
 | M16A2 | ![](https://i.imgur.com/O1CJ13Z.png) | Common | 5.56x45 | Low | Bipod | Medium | - |
-| M4A1 | ![](https://i.imgur.com/hcWIsXv.png) | Common | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Flashlight | Very High | -8% muzzle velocity |
-| M4A3 | ![](https://i.imgur.com/RzcQyiq.png) | Common | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Foregrip, Flashlight | High | -3% muzzle velocity |
+| M4 Carbine | ![](https://i.imgur.com/hcWIsXv.png) | Common | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Flashlight | Very High | -8% muzzle velocity |
+| M4A1 Carbine | ![](https://i.imgur.com/RzcQyiq.png) | Common | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Foregrip, Flashlight | High | -3% muzzle velocity |
 | HK G36C | ![](https://i.imgur.com/NyHRtRM.png) | Common | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Flashlight | High | Fine weapon control |
-| M4B2 | ![](https://i.imgur.com/vms3Q5c.png) | Rare | 5.56x45 | Medium | 5.56 Suppressors, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | Very High | Fine weapon control |
+| M4A1 BLOCK 2 | ![](https://i.imgur.com/vms3Q5c.png) | Rare | 5.56x45 | Medium | 5.56 Suppressors, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | Very High | Fine weapon control |
 | M16A4 | ![](https://i.imgur.com/PwPkpeF.png) | Common | 5.56x45 | Medium | 5.56 Suppressors, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | Very High | +2% muzzle velocity |
 | FN F2000 | ![](https://i.imgur.com/iaLGAin.png) | Common | 5.56x45 | Very Low | 5.56 Suppressors, Modern Scopes, Flashlight | Very High | Strong weapon control, -3% muzzle velocity |
 | FN F2000 GL/SpecOps | ![](https://i.imgur.com/XsRuD3P.png) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes | Very High | Fine weapon control, -3% muzzle velocity |
