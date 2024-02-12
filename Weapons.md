@@ -7,7 +7,7 @@
 | [SMG](https://github.com/weyn666/SW/wiki/Weapons#smg) |
 | [Shotguns](https://github.com/weyn666/SW/wiki/Weapons#shotguns) |
 | [WW2/Civilian Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
-| [Assault Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
+| [Assault Rifles](https://github.com/weyn666/SW/wiki/Weapons#assault-rifles) |
 | [Machineguns](https://github.com/weyn666/SW/wiki/Weapons#machineguns) |
 | [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
 | [Marksman Rifles](https://github.com/weyn666/SW/wiki/Weapons#marksman-rifles) |
