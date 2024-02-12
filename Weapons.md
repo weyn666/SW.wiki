@@ -87,6 +87,7 @@
 | Winchester 1866 | ![](https://i.imgur.com/PMaWnXQ.png) | Very Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | +11% muzzle velocity |
 | Winchester 1866 Collector | ![](https://i.imgur.com/YoqFi1J.png) | Common | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control, +14% muzzle velocity |
 | Winchester 1886 Short | ![](https://i.imgur.com/ZBx5STH.png) | Rare | .45-70 | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control |
+| SKS |![](https://i.imgur.com/1c4vExf.png) | Common | 7.62x39 | Medium | PSO Scopes | High | - |
 | Marlin 337 CMR | ![](https://i.imgur.com/bdffmDe.png) | Very Rare | .30-06 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod | Medium | +18% muzzle velocity |
 | Lee Enfield Old | ![](https://i.imgur.com/XA6nHEX.png) | Common | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | -8% muzzle velocity |
 | Lee Enfield Collector | ![](https://i.imgur.com/Jh5My5u.png) | Common | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | High precision |
@@ -179,7 +180,6 @@
 | QBU-88 | ![](https://static.wikia.nocookie.net/armedassault/images/9/92/Arma3-render-cmr76black.png/revision/latest/scale-to-width-down/1000?cb=20191006090259) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes| High | High precision, Fine weapon control, +8% muzzle velocity |
 | MX Marksman | ![](https://i.imgur.com/ZgnEPVD.png) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
 | MXM SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/4/43/Arma3-render-mxmblack.png/revision/latest/scale-to-width-down/250?cb=20191019041630) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
-| SKS |![](https://i.imgur.com/1c4vExf.png) | Common | 7.62x39 | Medium | PSO Scopes | High | - |
 | M14 DMR | ![](https://i.imgur.com/kwPIPBT.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision, +1% muzzle velocity |
 | M14 RIS DMR | ![](https://i.imgur.com/kwPIPBT.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, Fine weapon stability, +1% muzzle velocity |
 | G36 DMR | ![](https://i.imgur.com/H9jG8YD.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision, High fire rate |
