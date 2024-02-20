@@ -145,7 +145,7 @@ _In terms of gameplay: the Survivalist class is more oriented toward PvE compare
 * Dying by any reason, death results in significant penalties, so it's essential to avoid this.
 
 **Survivalist like all other classes have the ability to wear custom clothing at level 4.**
-**Survivalist have A LOT of different camo variations for their ghillies that can be found in loot.**
+**Survivalist have A LOT of different camo variations for their ghillies that can be found in loot. Many variations also available at the start (randomly)**
 
 ***
 
