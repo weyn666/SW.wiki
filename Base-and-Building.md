@@ -26,6 +26,7 @@ After destroying the haven, some crates may have been destroyed by explosions, w
 * **Military Crate**
 * **Military Cache**
 * **Secret Stash**
+* **Camp Tent**
 
 _After you've gathered all the necessary items do double-click on the blueprint and place your crate in a suitable location._
 
@@ -70,6 +71,14 @@ The smallest capacity among all outside storages but it has very good camouflage
 * Bag of Sand **x3**
 
 Example how the Secret Stash looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554765548/382F39EA40AFD367B10463A326F18392EF5FD31C/)
+
+## **Camp Tent**
+The biggest capacity among all outside storages but it has bad camouflage due to big size.
+
+**To create you need to have**:
+* Folded Tent
+
+Example how the Camp Tent looks: [SCREEN](https://arma3library.gitlab.io/enoch/img/props_f_enoch/military/camps/thumb/Land_TentSolar_01_F.jpg)
 ***
 
 # Haven storages:
