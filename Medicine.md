@@ -2,6 +2,6 @@ In the Second Wind mod, there is a variety of medical supplies that can help wit
 
 ***
 
-| Name | UI | Description | Use for |
-| :---: | :---: | :---: | :---: |
-|  | ![](#) |  |  |
+| Name | UI | Used for |
+| :---: | :---: | :---: |
+| Antivirals | ![](https://i.imgur.com/oTqDIwM.png) | Treatment of viral infections |
