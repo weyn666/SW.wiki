@@ -7,3 +7,4 @@ Helicrashes always spawn with a group of zombies, so sometimes you need to work 
 * Cheytac M200 - .408Chey
 * AWSM - .338 Lapua Magnum
 * Haenel RS-9 - .338 Lapua Magnum
+* Barrett M98B - .338 Lapua Magnum
