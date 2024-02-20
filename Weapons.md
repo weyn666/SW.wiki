@@ -25,7 +25,7 @@
 
 ## Melee
 | Name | UI | Rarity | Damage |
-| :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: | 
 | Club |![](https://i.imgur.com/ZN0BE7T.png) | Common | High |
 | Crowbar |![](https://i.imgur.com/P4S9SVY.png) | Common | Medium |
 | Hatchet |![](https://i.imgur.com/y0OOpOM.png) | Rare | Very High | Can be used for chop wood piles |
