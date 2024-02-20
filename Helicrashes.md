@@ -2,7 +2,7 @@
 Helicrashes - events that happens during the game session between restarts. At helicrashes you can find various types of loot, including regular ammunition, various weapons, medical kits, vests, backpacks, and other various supplies.
 Helicrashes always spawn with a group of zombies, so sometimes you need to work a bit to get the loot. :)
 
-**Sometimes you can find special weapons there, such as:**
+**Sometimes you can find special weapons, such as:**
 * GM-6 Lynx - 12.7x108
 * Cheytac M200 - .408Chey
 * AWSM - .338 Lapua Magnum
