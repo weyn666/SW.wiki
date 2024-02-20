@@ -17,4 +17,4 @@ Military drops are a random session event that is not regular and cannot be call
 
 **Sometimes you can find inside special weapons, such as:**
 * LWMMG - .338 Norma Magnum
-* Accuracy International - .338 Lapua Magnum
+* Accuracy International AXMC - .338 Lapua Magnum
