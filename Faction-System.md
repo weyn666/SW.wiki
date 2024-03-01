@@ -27,10 +27,10 @@ Yes, the penalties are fully justified for such gameplay because it disrupts the
 ***
 # Factions
 
-## The Alliance
+## Coalition
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746422145/07416AF7E5B8842D1588A216C55B94CE654C960B/)
 
-The alliance includes classes such as:
+Coalition includes classes such as:
 * Ranger
 * Nomad
 * Survivalist
