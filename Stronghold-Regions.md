@@ -7,8 +7,8 @@
 
 
 **Some instances of quite rare weapons that you can find inside the airdrop**:
-* Barrett M82A1 - .50Cal
-* Barrett Mk22 MRAD - .300Win and .308Win(7.62x51)
+* Barrett M82A1 - .50BMG
+* Barrett Mk22 MRAD Multicaliber - .300Win and .308Win(7.62x51)
 * SVDK - 9,3×64mm
 * M24A2 SpecOps - .300 Winchester Magnum
 
