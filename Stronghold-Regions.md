@@ -1,4 +1,4 @@
-![](https://i.imgur.com/hJfejBO.jpg)
+![](https://i.imgur.com/UcnkJAL.jpg)
 ### Stronghold Regions
 
 **Stronghold Regions** - is a region on the map that needs to be captured and holding by your faction. To have your faction control a region, you need to have a majority of captured points within the radius of one region and wait for the capturing process to complete.
