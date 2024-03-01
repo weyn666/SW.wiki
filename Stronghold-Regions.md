@@ -1,5 +1,4 @@
 ![](https://i.imgur.com/UcnkJAL.jpg)
-### Stronghold Regions
 
 **Stronghold Region** is a PvP-focused zone on the map that can be captured and controlled by one of three factions (Coalition, Anarchy, Stalkers). Capturing and holding such zones provides passive progression points income to all faction members approximately every 10-15 minutes. Additionally, you will have the ability to call an airdrop every hour, in which there can be quite a variety of items of different rarity levels.
 
