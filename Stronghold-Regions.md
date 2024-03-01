@@ -1,23 +1,15 @@
 ![](https://i.imgur.com/UcnkJAL.jpg)
 ### Stronghold Regions
 
-**Stronghold Regions** - is a region on the map that needs to be captured and holding by your faction. To have your faction control a region, you need to have a majority of captured points within the radius of one region and wait for the capturing process to complete.
-By controlling a region your faction receives a bonus to the number of points earned for killing enemy classes. Additionally, you will have a passive income of a certain number of points approximately every 15 minutes. You will also have the ability to call an airdrop from time to time, which has a certain cooldown time.
+**Stronghold Region** is a PvP-focused zone on the map that can be captured and controlled by one of three factions (Coalition, Anarchy, Stalkers). Capturing and holding such zones provides passive progression points income to all faction members approximately every 10-15 minutes. Additionally, you will have the ability to call an airdrop every hour, in which there can be quite a variety of items of different rarity levels.
 
-**_If the Hunters attempt to burn the region, you can always defend it, even if there's only one point of the region left. If you lose the entire region it will be unavailable for one session._**
+* The factions Coalition and Anarchy fight for control over each region and can receive passive progression point bonuses. They also have the ability to call airdrops.
+* The Hunter class influences the control status of each region and can establish a neutral status. Hunters does not receive passive progression point bonuses but can call an airdrop when the region is neutral. (The region color is mid black and has the Hunter class icon)
 
-* All the classes presented in the mod, except for the Undead, can interact with Strongholds.
-* All classes, except for the Hunter, can recapture and call for airdrops and get passive point reward for holding the region.
-
-### Airdrops
-**At the terminal/central marker of each region you can call airdrop with a certain cooldown period.**
-**The airdrop crates contain a variety of items, including food, ammunition, suppressors, various medical supplies, high-quality scopes, excellent weapons, and even body armor with different protection classes.**
-
-Airdrops has two colors, depending on which faction controlled and called the airdrop. The loot in these airdrops is the same.
 
 **Some instances of quite rare weapons that you can find inside the airdrop**:
 * Barrett M82A1 - .50Cal
-* Barrett MRAD MC - .300Win and .308Win(7.62x51)
+* Barrett Mk22 MRAD - .300Win and .308Win(7.62x51)
 * SVDK - 9,3×64mm
 * M24A2 SpecOps - .300 Winchester Magnum
 
