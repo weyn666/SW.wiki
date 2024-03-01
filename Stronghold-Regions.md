@@ -12,5 +12,3 @@
 * SVDK - 9,3×64mm
 * M24A2 SpecOps - .300 Winchester Magnum
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746551936/DD28BD33663B86078C3404287AFA4F542909A58E/)
-
