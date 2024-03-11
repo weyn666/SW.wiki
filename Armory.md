@@ -1,17 +1,17 @@
 # Navigation:
 | Type |
 | :---: | 
-| [Throwable](https://github.com/weyn666/SW/wiki/Weapons#throwable) |
-| [Melee](https://github.com/weyn666/SW/wiki/Weapons#melee) |
-| [Secondary](https://github.com/weyn666/SW/wiki/Weapons#secondary-weapons) |
-| [SMG](https://github.com/weyn666/SW/wiki/Weapons#smg) |
-| [Shotguns](https://github.com/weyn666/SW/wiki/Weapons#shotguns) |
-| [WW2/Civilian Rifles](https://github.com/weyn666/SW/wiki/Weapons#ww2civilian-weapons) |
-| [Assault Rifles](https://github.com/weyn666/SW/wiki/Weapons#assault-rifles) |
-| [Machineguns](https://github.com/weyn666/SW/wiki/Weapons#machineguns) |
-| [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Weapons#enhanced-battle-rifles) |
-| [Marksman Rifles](https://github.com/weyn666/SW/wiki/Weapons#marksman-rifles) |
-| [Sniper Rifles](https://github.com/weyn666/SW/wiki/Weapons#sniper-rifles) |
+| [Throwable](https://github.com/weyn666/SW/wiki/Armory#throwable) |
+| [Melee](https://github.com/weyn666/SW/wiki/Armorys#melee) |
+| [Secondary](https://github.com/weyn666/SW/wiki/Armory#secondary-weapons) |
+| [SMG](https://github.com/weyn666/SW/wiki/Armory#smg) |
+| [Shotguns](https://github.com/weyn666/SW/wiki/Armory#shotguns) |
+| [WW2/Civilian Rifles](https://github.com/weyn666/SW/wiki/Armory#ww2civilian-weapons) |
+| [Assault Rifles](https://github.com/weyn666/SW/wiki/Armory#assault-rifles) |
+| [Machineguns](https://github.com/weyn666/SW/wiki/Armory#machineguns) |
+| [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Armory#enhanced-battle-rifles) |
+| [Marksman Rifles](https://github.com/weyn666/SW/wiki/Armory#marksman-rifles) |
+| [Sniper Rifles](https://github.com/weyn666/SW/wiki/Armory#sniper-rifles) |
 | [Ammo](#) |
 
 ***
