@@ -221,7 +221,6 @@
 # Scopes
 | Name | Rarity | Magnification | Reticle |
 | :---: | :---: | :---: | :---: |
-| Name | Rare | x | ![]() |
 | Leupold MRT | Common | 1x - 3x | ![](https://imgur.com/oNZzVah.png) |
 | Trijicon ACOG TA11D | Medium | 3.5x | ![](https://imgur.com/AcNmsgQ.png) |
 | Trijicon ACOG TA01NSN | Medium | 4x | ![](https://imgur.com/AUyqHbc.png) |
