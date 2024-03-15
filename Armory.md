@@ -219,7 +219,27 @@
 | GM-6 Lynx | ![](https://steamuserimages-a.akamaihd.net/ugc/941707357838308790/D066016CA87E320E607D59E4A386C74959A1C012/) | Special | 12.7x108 | Very High | Modern Scopes | Medium | Extreme precision, Anti-materiel |
 
 # Scopes
-| Name | Rarity | Ammunition | Magnification |
+| Name | Rarity | Magnification | Reticle |
 | :---: | :---: | :---: | :---: |
+| Name | Rare | x | ![]() |
+| Leupold MRT | Common | 1x - 3x | ![](https://imgur.com/oNZzVah.png) |
+| Trijicon ACOG TA11D | Medium | 3.5x | ![](https://imgur.com/AcNmsgQ.png) |
+| Trijicon ACOG TA01NSN | Medium | 4x | ![](https://imgur.com/AUyqHbc.png) |
+| Burris FullField TAC30 | Medium | 1x - 4x | ![](https://imgur.com/YvFccyF.png) |
+| EOTech Vudu | Medium | 1x - 6x | ![](https://imgur.com/AzMwFVL.png) |
+| Vortex Razor | Medium | 1x - 6x | ![](https://imgur.com/ZyiRgV4.png) |
+| Clearsky Hunting | Medium| 2x - 5x | ![](https://imgur.com/QeZn6EN.png) |
+| Clearsky Advanced Combat | Medium | 2.5x - 5x | ![](https://imgur.com/IkWkNns.png) |
+| Steiner LMR-Q8 | Rare | 1x - 8x | ![](https://imgur.com/6cAXvX5.png) |
+| Schmidt and Bender PM II | Rare | 1x - 8x | ![](https://imgur.com/vE88CWq.png) |
+| Barska Tactical | Rare | 2x - 8x | ![](https://imgur.com/Rjj6xB7.png) |
+| Leupold M3AM2 | Rare | 2x - 8x | ![](https://imgur.com/7ZNuUxA.png) |
+| Leupold TS-30A2 | Rare | 2.5x - 8x | ![](https://imgur.com/jFzEXcW.png) |
+| Leupold Mark IV | Very Rare | 4.5x - 14x | ![](https://imgur.com/Jf6XAQQ.png) |
+| Nightforce qL4R | Very Rare | 1x - 20x | ![](https://imgur.com/KPojnSU.png) |
+| Hensoldt | Very Rare | 5x - 25x | ![](https://imgur.com/XpiV3SU.png) |
+| Schmidt and Bender PMIII | Very Rare | 5x - 25x | ![](https://imgur.com/fip0ACO.png) |
+| NV Leupold Mark LR/T | Very Rare | 8.5x - 25x | ![](https://imgur.com/tFyZ1HF.png) |
+| Nightforce ATACR | Rare | 8x - 35x | ![](https://imgur.com/G9igO7o.png) |
 
 # Ammo
