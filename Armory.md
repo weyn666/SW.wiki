@@ -12,6 +12,7 @@
 | [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Armory#enhanced-battle-rifles) |
 | [Marksman Rifles](https://github.com/weyn666/SW/wiki/Armory#marksman-rifles) |
 | [Sniper Rifles](https://github.com/weyn666/SW/wiki/Armory#sniper-rifles) |
+| [Scopes](#) |
 | [Ammo](#) |
 
 ***
