@@ -1,6 +1,6 @@
 # **Lock your own base**
 
-Houses available to be locked as havens. All houses can be reinforced 7 times. All can be raided and destroyed.
+Houses available to be locked as havens. All houses can be reinforced 8 times. All can be raided and destroyed.
 There are more than 30 types of houses on different maps which can be locked as havens.
 You can have only one haven. To create one, you have to find appropriate type of building and enter it. Once inside, open your inventory and use "**Blueprint Haven Locking Kit**". After that you have to place a free chest anywhere inside your new haven. More objects could be build inside via blueprints which you can find all across the map.
 
