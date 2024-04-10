@@ -11,14 +11,14 @@
 | Outlaw Heavy Backpack | ![](https://i.imgur.com/qqn3p7w.png) | Faction Specific | 190 | 120 |
 | Scout Backpack | ![](https://i.imgur.com/XI6IJkO.png) | Rare | 190 | 120 |
 | British Rucksack | ![](https://i.imgur.com/zQ4pp6X.png) | Common | 200 | 130 |
+| Gunbag Big | ![](https://i.imgur.com/RPBT8V8.png) | Rare | 220 | 170 |
+| Gunslinger Backpack | ![](https://i.imgur.com/qbasz93.png) | Rare | 240 | 150 |
 | Survival Backpack | ![](https://i.imgur.com/533muQT.png) | Rare | 250 | 180 |
-| Gunbag Big | ![](https://i.imgur.com/RPBT8V8.png) | Rare | 250 | 170 |
-| Gunslinger Backpack | ![](https://i.imgur.com/qbasz93.png) | Rare | 250 | 150 |
 | Nomad Alice Backpack | ![](https://i.imgur.com/qhZ9tkp.png) | Faction Specific | 260 | 200 |
 | Czech Survival Backpack | ![](https://i.imgur.com/ONeQcCA.png) | Very Rare | 270 | 240 |
 | SOF Backpack | ![](https://i.imgur.com/LWSN5sa.png) | Very Rare | 270 | 220 |
-| Blackjack Backpack | ![](https://i.imgur.com/av6wivu.png) | Rare | 270 | 150 |
 | SOF T2 Backpack | ![](https://i.imgur.com/u9fDy9Q.png) | Very Rare | 290 | 240 |
+| Blackjack Backpack | ![](https://i.imgur.com/av6wivu.png) | Rare | 290 | 180 |
 | Survival Xmas Backpack | ![](https://i.imgur.com/5264aPd.png) | Event Specific | 290 | 180 |
 | Scavenger Coyote Backpack | ![](https://i.imgur.com/YlamrUV.png) | Faction Specific | 300 | 150 |
 | Looter Backpack | ![](https://i.imgur.com/uWhr8ES.png) | Very Rare | 350 | 200 |
