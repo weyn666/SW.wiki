@@ -190,6 +190,7 @@
 | M110 SASS | ![](https://i.imgur.com/EU5hMT9.png) | Very Rare | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +5% muzzle velocity |
 | SVD | ![](https://i.imgur.com/5DEZbgS.png) | Rare | 7.62x54 | Medium | Rotor43 Suppressor, PSO Scopes, Bipod, Rifle Ghillie | Medium | High precision, +2% muzzle velocity |
 | SVDM | ![](https://i.imgur.com/ZDingJO.png) | Very Rare | 7.62x54 | Low | Rotor43 Suppressor, Modern Scopes, Rifle Ghillie | Medium | A-class precision, +4% muzzle velocity |
+| Mk15 Mod 1 Mjolnir | ![]() | Special | .300Win | High | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +6% muzzle velocity |
 | SVDK | ![](https://i.imgur.com/AXdPWGp.png) | Very Rare | 9.3x64 | High | Modern Scopes, Bipod, Rifle Ghillie | Medium | Armor penetration, Medium precision |
 
 ***
