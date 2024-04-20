@@ -1,3 +1,3 @@
 ![](https://imgur.com/rcBYo3R.png)
-**Infestation Zones** is a place where players can challenge hordes of zombies. The event starts with the ignition of a small building. After start of ignition process, hordes of zombies will run towards the players. Players need to fend off three waves of zombies to receive their reward, which will be waiting for them amidst the ruins of the building that was ignited. The nests contain valuable ammo, equipment and weapons.
+**Infestation Zones** is a place where players can challenge hordes of zombies. The event starts with the ignition of a small building (**you need to have Matchboxes in your inventory**). After start of ignition process, hordes of zombies will run towards the players. Players need to fend off three waves of zombies to receive their reward, which will be waiting for them amidst the ruins of the building that was ignited. The nests contain valuable ammo, equipment and weapons.
 ![](https://imgur.com/vUzfqpP.png)
