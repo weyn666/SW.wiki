@@ -1,4 +1,4 @@
-![](https://imgur.com/D8SMpm4)
+![](https://imgur.com/D8SMpm4.png)
 **In Second Wind mod there are dogs that can provide players with quite good advantages, such as detecting players and assisting in fighting zombies.**
 
 _Dogs in the mod are implemented as animals that can either be available at the start of the game (for the Nomad class) or discovered during your travels on the map. To tame a dog you will need to have a raw meat in your inventory (obtained by gutting animals). Come close to the dog and use "Tame Dog" action and after this procedure you have your own pet that will assist you in various situations, both against players and zombies._
