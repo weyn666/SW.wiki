@@ -1,4 +1,4 @@
-**Q: How can I see my HP level?**
+**Q: How can I see my HP?**
 
 **A:** Your HP is indicated by the saturation of colors on the screen and the human icon in your inventory. The lower the color saturation, the less HP you have. The redder and darker the human icon in your inventory, the lower your HP is.
 You can regenerate HP by using the rest bind (default key is "H") or by eating food.
