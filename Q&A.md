@@ -7,7 +7,7 @@ You can regenerate HP by using the rest bind (default key is "H") or by eating f
 
 **Q: How do I know when my character is hungry or thirsty?**
 
-**A:** Hunger is indicated by the sound of the stomach, and when hungry, a stomach icon will appear over the human icon in your inventory. Thirst is accompanied by a specific panting sound and also has its own icon in the inventory.
+**A:** Hunger is indicated by the sound of the stomach and when hungry, a stomach icon will appear over the human icon in your inventory. Thirst is accompanied by a specific panting sound and also has its own icon in the inventory.
 
 ***
 **Q: How and where can I fill my water bottle with water?**
