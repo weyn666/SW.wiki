@@ -10,7 +10,6 @@ You can regenerate HP by using the rest bind (default key is "H") or by eating f
 **A:** Hunger is indicated by the sound of the stomach, and when hungry, a stomach icon will appear over the human icon in your inventory. Thirst is accompanied by a specific panting sound and also has its own icon in the inventory.
 
 ***
-**Q: How and where can I fill my canteen with water?**
+**Q: How and where can I fill my water bottle with water?**
 
-**A:** You can fill your canteen at various types of water containers (the appearance of containers depends on the map on the server), wells, water pumps, and water barrels. Double-click on the canteen in your inventory to fill it.
-On maps with Tanoa assets, you can mainly find water in gray and dark gray plastic barrels/containers.
+**A:** You can fill your bottle at various types of water containers (the appearance of containers depends on the map on the server), wells, water pumps, and water barrels. Double-click on the bottle in your inventory to fill it or use special action if its available.
