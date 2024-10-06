@@ -18,23 +18,23 @@
 ***
 
 ## Throwable
-| Name | UI | Rarity | Radius | Effect |
-| :---: | :---: | :---: | :---: | :---: |
-|  | ![]() |  |  |  |
+| Name | UI | Radius | Effect |
+| :---: | :---: | :---: | :---: |
+|  | ![]() |  |  |
 
 ***
 
 ## Melee
-| Name | UI | Rarity | Damage | |
-| :---: | :---: | :---: | :---: | :---: | 
-| Club |![](https://i.imgur.com/ZN0BE7T.png) | Common | High |
-| Crowbar |![](https://i.imgur.com/P4S9SVY.png) | Common | Medium |
-| Hatchet |![](https://i.imgur.com/y0OOpOM.png) | Rare | Very High | Can be used for chop wood piles |
-| Sledgehammer | ![](https://i.imgur.com/xCVUq5D.png) | Rare | High |
-| Modified Sledgehammer |![](https://i.imgur.com/xCVUq5D.png) | Rare | High |
-| Katana |![](https://i.imgur.com/HOjJPSa.png) | Very Rare | Very High | Can be used for chop wood piles |
-| Pickaxe |![](https://i.imgur.com/d0umt7I.png) | Common | High |
-| Shovel |![](https://i.imgur.com/ulH72Pn.png) | Common | Medium |
+| Name | UI | Damage | |
+| :---: | :---: | :---: | :---: | 
+| Club |![](https://i.imgur.com/ZN0BE7T.png) | High |
+| Crowbar |![](https://i.imgur.com/P4S9SVY.png) | Medium |
+| Hatchet |![](https://i.imgur.com/y0OOpOM.png) | Very High | Can be used for chop wood piles |
+| Sledgehammer | ![](https://i.imgur.com/xCVUq5D.png) | High |
+| Modified Sledgehammer |![](https://i.imgur.com/xCVUq5D.png) | High |
+| Katana |![](https://i.imgur.com/HOjJPSa.png) | Very High | Can be used for chop wood piles |
+| Pickaxe |![](https://i.imgur.com/d0umt7I.png) | High |
+| Shovel |![](https://i.imgur.com/ulH72Pn.png) | Medium |
 
 ***
 
