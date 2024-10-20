@@ -139,9 +139,9 @@
 | Sig Sauer MCX | ![](https://i.imgur.com/tuTZCEd.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | - |
 | MX Carbine | ![](https://i.imgur.com/1Ho62nB.png) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Strong weapon control, -2% muzzle velocity |
 | MX Rifle | ![](https://i.imgur.com/VYnUkCb.png) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
-| MX SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/a/a4/Arma3-render-mxblack.png/revision/latest/scale-to-width-down/250?cb=20191019041539) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
+| MX SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/a/a4/Arma3-render-mxblack.png/revision/latest/scale-to-width-down/250?cb=20191019041539) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
 | MX GL Rifle | ![](https://i.imgur.com/qqCV8g5.png) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Fine weapon control |
-| Type 115 | ![](https://static.wikia.nocookie.net/armedassault/images/1/1b/Arma3-render-type115black.png/revision/latest?cb=20191004201518) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes| Very High | High fire ratio, Underbarrel .50BW |
+| Type 115 | ![](https://static.wikia.nocookie.net/armedassault/images/1/1b/Arma3-render-type115black.png/revision/latest?cb=20191004201518) | 6.5 | Low | 6.5 Suppressor, Modern Scopes| Very High | High fire ratio, Underbarrel .50BW |
 | ArmaLite AR-10 | ![](https://i.imgur.com/KvWldqH.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | Medium precision, +6% muzzle velocity |
 | FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | Very High | - |
 
