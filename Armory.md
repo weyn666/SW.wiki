@@ -137,10 +137,10 @@
 | M4 300 | ![](https://i.imgur.com/l323gvH.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight | High | - |
 | M4 300 Masterkey | ![](https://i.imgur.com/aGVpyzY.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes | High | - |
 | Sig Sauer MCX | ![](https://i.imgur.com/tuTZCEd.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | - |
-| MX Carbine | ![](https://i.imgur.com/1Ho62nB.png) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Strong weapon control, -2% muzzle velocity |
-| MX Rifle | ![](https://i.imgur.com/VYnUkCb.png) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
+| MX Carbine | ![](https://i.imgur.com/1Ho62nB.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Strong weapon control, -2% muzzle velocity |
+| MX Rifle | ![](https://i.imgur.com/VYnUkCb.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
 | MX SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/a/a4/Arma3-render-mxblack.png/revision/latest/scale-to-width-down/250?cb=20191019041539) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
-| MX GL Rifle | ![](https://i.imgur.com/qqCV8g5.png) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Fine weapon control |
+| MX GL Rifle | ![](https://i.imgur.com/qqCV8g5.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Fine weapon control |
 | Type 115 | ![](https://static.wikia.nocookie.net/armedassault/images/1/1b/Arma3-render-type115black.png/revision/latest?cb=20191004201518) | 6.5 | Low | 6.5 Suppressor, Modern Scopes| Very High | High fire ratio, Underbarrel .50BW |
 | ArmaLite AR-10 | ![](https://i.imgur.com/KvWldqH.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | Medium precision, +6% muzzle velocity |
 | FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | Very High | - |
@@ -152,7 +152,7 @@
 | Name | UI | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | M249 SAW | ![](https://i.imgur.com/b5dZSmK.png) | 5.56x45 | Medium | MG Suppressor, Most Modern Scopes, Bipod, Foregrip, Flashlight | Very High | Fine weapon control |
-| MX LMG | ![](https://i.imgur.com/zPoUlN7.png) | 6.5x39 | Medium | MG Suppressor, Most Modern Scopes, Bipod | High | Fine weapon control |
+| MX LMG | ![](https://i.imgur.com/zPoUlN7.png) | 6.5 | Medium | MG Suppressor, Most Modern Scopes, Bipod | High | Fine weapon control |
 | KAC Stoner96 | ![](https://static.wikia.nocookie.net/armedassault/images/0/0b/Arma3-render-mk200black.png/revision/latest/scale-to-width-down/250?cb=20190927132946) | 6.5x39 | Medium | MG Suppressor, Most Modern Scopes, Bipod | High | Fine weapon control |
 | Mk48 Mod 1 | ![](https://i.imgur.com/ZjOiMDO.png) | 7.62x51 | High | MG Suppressor, Most Modern Scopes, Bipod | Very High | - |
 | Negev NG7 LMG | ![](https://i.imgur.com/N2LEbQX.png) | 7.62x51 | High | MG Suppressor, Most Modern Scopes, Bipod | High | - |
@@ -174,11 +174,11 @@
 ## Marksman Rifles
 | Name | UI | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| VSS Vintorez | ![](https://i.imgur.com/zD1HI2o.png) | 9x39mm | Very Low | PSO Scopes, Bipod | Very High | Medium precision, Increased weapon stability |
+| VSS Vintorez | ![](https://i.imgur.com/zD1HI2o.png) | 9x39 | Very Low | PSO Scopes, Bipod | Very High | Medium precision, Increased weapon stability |
 | Mk12 SPR | ![](https://i.imgur.com/02HfbBA.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, +2% muzzle velocity |
 | Mk12 SPR Mod 1 | ![](https://i.imgur.com/lDDR1Hn.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, Fine weapon control, +5% muzzle velocity |
 | QBU-88 | ![](https://static.wikia.nocookie.net/armedassault/images/9/92/Arma3-render-cmr76black.png/revision/latest/scale-to-width-down/1000?cb=20191006090259) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes| High | High precision, Fine weapon control, +8% muzzle velocity |
-| MX Marksman | ![](https://i.imgur.com/ZgnEPVD.png) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
+| MX Marksman | ![](https://i.imgur.com/ZgnEPVD.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
 | MXM SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/4/43/Arma3-render-mxmblack.png/revision/latest/scale-to-width-down/250?cb=20191019041630) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
 | M14 DMR | ![](https://i.imgur.com/kwPIPBT.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision, +1% muzzle velocity |
 | M14 RIS DMR | ![](https://i.imgur.com/kwPIPBT.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, Fine weapon stability, +1% muzzle velocity |
@@ -197,7 +197,7 @@
 ## Sniper Rifles
 | Name | UI | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Remington Grendel | ![](https://i.imgur.com/nBBmFvY.png) | 6.5x39 | Low | Modern Scopes, Bipod, Rifle Ghillie | Low | Integrated Suppressor, A-class precision, Strong weapon control, +12% muzzle velocity |
+| Remington Grendel | ![](https://i.imgur.com/nBBmFvY.png) | 6.5 | Low | Modern Scopes, Bipod, Rifle Ghillie | Low | Integrated Suppressor, A-class precision, Strong weapon control, +12% muzzle velocity |
 | Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +6% muzzle velocity |
 | DVL-10 Saboteur | ![](https://i.imgur.com/WExh3P0.png) | 7.62x51 | Low | Modern Scopes, Bipod | Low | Integrated Suppressor, Medium precision, Increased weapon stability |
 | M24A1 | ![](https://i.imgur.com/K34U7Gz.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +12% muzzle velocity |
