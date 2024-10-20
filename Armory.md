@@ -177,9 +177,9 @@
 | VSS Vintorez | ![](https://i.imgur.com/zD1HI2o.png) | 9x39mm | Very Low | PSO Scopes, Bipod | Very High | Medium precision, Increased weapon stability |
 | Mk12 SPR | ![](https://i.imgur.com/02HfbBA.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, +2% muzzle velocity |
 | Mk12 SPR Mod 1 | ![](https://i.imgur.com/lDDR1Hn.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, Fine weapon control, +5% muzzle velocity |
-| QBU-88 | ![](https://static.wikia.nocookie.net/armedassault/images/9/92/Arma3-render-cmr76black.png/revision/latest/scale-to-width-down/1000?cb=20191006090259) | Rare | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes| High | High precision, Fine weapon control, +8% muzzle velocity |
+| QBU-88 | ![](https://static.wikia.nocookie.net/armedassault/images/9/92/Arma3-render-cmr76black.png/revision/latest/scale-to-width-down/1000?cb=20191006090259) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes| High | High precision, Fine weapon control, +8% muzzle velocity |
 | MX Marksman | ![](https://i.imgur.com/ZgnEPVD.png) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
-| MXM SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/4/43/Arma3-render-mxmblack.png/revision/latest/scale-to-width-down/250?cb=20191019041630) | Rare | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
+| MXM SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/4/43/Arma3-render-mxmblack.png/revision/latest/scale-to-width-down/250?cb=20191019041630) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
 | M14 DMR | ![](https://i.imgur.com/kwPIPBT.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision, +1% muzzle velocity |
 | M14 RIS DMR | ![](https://i.imgur.com/kwPIPBT.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, Fine weapon stability, +1% muzzle velocity |
 | G36 DMR | ![](https://i.imgur.com/H9jG8YD.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision, High fire rate |
