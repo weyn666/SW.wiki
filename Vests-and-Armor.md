@@ -6,6 +6,7 @@
 | Survival/Hunter Rig | ![](https://static.wikia.nocookie.net/armedassault/images/a/ae/Arma3-vest-chestrig.png/revision/latest?cb=20190915080939.png) | 70 | 140 |
 | LBV Harness | ![](https://static.wikia.nocookie.net/armedassault/images/d/db/Arma3-vest-lbvharness.png/revision/latest/thumbnail/width/360/height/360?cb=20190710125943.png) | 70 | 120 |
 | Tactical/Nomad Chest Rig | ![](https://static.wikia.nocookie.net/armedassault/images/9/95/Arma3-vest-tacticalchestrig.png/revision/latest/thumbnail/width/360/height/360?cb=20190824041611.png) | 70 | 80 |
+| Raven Vest |![](https://static.wikia.nocookie.net/armedassault/images/7/7d/Arma3-vest-ravenvest.png/revision/latest?cb=20190709104832.png)|110|120|
 
 ### Armor Vests
 | Name | UI | Armor | Capacity | Mass |
