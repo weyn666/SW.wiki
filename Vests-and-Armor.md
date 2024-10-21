@@ -3,9 +3,9 @@
 | :---: | :---: | :---: | :---: |
 | Utility Belt | ![](https://static.wikia.nocookie.net/armedassault/images/2/26/Arma3-vest-rangemasterbelt.png/revision/latest?cb=20190804134106.png) | 40 | 120 |
 | Bandolier | ![](https://static.wikia.nocookie.net/armedassault/images/9/91/Arma3-vest-slashbandolier.png/revision/latest?cb=20190824053448.png) | 50 | 120|
-| Survival Rig | ![](https://static.wikia.nocookie.net/armedassault/images/a/ae/Arma3-vest-chestrig.png/revision/latest?cb=20190915080939.png) | 70 | 140 |
+| Survival/Hunter Rig | ![](https://static.wikia.nocookie.net/armedassault/images/a/ae/Arma3-vest-chestrig.png/revision/latest?cb=20190915080939.png) | 70 | 140 |
 | LBV Harness | ![](https://static.wikia.nocookie.net/armedassault/images/d/db/Arma3-vest-lbvharness.png/revision/latest/thumbnail/width/360/height/360?cb=20190710125943.png) | 70 | 120 |
-| Tactical Chest Rig | ![](https://static.wikia.nocookie.net/armedassault/images/9/95/Arma3-vest-tacticalchestrig.png/revision/latest/thumbnail/width/360/height/360?cb=20190824041611.png) | 70 | 80 |
+| Tactical/Nomad Chest Rig | ![](https://static.wikia.nocookie.net/armedassault/images/9/95/Arma3-vest-tacticalchestrig.png/revision/latest/thumbnail/width/360/height/360?cb=20190824041611.png) | 70 | 80 |
 
 ### Armor Vests
 | Name | UI | Armor | Capacity | Mass |
