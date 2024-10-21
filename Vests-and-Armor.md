@@ -1,9 +1,9 @@
-Vests
+# Vests
 | Name | UI | Capacity | Mass |
 | :---: | :---: | :---: | :---: |
 |  | ![](#) |  |  |  |
 
-Armor Vests
+# Armor Vests
 | Name | UI | Armor | Capacity | Mass |
 | :---: | :---: | :---: | :---: | :---: |
 |  | ![](#) |  |  |  |
