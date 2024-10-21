@@ -6,12 +6,12 @@
 ### Armor Vests
 | Name | UI | Armor | Capacity | Mass |
 | :---: | :---: | :---: | :---: | :---: |
-| TacVest | ![](https://static.wikia.nocookie.net/armedassault/images/a/a0/Arma3-vest-tacticalvest.png/revision/latest/thumbnail/width/360/height/360?cb=20190806113917) | Level 1 (Chest, Diaphragm, Abdomen) | 70 | 120 |
-| Plate Carrier | ![](https://i.imgur.com/RlrwIQa.png) | Level 2 (Chest, Diaphragm) | 50 | 150 |
-| Plate Carrier Lite | ![](https://imgur.com/N7x977I.png) | Level 2 (Chest) | 50 | 120 |
-| Carrier Lite | ![](https://imgur.com/V9dF2KX.png) | Level 2 (Chest, Diaphragm, Abdomen) | 50 | 150 |
-| Plate Carrier+ | ![](https://imgur.com/QYpK3Ze.png) | Level 2 (Chest, Diaphragm, Abdomen, Pelvis) | 70 | 180 |
-| GA Heavy Carrier Rig | ![](https://imgur.com/CK7co6Y.png) | Level 2 (Chest, Diaphragm, Abdomen, Pelvis, Neck, Arms) | 50 | 190 |
-| GA Carrier Rig | ![](https://static.wikia.nocookie.net/armedassault/images/9/93/Arma3-vest-gacarrierlite.png/revision/latest/smart/width/386/height/259?cb=20190707090807) | Level 2 (Chest, Diaphragm, Abdomen) | 50 | 150 |
-| Carrier GL Rig | ![](https://imgur.com/oZ2VZmH.png) | Level 3 (Chest, Diaphragm, Abdomen) | 30 | 200 |
-| Carrier GL Rig+ | ![](https://imgur.com/OIrMMc2.png) | Level 3 (Chest, Diaphragm, Abdomen) | 30 | 220 |
+| TacVest | ![](https://static.wikia.nocookie.net/armedassault/images/a/a0/Arma3-vest-tacticalvest.png/revision/latest/thumbnail/width/360/height/360?cb=20190806113917) | **Level 1** `Chest, Diaphragm, Abdomen` | 70 | 120 |
+| Plate Carrier | ![](https://i.imgur.com/RlrwIQa.png) | **Level 2** `Chest, Diaphragm` | 50 | 150 |
+| Plate Carrier Lite | ![](https://imgur.com/N7x977I.png) | **Level 2** `Chest` | 50 | 120 |
+| Carrier Lite | ![](https://imgur.com/V9dF2KX.png) | **Level 2** `Chest, Diaphragm, Abdomen` | 50 | 150 |
+| Plate Carrier+ | ![](https://imgur.com/QYpK3Ze.png) | **Level 2** `Chest, Diaphragm, Abdomen, Pelvis` | 70 | 180 |
+| GA Heavy Carrier Rig | ![](https://imgur.com/CK7co6Y.png) | **Level 2** `Chest, Diaphragm, Abdomen, Pelvis, Neck, Arms` | 50 | 190 |
+| GA Carrier Rig | ![](https://static.wikia.nocookie.net/armedassault/images/9/93/Arma3-vest-gacarrierlite.png/revision/latest/smart/width/386/height/259?cb=20190707090807) | **Level 2** `Chest, Diaphragm, Abdomen` | 50 | 150 |
+| Carrier GL Rig | ![](https://imgur.com/oZ2VZmH.png) | **Level 3** `Chest, Diaphragm, Abdomen` | 30 | 200 |
+| Carrier GL Rig+ | ![](https://imgur.com/OIrMMc2.png) | **Level 3** `Chest, Diaphragm, Abdomen` | 30 | 220 |
