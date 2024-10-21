@@ -6,7 +6,7 @@
 ### Armor Vests
 | Name | UI | Armor | Capacity | Mass |
 | :---: | :---: | :---: | :---: | :---: |
-| TacVest | ![](https://static.wikia.nocookie.net/armedassault/images/9/96/Arma3-vest-tacticalvestpolice.png/revision/latest/thumbnail/width/360/height/360?cb=20190806113917) | Level 1 | 70 | 120 |
+| TacVest's | ![](https://static.wikia.nocookie.net/armedassault/images/a/a0/Arma3-vest-tacticalvest.png/revision/latest/thumbnail/width/360/height/360?cb=20190806113917) | Level 1 | 70 | 120 |
 | Plate Carrier | ![](https://i.imgur.com/RlrwIQa.png) | Level 2 (Chest, Diaphragm) | 50 | 150 |
 | Plate Carrier Lite | ![](https://imgur.com/N7x977I.png) | Level 2 (Chest) | 50 | 120 |
 | Carrier Lite | ![](https://imgur.com/V9dF2KX.png) | Level 2 (Chest, Diaphragm, Abdomen) | 50 | 150 |
