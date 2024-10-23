@@ -309,3 +309,6 @@ _In terms of gameplay: zombie class in which you can have fun against players in
 * Powerful attack capable of overturning vehicles.
 * Accelerated regeneration. +25% with each level.
 * Immunity to any injuries, also from damage by falling from heights.
+
+# Outfits
+All available customization outfits for every class - https://imgur.com/a/newRmCV
