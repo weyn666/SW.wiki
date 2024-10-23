@@ -9,6 +9,7 @@
 
 * The fourth faction is represented by the [Undead](https://github.com/weyn666/SW/wiki/Faction-system#-undead), the undead are indeed a separate class that you can play as, with their unique abilities and opportunities.
 
+All available customization outfits for every class - https://imgur.com/a/newRmCV
 
 **The progression for each class based on levels is as follows**:
 * To reach the second level, you need 1500+ points.
