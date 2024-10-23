@@ -1,3 +1,4 @@
+All available customization outfits for every class - https://imgur.com/a/newRmCV
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156659212061990/40FCB50280160220AAE4E4A8EC3B796ECE6DBE0E/)
 **Second Wind mod has four factions and seven classes.**
 
@@ -8,8 +9,6 @@
 * The third faction is [Hunters](https://github.com/weyn666/SW/wiki/Faction-system#-hunter), psychopaths, former military, and simply cold-blooded "the lawless murderers" of this world.
 
 * The fourth faction is represented by the [Undead](https://github.com/weyn666/SW/wiki/Faction-system#-undead), the undead are indeed a separate class that you can play as, with their unique abilities and opportunities.
-
-All available customization outfits for every class - https://imgur.com/a/newRmCV
 
 **The progression for each class based on levels is as follows**:
 * To reach the second level, you need 1500+ points.
