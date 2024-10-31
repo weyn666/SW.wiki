@@ -204,7 +204,7 @@
 | M24A1 | ![](https://i.imgur.com/K34U7Gz.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +12% muzzle velocity |
 | CZ-750 | ![](https://i.imgur.com/lxkHctY.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Very high precision, +8% muzzle velocity |
 | USMC M40A5 | ![](https://i.imgur.com/oj6NEK4.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +14% muzzle velocity |
-| L96A1 | ![](https://i.imgur.com/meMexLs.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +10% muzzle velocity |
+| L96A1 | ![](https://i.imgur.com/meMexLs.png) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +10% muzzle velocity |
 | SV-98M | ![](https://i.imgur.com/rIOiTc7.png) | 7.62x54 | Low | Rotor43 Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +7% muzzle velocity |
 | M24A2 SpecOps | ![](https://i.imgur.com/1OzAkOn.png) | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
 | FN Ballista | ![](https://i.imgur.com/cjW0K2D.png) | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
