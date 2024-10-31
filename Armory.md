@@ -133,7 +133,8 @@
 | FN F2000 GL/SpecOps | ![](https://i.imgur.com/XsRuD3P.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes | Very High | Fine weapon control, -3% muzzle velocity |
 | Tavor TRG-21 | ![](https://i.imgur.com/xMht9iw.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Flashlight | High | Strong weapon control |
 | FN Scar Light | ![](https://i.imgur.com/9edpP71.png) | 5.56x45 | Very Low | 5.56 Suppressors, Modern Scopes, Bipod | Very High | Medium precision+, Strong weapon control |
-| Advanced Combat Rifle | ![](https://i.imgur.com/AAFbn7P.png) | 5.56x45 | Extreme Low | 5.56 Suppressors, Modern Scopes | Extreme | +5% muzzle velocity, Extreme weapon control |
+| ACR | ![](https://i.imgur.com/AAFbn7P.png) | 5.56x45 | Extreme Low | 5.56 Suppressors, Modern Scopes | Extreme | +5% muzzle velocity, Extreme weapon control |
+| HK416 | ![](https://static.wikia.nocookie.net/armedassault/images/c/c3/Arma3-render-spar16sblack.png/revision/latest/scale-to-width-down/250?cb=20191026134257) | 5.56x45 | Extreme Low | 5.56 Suppressors, Modern Scopes | Extreme | Strong weapon control |
 | M4 300 | ![](https://i.imgur.com/l323gvH.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight | High | - |
 | M4 300 Masterkey | ![](https://i.imgur.com/aGVpyzY.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes | High | - |
 | Sig Sauer MCX | ![](https://i.imgur.com/tuTZCEd.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | - |
@@ -143,7 +144,7 @@
 | MX GL Rifle | ![](https://i.imgur.com/qqCV8g5.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Fine weapon control |
 | Type 115 | ![](https://static.wikia.nocookie.net/armedassault/images/1/1b/Arma3-render-type115black.png/revision/latest?cb=20191004201518) | 6.5 | Low | 6.5 Suppressor, Modern Scopes| Very High | High fire ratio, Underbarrel .50BW |
 | ArmaLite AR-10 | ![](https://i.imgur.com/KvWldqH.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | Medium precision, +6% muzzle velocity |
-| FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | Very High | - |
+| FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | - |
 
 
 ***
