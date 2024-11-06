@@ -145,6 +145,7 @@
 | Type 115 | ![](https://static.wikia.nocookie.net/armedassault/images/1/1b/Arma3-render-type115black.png/revision/latest?cb=20191004201518) | 6.5 | Low | 6.5 Suppressor, Modern Scopes| Very High | High fire ratio, Underbarrel .50BW |
 | ArmaLite AR-10 | ![](https://i.imgur.com/KvWldqH.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | Medium precision, +6% muzzle velocity |
 | FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | - |
+| HK G3A3 | ![](https://cdn.discordapp.com/attachments/818720617951264789/1303654716781363250/gear_hkg3_rifle_x_ca.png?ex=672c8a91&is=672b3911&hm=9fc563c61cab7ba5ba29d58548e971bccb52566e3f73dd958fe09899a931e683&) | 7.62x51 | High | Multicaliber Suppressor, Modern Scopes | High | - |
 
 
 ***
