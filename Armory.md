@@ -17,9 +17,13 @@
 ***
 
 ## Throwable
-| Name | UI | Radius | Effect |
-| :---: | :---: | :---: | :---: |
-|  | ![]() |  |  |
+| Name | UI | Effect |
+| :---: | :---: | :---: |
+| Hand Grenade | ![](https://static.wikia.nocookie.net/armedassault/images/2/24/Arma3-icon-handgrenade-rgo.png/revision/latest/thumbnail/width/360/height/360?cb=20240829113423) | Explosion |
+| Flashbang Grenade | ![](https://cdn.discordapp.com/attachments/818720617951264789/1304034946574323722/m_m84_r_ca.png?ex=672decaf&is=672c9b2f&hm=e6f4e86e9d630c098b70c803d3bb8b2168fffc571b170e8df31a806f0c708cb8&) | Blinding and Tinnitus |
+| Molotov | ![](https://cdn.discordapp.com/attachments/818720617951264789/1304034309744758795/bp_molotov_ca.png?ex=672dec17&is=672c9a97&hm=00b780b939553600f7e5372907ea185bf1fc3417b28e409bf3d4e47b162a4378&) | Burning |
+| Poison Gas Grenade | ![](https://cdn.discordapp.com/attachments/818720617951264789/1304034310134960169/gear_poisonnade_ca.png?ex=672dec17&is=672c9a97&hm=d81a5cae56f639cd493093567e5eec06e8e46580ab8c70019edd3173d9ab67d3&) | Poisoning and Hallucinations |
+| Tranq Grenade | ![](https://cdn.discordapp.com/attachments/818720617951264789/1304034304384569364/gear_tranqnade_ca.png?ex=672dec15&is=672c9a95&hm=b824e2ebbffd48a00db1c7e6f0a49ac24ed4dd5163b8966928ba2db929d2843f&) | Tranquilization |
 
 ***
 
@@ -167,10 +171,10 @@
 | Name | UI | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | FNFAL MOD1 | ![](https://i.imgur.com/QQKuudw.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision |
-| Mk14 EBR | ![](https://i.imgur.com/FFiOJY9.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium+ precision |
-| HK417 | ![](https://static.wikia.nocookie.net/armedassault/images/8/8b/Arma3-render-spar17khaki.png/revision/latest/scale-to-width-down/300?cb=20191006092802) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium+ precision |
-| FN-SCAR Heavy | ![](https://i.imgur.com/qY2m262.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | High | Medium+ precision, +5% muzzle velocity |
-| AR-10 SPR MOD | ![](https://i.imgur.com/5rgJfGj.png) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision |
+| Mk14 EBR | ![](https://i.imgur.com/FFiOJY9.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium precision |
+| HK417 | ![](https://static.wikia.nocookie.net/armedassault/images/8/8b/Arma3-render-spar17khaki.png/revision/latest/scale-to-width-down/300?cb=20191006092802) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium precision |
+| FN-SCAR Heavy | ![](https://i.imgur.com/qY2m262.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | High | Medium precision, +5% muzzle velocity |
+| AR-10M SPR | ![](https://i.imgur.com/5rgJfGj.png) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision |
 
 ***
 
