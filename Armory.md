@@ -118,9 +118,9 @@
 | AKS-74U | ![](https://i.imgur.com/ltnUQM4.png) | 5.45x39 | Low | PBS Suppressor | High | Low precision, -11% muzzle velocity |
 | AK-74 | ![](https://i.imgur.com/z5RMBHA.png) | 5.45x39 | Low | PBS Suppressor, PSO Scopes | High | Low precision |
 | AK-107 | ![](https://i.imgur.com/MuL7x7M.png) | 5.45x39 | Low | PBS Suppressor, Modern Scopes, Rifle Ghillie | Very High | Strong weapon control, Medium precision, +2% muzzle velocity |
-| AKMS | ![](https://i.imgur.com/aEDW5LV.png) | 7.62x39 | Medium | PSO Scopes | Medium | Increased weapon control |
+| AKM | ![](https://cdn.discordapp.com/attachments/818720617951264789/1304031754754986024/gear_arifle_akm_x_ca.png?ex=672de9b6&is=672c9836&hm=99a12ccfaaf84b45ed1824b46916eed4c9a0f47206bbd5990f3d224600a5ed2b&) | 7.62x39 | Medium | Modern Scopes | Medium | Increased weapon control |
 | VZ.58 | ![](https://i.imgur.com/iIF1hXd.png) | 7.62x39 | Medium | PSO Scopes | Medium | - |
-| AKM RIS | ![](https://i.imgur.com/kTOS11V.png) | 7.62x39 | Medium | Modern Scopes, Bipod, Rifle Ghillie | Medium | Fine weapon control, +2% muzzle velocity |
+| VZ.58 RIS | ![](https://i.imgur.com/kTOS11V.png) | 7.62x39 | Medium | Modern Scopes, Bipod, Rifle Ghillie | Medium | Fine weapon control, +2% muzzle velocity |
 | AK-12 SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/5/57/Arma3-render-ak12glblack.png/revision/latest/scale-to-width-down/300?cb=20191006080718) | 7.62x39 | Medium | Multicaliber Suppressor, Modern Scopes | Medium | Increased weapon control |
 | M16 | ![](https://i.imgur.com/O1CJ13Z.png) | 5.56x45 | Low | Bipod | Medium | -4% muzzle velocity |
 | M16A2 | ![](https://i.imgur.com/O1CJ13Z.png) | 5.56x45 | Low | Bipod | Medium | - |
@@ -215,9 +215,9 @@
 | Haenel RS-9 | ![](https://i.imgur.com/Gkf3IPo.png) | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration, +8% muzzle velocity |
 | Artic Warfare Super Magnum | ![](https://i.imgur.com/meMexLs.png) | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
 | Accuracy International AXMC | ![](https://i.imgur.com/8C8HeY0.png) | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration, +15% muzzle velocity |
-| Thor THR408 McS | ![](https://i.imgur.com/Us8hsDF.png) | .408Chey | High| .408Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | High precision, Anti-materiel |
-| Cheytac M200 | ![](https://i.imgur.com/Pacp2PQ.png) | .408Chey | High | .408Tactical Suppressor, Modern Scopes | Low | Extreme precision, Anti-materiel |
-| Barrett M82A1 | ![](https://i.imgur.com/gW7sZu7.png) | .50BMG | Very High | Modern Scopes, Bipod, Rifle Ghillie | High | Anti-vehicle, Medium precision |
+| Thor THR408 | ![](https://i.imgur.com/Us8hsDF.png) | .408Chey | High| .408Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | High precision, Anti-materiel |
+| Cheytac M200 | ![](https://i.imgur.com/Pacp2PQ.png) | .408Chey | High | .408Tactical Suppressor, Modern Scopes, Rifle Ghillie | Low | Extreme precision, Anti-materiel |
+| Barrett M82A1 | ![](https://cdn.discordapp.com/attachments/818720617951264789/1304032158062612491/gear_m82a1tan_rifle_x_ca.png?ex=672dea16&is=672c9896&hm=b34356a394098e0ff48015397f79cb06a1d908889bef423f510d7f2bbf25d08f&) | .50BMG | Very High | Modern Scopes, Bipod, Rifle Ghillie | High | Anti-vehicle, Medium precision |
 | Accuracy International AW50 | ![](https://i.imgur.com/aWIDNi3.png) | .50BMG | High | .50 Elite Alpha Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
 | Drake Stalker Mk15 Slam | ![](https://i.imgur.com/wtYLa9C.png) | .50BMG | High | .50 Elite Alpha Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
 | GM-6 Lynx | ![](https://steamuserimages-a.akamaihd.net/ugc/941707357838308790/D066016CA87E320E607D59E4A386C74959A1C012/) | 12.7x108 | Very High | Modern Scopes | Medium | Extreme precision, Anti-materiel |
