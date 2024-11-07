@@ -17,7 +17,7 @@
 ***
 
 ## Throwable
-| Name | UI | . |
+| Name | UI |  |
 | :---: | :---: | :---: |
 | Hand Grenade | ![](https://static.wikia.nocookie.net/armedassault/images/2/24/Arma3-icon-handgrenade-rgo.png/revision/latest/thumbnail/width/360/height/360?cb=20240829113423) | ................................................ |
 | Flashbang Grenade | ![](https://cdn.discordapp.com/attachments/818720617951264789/1304034946574323722/m_m84_r_ca.png?ex=672decaf&is=672c9b2f&hm=e6f4e86e9d630c098b70c803d3bb8b2168fffc571b170e8df31a806f0c708cb8&) | ................................................ |
