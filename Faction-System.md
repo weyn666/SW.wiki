@@ -69,11 +69,6 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 * Shooting at dogs, whether they belong to you, other Rangers, or allied classes.
 * Tie or tranquilizing other Rangers or allied classes especially allowing them to die in this state.
 
-**Ranger like all other classes have the ability to wear custom clothing at level 4.**
-**Custom clothing that can be found in loot**:
-* [Ranger level 4 (Classic)](https://i.imgur.com/r3HfcAU.png)
-* [Ranger level 4 (Shirt)](https://i.imgur.com/o9939KF.png)
-
 ***
 
 ### 🠖 Nomad
@@ -145,9 +140,6 @@ _In terms of gameplay: the Survivalist class is more oriented toward PvE compare
 * Tie or tranquilizing other Survivalists or allied classes especially allowing them to die in this state.
 * Dying by any reason, death results in significant penalties, so it's essential to avoid this.
 
-**Survivalist like all other classes have the ability to wear custom clothing at level 4.**
-**Survivalist have A LOT of different camo variations for their ghillies that can be found in loot. Many variations also available at the start (randomly)**
-
 ***
 
 ## The Anarchy
@@ -189,12 +181,6 @@ The Outlaw class is quite effective, especially in the early stages of the game.
 * Shooting at dogs, whether they belong to you, other Outlaws or Scavengers.
 * Tie or tranquilizing other Outlaws or Scavengers especially allowing them to die in this state.
 
-**Outlaw like all other classes have the ability to wear custom clothing at level 4.**
-**Custom clothing that can be found in loot**:
-* [Outlaw level 4 (Warlord)](https://i.imgur.com/JIJBV8i.png)
-* [Outlaw level 4 (Classic(Woodland))](https://i.imgur.com/s9IkIAw.png)
-* [Outlaw level 4 (Classic(Takistan))](https://i.imgur.com/3PooiCI.png)
-
 ***
 
 ### 🠖 Scavenger
@@ -227,13 +213,6 @@ _In terms of gameplay: this class is suitable for those who enjoy looting and ar
 * Shooting at dogs, whether they belong to you, other Scavengers or Outlaws.
 * Tie or tranquilizing other Scavengers or Outlaws especially allowing them to die in this state.
 
-**Scavenger like all other classes have the ability to wear custom clothing at level 4.**
-**Custom clothing that can be found in loot**:
-* [Scavenger level 4 (Crow)](https://i.imgur.com/jjzPXeP.png)
-* [Scavenger level 4 (Strands)](https://i.imgur.com/aiGvWMj.png)
-* [Scavenger level 4 (Snow) Only for winter maps](https://i.imgur.com/2aTp7mM.png)
-* [Scavenger level 4 (FullJungle) Only for Tanoa](https://i.imgur.com/jMCPIgN.png)
-
 ***
 
 ## Stalker
@@ -256,7 +235,6 @@ _In terms of gameplay: this class is a literal headhunter, psychopath, and hunte
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746364093/0B6FF05CF2F156BB494BE8AF65346A4185B6BB41/)
 * Kill them all.
 * Gut everyone after tranqing or tying them up.
-* Destroy Regions by fuel can and matchboxes.
 * Destroy any stashes, vehicles.
 * Kill player dogs.
 * Kill zombies and clear areas.
@@ -267,13 +245,6 @@ _In terms of gameplay: this class is a literal headhunter, psychopath, and hunte
 * Providing assistance to enemies.
 * Any interaction, cooperation with enemy classes, ride together in the same vehicle with them.
 * Dying from other players.
-
-**Hunter like all other classes have the ability to wear custom clothing at level 4.**
-**Custom clothing that can be found in loot**:
-* [Hunter level 4 (Tiger Stripe)](https://i.imgur.com/Kh7bcbI.png)
-* [Hunter level 4 (Desert DDPAT)](https://i.imgur.com/tbJFC8l.png)
-* [Hunter level 4 (Classic(Urban))](https://i.imgur.com/NI4OoPs.png)
-* [Hunter level 4 (Classic(Bloody Marpat))](https://i.imgur.com/VSKNsH2.png)
 
 ***
 
