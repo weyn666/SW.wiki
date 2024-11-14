@@ -12,7 +12,7 @@ Helicrashes always spawn with a group of zombies, so sometimes you need to work 
 ***
 
 
-Military drops are a random session event that is not regular and cannot be called at any way. Military drops differ from airdrops, which can be called in via terminals at the central point of each region. The different drop points and the items what you can find inside. Sometimes it contain quite rare items such as high-level armor, special suppressors for high-caliber rifles and many other useful things. Additionally, these drops are typically attached to green-khaki Chinook.
+Military drops are a random session event that is not regular and cannot be called at any way. Military drops differ from airdrops, which can be called in via terminals at the central point of each region. The different drop points and the items what you can find inside. Sometimes it contain quite rare items such as high-level armor, special suppressors for high-caliber rifles and many other useful things. Additionally, these drops are typically attached to Blackfish plane.
 
 **Sometimes you can find inside special weapons, such as:**
 * Drake Stalker Mk15 Slam - .50BMG
