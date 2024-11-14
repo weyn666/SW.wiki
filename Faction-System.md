@@ -48,8 +48,6 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 
 **Progression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746314655/1E5CDBA7C030895190EF27404DB8FF9677915FCA/)
-
 * Provide various types of assistance to allies, such as providing food and offering medical aid, perform operations.
 * Kill enemy classes and traitors, as this is a primary source of earning points.
 * Capture Region points and holding them.
@@ -58,8 +56,6 @@ _In terms of gameplay: the Ranger class can be considered the "tank/fighter" of 
 * Kill zombies and clear areas.
 
 **Regression**
-
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746321435/11BD47543767FE82D5C99D62B3FE155461052C11/)
 
 * Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
 * Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
@@ -80,7 +76,6 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 
 **Progression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746334547/B46D4C2EED28FB7D91056498E1469897726843E4/)
 * Provide various types of assistance to allies, such as providing food and offering medical aid, perform operation.
 * Care for and feed your dog. (Small but always relevant and accessible action for progression)
 * Kill enemy classes and traitors.
@@ -92,7 +87,6 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 
 **Regression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746337096/467BA8AD2FBB5490B8EC1AAD24DEF24CF6C4A921/)
 * Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
 * Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
 * Injure Nomads or allied classes.
@@ -114,7 +108,6 @@ _In terms of gameplay: the Survivalist class is more oriented toward PvE compare
 
 **Progression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746347758/64DBE70CF1C098DE55524855295BF397014614D6/)
 * Provide various types of assistance to allies, such as providing food and offering medical aid, perform operation.
 * Killing enemy classes and traitors. Is a less significant and undesirable way to progress.
 * Simply stay alive and survive as long as possible is a primary goal.
@@ -125,7 +118,6 @@ _In terms of gameplay: the Survivalist class is more oriented toward PvE compare
 
 **Regression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746350833/9BB95A39582276CBB993727BFC9E75D8F38771B1/)
 * Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
 * Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
 * Injure Survivalists or allied classes.
@@ -155,9 +147,8 @@ The faction includes classes such as:
 _In terms of gameplay: the Outlaws are a PVP class in their faction. If you want to actively create combat situations and fight, raid and use not only firearms but also explosives, this is class for you. Shooting other Outlaws has fewer consequences due to the anarchic nature of the faction, but I don't recommend using this as a way to resolve disputes, as it can still lead to you becoming a traitor. At higher levels, they have explosive vests and grenades, as well as custom backpacks. This class has a passive skill that reduces weapon recoil more and more with each level. IED drone perk is insane. 
 The Outlaw class is quite effective, especially in the early stages of the game._
 
-**Progress**
+**Regression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746364093/0B6FF05CF2F156BB494BE8AF65346A4185B6BB41/)
 * Provide various types of assistance to allies, such as providing food and offering medical aid, perform operations.
 * Kill enemy classes and traitors, as this is a primary source of earning points.
 * Capture Region points and holding them.
@@ -167,7 +158,6 @@ The Outlaw class is quite effective, especially in the early stages of the game.
 
 **Regression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746367029/1DA1212376694E93C54FA01A36E53973C4E5BAB2/)
 * Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
 * Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
 * Injured Outlaws or Scavengers.
@@ -187,7 +177,6 @@ _In terms of gameplay: this class is suitable for those who enjoy looting and ar
 
 **Progression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746374384/0469376402B5539F8C94D09AE763B169AAFCF2E0/)
 * Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
 * Looting. Loot everything what spawn on the map like boxes, bags.
 * Scavenging corpses by "Loot Remains" action to earn points.
@@ -199,7 +188,6 @@ _In terms of gameplay: this class is suitable for those who enjoy looting and ar
 
 **Regression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746377066/E0D82A77A2402AC7B32A120BB0A0744101417C7B/)
 * Dying from players. You will receive minus of points for death, and the amount of minus increase with each level.
 * Providing assistance to any hostile class. (Traitors from your own or allied class are not considered enemies when it comes to providing assistance.)
 * Any interaction or cooperation with enemy classes, including traveling in the same vehicle with them.
@@ -227,7 +215,6 @@ _In terms of gameplay: this class is a literal headhunter, psychopath, and hunte
 
 **Progression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746364093/0B6FF05CF2F156BB494BE8AF65346A4185B6BB41/)
 * Kill them all.
 * Gut everyone after tranqing or tying them up.
 * Destroy any stashes, vehicles.
@@ -236,7 +223,6 @@ _In terms of gameplay: this class is a literal headhunter, psychopath, and hunte
 
 **Regression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746367029/1DA1212376694E93C54FA01A36E53973C4E5BAB2/)
 * Providing assistance to enemies.
 * Any interaction, cooperation with enemy classes, ride together in the same vehicle with them.
 * Dying from other players.
@@ -258,17 +244,14 @@ _In terms of gameplay: zombie class in which you can have fun against players in
 
 **Progression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746399867/A1107BF9AF8267030D67CBEAE90D9CD9686D1886/)
 * Kill players and consume the bodies of victims.
 
 **Regression**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746400671/A5BC529EDE9596506DD460C54DAFE514F146E0D7/)
 * Dying without any impact.
 
 **Perks**
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1839155582746401303/20BDDAD6A636798BDA590FCF77838FDD606C4B8B/)
 * Enhanced jumps. Both upwards and forward leaps.
 * Call a horde of zombies.
 * Increased movement speed.
