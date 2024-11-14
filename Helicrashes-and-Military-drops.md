@@ -4,9 +4,9 @@ Helicrashes always spawn with a group of zombies, so sometimes you need to work 
 
 **Sometimes you can find special weapons, such as:**
 * GM-6 Lynx - 12.7x108
+* Barrett M82A1 - .50BMG
 * Cheytac M200 - .408Chey
 * AWSM - .338 Lapua Magnum
-* Barrett M98B - .338 Lapua Magnum
 
 
 ***
@@ -16,5 +16,8 @@ Military drops are a random session event that is not regular and cannot be call
 
 **Sometimes you can find inside special weapons, such as:**
 * Drake Stalker Mk15 Slam - .50BMG
+* Accuracy International AW50 - .50BMG
+* Barrett M82A1 - .50BMG
+* Thor THR408 - .408Chey
 * LWMMG - .338 Norma Magnum
 * Accuracy International AXMC - .338 Lapua Magnum
