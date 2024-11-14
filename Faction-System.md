@@ -103,11 +103,6 @@ _In terms of gameplay: this class offers a good balance between combat capabilit
 * Allowing your dog to die.
 * Tie or tranquilizing other Nomads or allied classes especially allowing them to die in this state.
 
-**Nomad like all other classes have the ability to wear custom clothing at level 4.**
-**Custom clothing that can be found in loot**:
-* [Nomad level 4 (Desert)](https://i.imgur.com/65FRAjV.png)
-* [Nomad level 4 (Camo)](https://i.imgur.com/zBNGn7Z.png)
-
 ***
 
 ### 🠖 Survivalist
