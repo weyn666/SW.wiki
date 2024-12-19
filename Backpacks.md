@@ -20,6 +20,5 @@
 | SOF Backpack | ![](https://i.imgur.com/LWSN5sa.png) | 270 | 220 |
 | SOF T2 Backpack | ![](https://i.imgur.com/u9fDy9Q.png) | 290 | 240 |
 | Blackjack Backpack | ![](https://i.imgur.com/av6wivu.png) | 290 | 180 |
-| Survival Xmas Backpack | ![](https://i.imgur.com/5264aPd.png) | 290 | 180 |
 | Scavenger Coyote Backpack | ![](https://i.imgur.com/YlamrUV.png) | 300 | 150 |
 | Looter Backpack | ![](https://i.imgur.com/uWhr8ES.png) | 350 | 200 |
