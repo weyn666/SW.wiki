@@ -14,7 +14,7 @@
 | Gunbag Big | ![](https://i.imgur.com/RPBT8V8.png) | 220 | 170 |
 | Gunslinger Backpack | ![](https://i.imgur.com/qbasz93.png) | 240 | 150 |
 | Pilgrim Backpack | ![](https://imgur.com/rDbUmeM.png) | 250 | 160 |
-| Hiking Survival Backpack | ![](https://imgur.com/a/VLHYin8.png) | 250 | 180 |
+| Hiking Survival Backpack | ![](https://i.imgur.com/KnNRLwP.png) | 250 | 180 |
 | Combat Backpack | ![](https://i.imgur.com/533muQT.png) | 250 | 180 |
 | Nomad Alice Backpack | ![](https://i.imgur.com/qhZ9tkp.png) | 260 | 200 |
 | Czech Survival Backpack | ![](https://i.imgur.com/ONeQcCA.png) | 270 | 240 |
