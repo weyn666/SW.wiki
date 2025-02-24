@@ -12,6 +12,7 @@
 | Scout Backpack | ![](https://i.imgur.com/XI6IJkO.png) | 190 | 120 |
 | British Rucksack | ![](https://i.imgur.com/zQ4pp6X.png) | 200 | 130 |
 | Gunbag Big | ![](https://i.imgur.com/RPBT8V8.png) | 220 | 170 |
+| Tactical Backpack | ![](https://imgur.com/bM640Ii.png) | 220 | 160 |
 | Gunslinger Backpack | ![](https://i.imgur.com/qbasz93.png) | 240 | 150 |
 | Pilgrim Backpack | ![](https://imgur.com/rDbUmeM.png) | 250 | 160 |
 | Hiking Survival Backpack | ![](https://i.imgur.com/KnNRLwP.png) | 250 | 180 |
