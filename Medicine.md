@@ -1,4 +1,4 @@
-In the Second Wind mod, there is a variety of medical supplies that can help with specific injuries and treat fractures, infections.
+In the Death Around You mod, there is a variety of medical supplies that can help with specific injuries and treat fractures, infections.
 
 ***
 
