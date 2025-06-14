@@ -7,9 +7,9 @@ You can regenerate HP by using the rest bind (default key is "H") or by eating f
 
 **Q: How do I know when my character is hungry or thirsty?**
 
-**A:** Hunger is indicated by the sound of the stomach and when hungry, a stomach icon will appear over the human icon in your inventory. Thirst is accompanied by a specific panting sound and also has its own icon in the inventory.
+**A:** Hunger is indicated by the sound of the stomach and when hungry. Thirst is accompanied by a specific panting sound. Depending on your level of thirst or hunger, you will see icons appear in the status bar at the bottom right. You can also check the percentage of remaining food and water through your inventory.
 
 ***
 **Q: How and where can I fill my water bottle with water?**
 
-**A:** You can fill your bottle at various types of water containers (the appearance of containers depends on the map on the server), wells, water pumps, and water barrels. Double-click on the bottle in your inventory to fill it or use special action if its available.
+**A:** You can fill your bottle at various types of water containers (the appearance of containers depends on the map on the server), wells, water pumps, and water barrels, water fountains. Double-click on the bottle in your inventory to fill it or use special action if its available. You can also drink from them using the action that appears when your character is close to the object.
