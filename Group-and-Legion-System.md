@@ -1,6 +1,6 @@
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839155758329075621/CA487179638B26CF4DB81C3090BCBA863E05D7C9/)
 ### Groups
-Second Wind mod has the possibility to cooperate in a group, the possibility works exclusively between players of same faction, players from hostile factions cannot join the group.
+Death Around You mod has the possibility to cooperate in a group, the possibility works exclusively between players of same faction, players from hostile factions cannot join the group.
 
 To create a group, you need to approach a player and send them an invitation to join you through action "**Add to Group**".
 Any member of your group can invite other players from your faction. You can exit the group using a hotkey (configurable in the game keyboard settings in"**!SECOND WIND**" tab - "**Leave Group**" key).
