@@ -3,7 +3,7 @@
 Death Around You mod has the possibility to cooperate in a group, the possibility works exclusively between players of same faction, players from hostile factions cannot join the group.
 
 To create a group, you need to approach a player and send them an invitation to join you through action "**Add to Group**".
-Any member of your group can invite other players from your faction. You can exit the group using a hotkey (configurable in the game keyboard settings in"**!SECOND WIND**" tab - "**Leave Group**" key).
+Any member of your group can invite other players from your faction. You can exit the group using a hotkey (configurable in the game keyboard settings in"**D.A.Y.**" tab - "**Leave Group**" key).
 
 While you in a group, you can observe the class icons of group members, which makes it much easier to orient yourself in various situations. You can see your teammates icons starting from a distance of 1500 meters, their icons and usernames from 1000 meters, and you can also see the icon when your teammates in a vehicle.
 
