@@ -20,7 +20,7 @@ After destroying the haven, some crates may have been destroyed by explosions, w
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/1839156124554700992/8DB3C4F561324F41821DDC6F1740D811D64F131A/)
 
-**In the Second Wind mod there is the possibility to build various types of storages. The total limit on the servers goes up to 14 storages for each player, including both indoor and outdoor storage containers.**
+**In the D.A.Y. mod there is the possibility to build various types of storages. The total limit on the servers goes up to 14 storages for each player, including both indoor and outdoor storage containers, all of them you can find in craft menu (there is craft menu button in your inventory)**
 
 **Caches, crates or stashes, safes that are created exclusively outside your haven**:
 * **Military Crate**
@@ -28,91 +28,9 @@ After destroying the haven, some crates may have been destroyed by explosions, w
 * **Secret Stash**
 * **Camp Tent**
 
-_After you've gathered all the necessary items do double-click on the blueprint and place your crate in a suitable location._
-
 **Storages that are exclusively installed inside your haven**:
 * **Chest**
 * **Gun Cabinet**
 * **Iron Safe**
 
 _Scavengers build more capacious crates, caches or storage units of any type._
-
-
-***
-# Outside stashes:
-## **Military Crate**
-The box with the smallest capacity can be burned with matches.
-
-**To create you need to have**:
-* Blueprint (Military Crate)
-* Box of Nails **x2**
-* Small Wooden Pallet **x2**
-
-Example how the Military Crate looks (on the screenshot its Ranger crate):[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554730534/8031AA4463884DF17BA135E18F7CD2AC72A47EF9/)
-
-## **Military Cache**
-The largest storage capacity among the outside stashes, covered by the mesh net. It can be set on fire with matches.
-
-**To create you need to have**:
-* Blueprint (Military Cache)
-* Box of Nails **x4**
-* Small Wooden Pallet **x4**
-* Netting Material **x2**
-
-Example how the Military Cache looks (on the screenshot its Ranger cache):[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554744213/ADE815AB31C064D9FDC8A7641C851D483BC97BC9/)
-
-## **Secret Stash**
-The smallest capacity among all outside storages but it has very good camouflage.
-
-**To create you need to have**:
-* Blueprint (Secret Stash)
-* Shovel
-* Bag of Cement **x3**
-* Bag of Sand **x3**
-
-Example how the Secret Stash looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554765548/382F39EA40AFD367B10463A326F18392EF5FD31C/)
-
-## **Camp Tent**
-The biggest capacity among all outside storages but it has bad camouflage due to big size.
-
-**To create you need to have**:
-* Folded Tent
-
-Example how the Camp Tent looks: [SCREEN](https://arma3library.gitlab.io/enoch/img/props_f_enoch/military/camps/thumb/Land_TentSolar_01_F.jpg)
-***
-
-# Haven storages:
-## **Chest**
-It has good storage capacity and you get one for free when you create your haven.
-
-**To create you need to have**:
-* Blueprint Haven Chest
-* Box of Nails **x2**
-* Wooden Pallet **x2**
-* Reinforced Steel **x2**
-
-Example how the Chest looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554779848/4BDCD227585E066B927570B72E818460C1ACE9A5/)
-
-## **Gun Cabinet**
-It has good storage capacity but is more suitable for storing ammo, weapons and attachments for them.
-
-**To create you need to have**:
-* Blueprint Haven Gun Cabinet
-* Box of Nails **x2**
-* Reinforced Steel **x3**
-* Fiberglass **x2**
-
-Example how the Gun Cabinet looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554788440/4C8132D26E6AAE90B8122590C72A1733209193E1/)
-
-
-## **Iron Safe**
-The medium storage capacity, it has password protection and can only be destroyed by an explosion. Sometimes it can remain inside even when the haven will be raided.
-
-**To create you need to have**:
-* Blueprint (Cast Iron Safe)
-* Blowtorch
-* Reinforced Steel **x4**
-
-Example how the Safe looks:[SCREEN](https://steamuserimages-a.akamaihd.net/ugc/1839156124554756013/84681639FE7E92623462307CB671F39ABFDCE295/)
-
-_**Inside your haven, you can also install various barrels for water and fuel, as well as a stove for cooking meat.**_
