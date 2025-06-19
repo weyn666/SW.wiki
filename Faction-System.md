@@ -1,7 +1,7 @@
 All available customization outfits for every class - https://imgur.com/a/newRmCV
 
 
-**Second Wind mod has four factions and seven classes.**
+**Death Around You mod has four factions and seven classes.**
 
 * The first faction consists of [Rangers](https://github.com/weyn666/SW/wiki/Faction-system#-ranger), [Nomads](https://github.com/weyn666/SW/wiki/Faction-system#-nomad) and [Survivalists](https://github.com/weyn666/SW/wiki/Faction-system#-survivalist), representing the "heroes", and "friendlies".
 
