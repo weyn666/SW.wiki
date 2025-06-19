@@ -21,7 +21,7 @@ If someone has prior experience with the Breaking Point mod, they are likely fam
 
 **What about now**?
 
-Second Wind mod has already fixed this vulnerabilities and this lessons have been learned. For cooperative play in mixed groups, players will be penalized significantly for all interactions with each other when they are opposite classes. This includes anything from simple sharing of items and medical assistance to penalties for riding in vehicles together. The penalties are not insignificant, so it's advisable to think carefully before starting to play in a mixed group.
+Death Around You mod has already fixed this vulnerabilities and this lessons have been learned. For cooperative play in mixed groups, players will be penalized significantly for all interactions with each other when they are opposite classes. This includes anything from simple sharing of items and medical assistance to penalties for riding in vehicles together. The penalties are not insignificant, so it's advisable to think carefully before starting to play in a mixed group.
 
 Yes, the penalties are fully justified for such gameplay because it disrupts the atmosphere and significance of the class system.
 
