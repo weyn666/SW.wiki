@@ -182,7 +182,7 @@
 | Mk.14 EBR | ![](https://i.imgur.com/FFiOJY9.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod | High | Medium precision |
 | HK417 | ![](https://static.wikia.nocookie.net/armedassault/images/8/8b/Arma3-render-spar17khaki.png/revision/latest/scale-to-width-down/300?cb=20191006092802) | 7.62x51 | Low | Surefire Suppressor, Modern Scopes, Bipod | High | Medium precision |
 | Mk.17 SCAR-H | ![](https://i.imgur.com/qY2m262.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | High | Medium precision, +5% muzzle velocity |
-| AR-10M EBR | ![](https://i.imgur.com/5rgJfGj.png) | 7.62x51 | Low | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision |
+| ArmaLite AR-10 EBR | ![](https://i.imgur.com/5rgJfGj.png) | 7.62x51 | Low | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision |
 
 ***
 
