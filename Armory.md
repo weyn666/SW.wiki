@@ -170,11 +170,11 @@
 ## Enhanced Battle Rifles
 | Name | UI | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| FNFAL MOD1 | ![](https://i.imgur.com/QQKuudw.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision |
+| FNFAL MOD OSW | ![](https://media.discordapp.net/attachments/1377668447260901576/1386747273140240484/gear_flm_rifle_x_ca.png?ex=685ad48a&is=6859830a&hm=3abf30c67a11da093fe76dbc51caeb4b8a1b21bc0e50d8aa54644cdf403ebfa3&=&format=webp&quality=lossless&width=461&height=230) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision |
 | Mk14 EBR | ![](https://i.imgur.com/FFiOJY9.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium precision |
 | HK417 | ![](https://static.wikia.nocookie.net/armedassault/images/8/8b/Arma3-render-spar17khaki.png/revision/latest/scale-to-width-down/300?cb=20191006092802) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium precision |
 | FN-SCAR Heavy | ![](https://i.imgur.com/qY2m262.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | High | Medium precision, +5% muzzle velocity |
-| AR-10M SPR | ![](https://i.imgur.com/5rgJfGj.png) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision |
+| AR-10M EBR | ![](https://i.imgur.com/5rgJfGj.png) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision |
 
 ***
 
