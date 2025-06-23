@@ -166,6 +166,7 @@
 | ArmaLite AR-10 | ![](https://i.imgur.com/KvWldqH.png) | 7.62x51 | High | Bipod | High | Medium precision, +6% muzzle velocity |
 | FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | 7.62x51 | High | Surefire Suppressor, Bipod | High | - |
 | HK G3A3 | ![](https://media.discordapp.net/attachments/818720617951264789/1303654716781363250/gear_hkg3_rifle_x_ca.png?ex=685a7211&is=68592091&hm=821e076560bcea33a9d4f8ba80df0ba96f6a323d0a4de60f66a0026e8f0abdd0&=&format=webp&quality=lossless&width=922&height=461) | 7.62x51 | High | Surefire Suppressor, Modern Scopes | High | - |
+| AK-308 | ![](https://static.wikia.nocookie.net/armedassault/images/5/56/Arma3-icon-aku12.png/revision/latest?cb=20190725125551) | 7.62x51 | High | Surefire Suppressor, Modern Scopes | High | - |
 
 
 ***
