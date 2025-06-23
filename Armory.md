@@ -101,6 +101,8 @@
 | Marlin 337 CMR | ![](https://i.imgur.com/bdffmDe.png) | .30-06 | Medium | Hunting Suppressor, Modern Scopes, Bipod | Medium | +18% muzzle velocity |
 | Lee Enfield Old | ![](https://i.imgur.com/XA6nHEX.png) | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | -8% muzzle velocity |
 | Lee Enfield Collector | ![](https://i.imgur.com/Jh5My5u.png) | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | High precision |
+| MAS-36 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386766355889651753/gear_mas_rifle_x_ca.png?ex=685ae650&is=685994d0&hm=15508b70688f5459abefe3c101593b0d7b2533a45cd268d4a481c57d4f06c89a&=&format=webp&quality=lossless&width=922&height=461) | 7.5x54 | High | Unertl8x, Unertl32x, EnfieldOptic2, Bipod, Rifle Ghillie | Medium | High precision |
+| Mosin-Nagant | ![](https://media.discordapp.net/attachments/1377668447260901576/1386767041096319126/gear_mosin_rifle_x_ca.png?ex=685ae6f3&is=68599573&hm=0a9870c0ba0c5f29efdda21ba709c0ccf697fc69f2f63d8a197312cb32b89fcb&=&format=webp&quality=lossless&width=922&height=461) | 7.62x54 | Medium | PU Scope, Rifle Ghillie | Medium | High precision |
 | Kar98k | ![](https://i.imgur.com/Xe2Bh2p.png) | 7.92x57Mauser | Medium | Hunting Suppressor, WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | - |
 | Springfield M1903 | ![](https://i.imgur.com/TEiPeFn.png) | .30-06 | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | High precision |
 | M1 Garand | ![](https://i.imgur.com/uwPndE5.png) | .30-06 | Medium | ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | High | - |
