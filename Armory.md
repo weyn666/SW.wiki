@@ -106,7 +106,7 @@
 | Ruger 10/22 Carbine | ![](https://i.imgur.com/o5qpE6o.png) | .22LRR | Low | .22 Suppressor, Most Modern Scopes, Bipod, Rifle Ghillie | High | - |
 | Remington Model 7 | ![](https://i.imgur.com/Fch4u8b.png) | .223 | Low | Hunting Suppressor, MRT, WeaverK4, ZeissZF42, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | High weapon stability, +4% muzzle velocity |
 | Remington Model CDL | ![](https://i.imgur.com/EQX6iD8.png) | .223 | Low | Hunting Suppressor, MRT, WeaverK4, ZeissZF42, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | High precision, Fine weapon stability, +4% muzzle velocity |
-| Remington Model 300 | ![](https://i.imgur.com/aLCvmou.png) | .300Blackout | Low | 5.56 Suppressors, Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +8% muzzle velocity |
+| Remington Model 300 | ![](https://i.imgur.com/aLCvmou.png) | .300Blackout | Low | .300BLK Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +8% muzzle velocity |
 | Old CZ-550 | ![](https://i.imgur.com/Wu6up7M.png) | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | - |
 | CZ-MC550 | ![](https://i.imgur.com/HRcGlWV.png) | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | - |
 | Winchester 70 | ![](https://i.imgur.com/15ebggm.png) | .30-06 | Medium | Hunting Suppressor, Multicaliber Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | A-class precision, Fine weapon control, +8% muzzle velocity |
@@ -139,10 +139,10 @@
 | FN Scar Light | ![](https://i.imgur.com/9edpP71.png) | 5.56x45 | Very Low | 5.56 Suppressors, Modern Scopes, Bipod | Very High | Medium precision+, Strong weapon control |
 | ACR | ![](https://i.imgur.com/AAFbn7P.png) | 5.56x45 | Extreme Low | 5.56 Suppressors, Modern Scopes | Extreme | +5% muzzle velocity, Extreme weapon control |
 | HK416 | ![](https://static.wikia.nocookie.net/armedassault/images/c/c3/Arma3-render-spar16sblack.png/revision/latest/scale-to-width-down/250?cb=20191026134257) | 5.56x45 | Extreme Low | 5.56 Suppressors, Modern Scopes | Extreme | Strong weapon control |
-| M4 300 | ![](https://i.imgur.com/l323gvH.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight | High | - |
-| M4 300 Masterkey | ![](https://i.imgur.com/aGVpyzY.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes | High | - |
-| Sig Sauer MCX | ![](https://i.imgur.com/tuTZCEd.png) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | - |
-| AAC Honey Badger | ![](https://media.discordapp.net/attachments/818720617951264789/1304015727740588043/gear_hb_rifle_x_ca.png?ex=685a70c8&is=68591f48&hm=aff78e8da6c69c8b8aa9373d9fb2b9262417989ffe9bea65d9553eb4906f39aa&=&format=webp&quality=lossless&width=922&height=461) | .300Blackout | Medium | 5.56 Suppressors, Multicaliber Suppressor, Modern Scopes, Bipod | High | Fine weapon control |
+| M4 300 | ![](https://i.imgur.com/l323gvH.png) | .300Blackout | Medium | .300BLK Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight | High | - |
+| M4 300 Masterkey | ![](https://i.imgur.com/aGVpyzY.png) | .300Blackout | Medium | .300BLK Suppressor, Modern Scopes | High | - |
+| Sig Sauer MCX | ![](https://i.imgur.com/tuTZCEd.png) | .300Blackout | Medium | .300BLK Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | - |
+| AAC Honey Badger | ![](https://media.discordapp.net/attachments/818720617951264789/1304015727740588043/gear_hb_rifle_x_ca.png?ex=685a70c8&is=68591f48&hm=aff78e8da6c69c8b8aa9373d9fb2b9262417989ffe9bea65d9553eb4906f39aa&=&format=webp&quality=lossless&width=922&height=461) | .300Blackout | Medium | .300BLK Suppressor, Modern Scopes, Bipod | High | Fine weapon control |
 | MX Carbine | ![](https://i.imgur.com/1Ho62nB.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Strong weapon control, -2% muzzle velocity |
 | MX Rifle | ![](https://i.imgur.com/VYnUkCb.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
 | MX SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/a/a4/Arma3-render-mxblack.png/revision/latest/scale-to-width-down/250?cb=20191019041539) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
