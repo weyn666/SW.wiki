@@ -91,6 +91,7 @@
 | Winchester 1866 | ![](https://i.imgur.com/PMaWnXQ.png) | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | +11% muzzle velocity |
 | Winchester 1866 Collector | ![](https://i.imgur.com/YoqFi1J.png) | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control, +14% muzzle velocity |
 | Winchester 1886 Short | ![](https://i.imgur.com/ZBx5STH.png) | .45-70 | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control |
+| Henry Big Boy Steel | ![](https://media.discordapp.net/attachments/1377668447260901576/1386754774418067456/gear_henry_rifle_x_ca.png?ex=685adb86&is=68598a06&hm=3df334452d2d2a82400da28c312f63a7c28d6190dfaa6ed412e9b00ef2f78904&=&format=webp&quality=lossless&width=461&height=230) | .44Magnum | Medium | - | Medium | +3% muzzle velocity |
 | SKS |![](https://i.imgur.com/1c4vExf.png) | 7.62x39 | Medium | PSO Scopes | High | - |
 | Marlin 337 CMR | ![](https://i.imgur.com/bdffmDe.png) | .30-06 | Medium | Hunting Suppressor, Modern Scopes, Bipod | Medium | +18% muzzle velocity |
 | Lee Enfield Old | ![](https://i.imgur.com/XA6nHEX.png) | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | -8% muzzle velocity |
@@ -122,9 +123,12 @@
 | AKS-74U | ![](https://i.imgur.com/ltnUQM4.png) | 5.45x39 | Low | PBS Suppressor | High | Low precision, -11% muzzle velocity |
 | AK-74 | ![](https://i.imgur.com/z5RMBHA.png) | 5.45x39 | Low | PBS Suppressor, PSO Scopes | High | Low precision |
 | AK-107 | ![](https://i.imgur.com/MuL7x7M.png) | 5.45x39 | Low | PBS Suppressor, Modern Scopes, Rifle Ghillie | Very High | Strong weapon control, Medium precision, +2% muzzle velocity |
+| AK-105 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386755371187834930/gear_AK101_rifle_x_ca.png?ex=685adc15&is=68598a95&hm=b553e8a066cb35376f6019d67c8ac35fd0e21de97063ed2355b12aa718211c7c&=&format=webp&quality=lossless&width=461&height=230) | 5.45x39 | Low | PBS Suppressor, Modern Scopes | High | - |
+| AK-101 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386755371187834930/gear_AK101_rifle_x_ca.png?ex=685adc15&is=68598a95&hm=b553e8a066cb35376f6019d67c8ac35fd0e21de97063ed2355b12aa718211c7c&=&format=webp&quality=lossless&width=461&height=230) | 5.56x45 | Low | 5.56 Suppressor, Modern Scopes | High | - |
 | AKM | ![](https://media.discordapp.net/attachments/818720617951264789/1304031754754986024/gear_arifle_akm_x_ca.png?ex=685a7fb6&is=68592e36&hm=ae6786f31da0d081b45234e4850efc822a92169d84bb7da03b464d7a0deb2696&=&format=webp&quality=lossless&width=922&height=461) | 7.62x39 | Medium | Modern Scopes | Medium | Increased weapon control |
 | VZ.58 | ![](https://i.imgur.com/iIF1hXd.png) | 7.62x39 | Medium | PSO Scopes | Medium | - |
 | VZ.58 RIS | ![](https://i.imgur.com/kTOS11V.png) | 7.62x39 | Medium | Modern Scopes, Bipod, Rifle Ghillie | Medium | Fine weapon control, +2% muzzle velocity |
+| AK-103 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386755350803386508/gear_AK103_rifle_x_ca.png?ex=685adc10&is=68598a90&hm=2b4cbf450cd2c17b78a0802d3dba21b21e4b2a5a9579c04a77b9e56772eea011&=&format=webp&quality=lossless&width=461&height=230) | 7.62x39 | Medium | TGP-C Suppressor, Modern Scopes | Medium | - |
 | AK-15/GL | ![](https://static.wikia.nocookie.net/armedassault/images/5/57/Arma3-render-ak12glblack.png/revision/latest/scale-to-width-down/300?cb=20191006080718) | 7.62x39 | Medium | TGP-C Suppressor, Modern Scopes | Medium | Increased weapon control |
 | AR15 | ![](https://i.imgur.com/O1CJ13Z.png) | 5.56x45 | Low | Bipod | Medium | -4% muzzle velocity |
 | M16A2 | ![](https://i.imgur.com/O1CJ13Z.png) | 5.56x45 | Low | Bipod | Medium | - |
