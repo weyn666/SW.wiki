@@ -30,7 +30,7 @@
 ## Melee
 | Name | UI | Damage | |
 | :---: | :---: | :---: | :---: | 
-| Club |![](https://i.imgur.com/ZN0BE7T.png) | High |
+| Barbed Club |![](https://i.imgur.com/ZN0BE7T.png) | High |
 | Crowbar |![](https://i.imgur.com/P4S9SVY.png) | Medium |
 | Hatchet |![](https://i.imgur.com/y0OOpOM.png) | Very High | Can be used for chop wood piles |
 | Sledgehammer | ![](https://i.imgur.com/xCVUq5D.png) | High |
