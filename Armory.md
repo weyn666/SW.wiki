@@ -6,7 +6,7 @@
 | [Secondary](https://github.com/weyn666/SW/wiki/Armory#secondary-weapons) |
 | [SMG](https://github.com/weyn666/SW/wiki/Armory#smg) |
 | [Shotguns](https://github.com/weyn666/SW/wiki/Armory#shotguns) |
-| [WW2/Civilian Rifles](https://github.com/weyn666/SW/wiki/Armory#ww2civilian-weapons) |
+| [WW2, Civilian Rifles](https://github.com/weyn666/SW/wiki/Armory#ww2civilian-weapons) |
 | [Assault Rifles](https://github.com/weyn666/SW/wiki/Armory#assault-rifles) |
 | [Machineguns](https://github.com/weyn666/SW/wiki/Armory#machineguns) |
 | [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Armory#enhanced-battle-rifles) |
@@ -85,7 +85,7 @@
 
 ***
 
-## WW2/Civilian Weapons
+## WW2, Civilian Weapons
 | Name | UI | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Winchester 1866 | ![](https://i.imgur.com/PMaWnXQ.png) | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | +11% muzzle velocity |
