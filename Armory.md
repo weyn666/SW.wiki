@@ -82,6 +82,7 @@
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Lupara DB (Secondary) |![](https://i.imgur.com/7hGgBvh.png) | .12 Gauge | High | No Attachment Support | Medium | - |
 | Remington 870 |![](https://i.imgur.com/qRkrEvW.png) | .12 Gauge | High | No Attachment Support | Low | - |
+| Kozlice 12G |![](https://media.discordapp.net/attachments/1377668447260901576/1386760144322560120/gear_HunterShotgun_01_X_CA.png?ex=685ae087&is=68598f07&hm=253cc4992442b3aa807bc823c3ccd1045b4d4424580dbc8a67739fb44b76769a&=&format=webp&quality=lossless&width=461&height=230) | .12 Gauge | High | No Attachment Support | Medium | Double Shot |
 | M4 Benelli Super 90 |![](https://i.imgur.com/5ZgaSGU.png) | .12 Gauge | High | CQ Collimators | Medium | - |
 | AA-12 |![](https://i.imgur.com/pwmriH9.png) | .12 Gauge | Low | No Attachment Support | Very High | Fine weapon stability |
 
