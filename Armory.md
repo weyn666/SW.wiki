@@ -150,8 +150,7 @@
 | FN F2000 GL/SpecOps | ![](https://i.imgur.com/XsRuD3P.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes | Very High | Fine weapon control, -3% muzzle velocity |
 | Tavor TRG-21/GL | ![](https://i.imgur.com/xMht9iw.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Flashlight | High | Strong weapon control |
 | Mk.16 SCAR-L | ![](https://i.imgur.com/9edpP71.png) | 5.56x45 | Very Low | 5.56 Suppressors, Modern Scopes, Bipod | Very High | Medium precision+, Strong weapon control |
-| Mk.18 SA-C19 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386764060250345622/gear_mk18_rifle_x_ca.png?ex=685ae42c&is=685992ac&hm=eec4d689a0660b7a2551f4f08e29f56e4f0c2f1a0d484941b6453ab91330e791&=&format=webp&quality=lossless&width=922&height=461
-) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Foregrip, Flashlight | Very High | Good ergonomics |
+| Mk.18 SA-C19 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386764060250345622/gear_mk18_rifle_x_ca.png?ex=685ae42c&is=685992ac&hm=eec4d689a0660b7a2551f4f08e29f56e4f0c2f1a0d484941b6453ab91330e791&=&format=webp&quality=lossless&width=922&height=461) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Foregrip, Flashlight | Very High | Good ergonomics |
 | ACR | ![](https://i.imgur.com/AAFbn7P.png) | 5.56x45 | Extreme Low | 5.56 Suppressors, Modern Scopes | Extreme | +5% muzzle velocity, Extreme weapon control |
 | HK416/GL | ![](https://static.wikia.nocookie.net/armedassault/images/c/c3/Arma3-render-spar16sblack.png/revision/latest/scale-to-width-down/250?cb=20191026134257) | 5.56x45 | Extreme Low | 5.56 Suppressors, Modern Scopes | Extreme | Strong weapon control |
 | M4 300 | ![](https://i.imgur.com/l323gvH.png) | .300Blackout | Medium | .300BLK Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight | High | - |
