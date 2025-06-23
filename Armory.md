@@ -136,6 +136,7 @@
 | AK-15/GL | ![](https://static.wikia.nocookie.net/armedassault/images/5/57/Arma3-render-ak12glblack.png/revision/latest/scale-to-width-down/300?cb=20191006080718) | 7.62x39 | Medium | TGP-C Suppressor, Modern Scopes | Medium | Increased weapon control |
 | AR15 | ![](https://i.imgur.com/O1CJ13Z.png) | 5.56x45 | Low | 5.56 Suppressor, Bipod | Medium | -4% muzzle velocity |
 | M16A2 | ![](https://i.imgur.com/O1CJ13Z.png) | 5.56x45 | Low | 5.56 Suppressor, Bipod | Medium | - |
+| KH-2002 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386762908263776287/gear_Khaybar_X_CA.png?ex=685ae31a&is=6859919a&hm=66c8b59559bcaa600f0b393d4914887d41374da429b4e41ce2ea5681d3e0b6e8&=&format=webp&quality=lossless&width=922&height=461) | 5.56x45 | Low | 5.56 Suppressor | High | -6% muzzle velocity |
 | M4 Carbine | ![](https://i.imgur.com/hcWIsXv.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Flashlight | Very High | -8% muzzle velocity |
 | M4A1 Carbine | ![](https://i.imgur.com/RzcQyiq.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Foregrip, Flashlight | High | -3% muzzle velocity |
 | HK G36C | ![](https://i.imgur.com/NyHRtRM.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Flashlight | High | Fine weapon control |
