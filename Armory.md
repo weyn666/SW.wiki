@@ -30,9 +30,11 @@
 ## Melee
 | Name | UI | Damage | |
 | :---: | :---: | :---: | :---: | 
+| Club |![](https://media.discordapp.net/attachments/1377668447260901576/1386759020076990574/gear_club2_rifle_x_ca.png?ex=685adf7b&is=68598dfb&hm=1f81a8663030717a64af1dedaf2691c57d4ce0ebb7307f3fcdfd1888d9042acb&=&format=webp&quality=lossless&width=461&height=230) | High |
 | Barbed Club |![](https://i.imgur.com/ZN0BE7T.png) | High |
 | Crowbar |![](https://i.imgur.com/P4S9SVY.png) | Medium |
 | Hatchet |![](https://i.imgur.com/y0OOpOM.png) | Very High | Can be used for chop wood piles |
+| Fire Axe |![](https://media.discordapp.net/attachments/1377668447260901576/1386759285173653524/gear_fireaxe_x_CA.png?ex=685adfba&is=68598e3a&hm=609d345237bd333ba497244a2f04a715394793c3c014a17cb1e9641aa9af708a&=&format=webp&quality=lossless&width=230&height=230) | Very High | Can be used for chop wood piles |
 | Sledgehammer | ![](https://i.imgur.com/xCVUq5D.png) | High |
 | Modified Sledgehammer |![](https://i.imgur.com/xCVUq5D.png) | High |
 | Katana |![](https://i.imgur.com/HOjJPSa.png) | Very High | Can be used for chop wood piles |
