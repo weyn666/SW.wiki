@@ -204,11 +204,13 @@
 ## Sniper Rifles
 | Name | UI | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Remington Grendel | ![](https://i.imgur.com/nBBmFvY.png) | 6.5 | Low | Modern Scopes, Bipod, Rifle Ghillie | Low | Integrated Suppressor, A-class precision, Strong weapon control, +12% muzzle velocity |
+| Remington Grendel | ![](https://i.imgur.com/nBBmFvY.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, Strong weapon control, +10% muzzle velocity |
+| Remington Grendel SD | ![](https://i.imgur.com/nBBmFvY.png) | 6.5 | Low | Modern Scopes, Bipod, Rifle Ghillie | Low | Integrated Suppressor, A-class precision, Strong weapon control, +8% muzzle velocity |
 | Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +6% muzzle velocity |
 | DVL-10 Saboteur | ![](https://i.imgur.com/WExh3P0.png) | 7.62x51 | Low | Modern Scopes, Bipod | Low | Integrated Suppressor, Medium precision, Increased weapon stability |
 | M24A1 | ![](https://i.imgur.com/K34U7Gz.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +12% muzzle velocity |
 | CZ-750 | ![](https://i.imgur.com/lxkHctY.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Very high precision, +8% muzzle velocity |
+| S&T Motiv K-14 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386749561556439163/gear_k14_rifle_x_ca.png?ex=685ad6ac&is=6859852c&hm=80d9b475b339e53e6b4088a112dc8fd62086e5e255c8020526bff1caf5dc66a2&=&format=webp&quality=lossless&width=922&height=461) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +10% muzzle velocity |
 | USMC M40A5 | ![](https://i.imgur.com/oj6NEK4.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +14% muzzle velocity |
 | L96A1 | ![](https://i.imgur.com/meMexLs.png) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +10% muzzle velocity |
 | SV-98M | ![](https://i.imgur.com/rIOiTc7.png) | 7.62x54 | Low | Rotor43 Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +7% muzzle velocity |
