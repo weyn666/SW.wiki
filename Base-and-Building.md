@@ -1,36 +1,31 @@
 # **Lock your own base**
 
-Houses available to be locked as havens. All houses can be reinforced 8 times. All can be raided and destroyed.
-There are more than 30 types of houses on different maps which can be locked as havens.
-You can have only one haven. To create one, you have to find appropriate type of building and enter it. Once inside, open your inventory and use "**Blueprint Haven Locking Kit**". After that you have to place a free chest anywhere inside your new haven. More objects could be build inside via blueprints which you can find all across the map.
+There are over 30 types of houses available to be locked as a haven.
+
+* You will receive one chest immediately after you lock your haven.
+* Your haven will instantly gain one level of reinforcement.
+* All havens can be reinforced up to 8 levels.
+* All of them can be raided.
+* You can have only one active haven.
+
+To create a haven, you need to find an appropriate type of building (this is not difficult at all).
+Once inside, open your inventory and double-click on the "Blueprint Haven Locking Kit", after that, set your password and place your free chest anywhere inside.
+
+Additional objects can be built inside using the crafting menu in your inventory (Haven Objects category).
 
 ## **Base Raiding**
-**You need to destroy all levels of reinforcement to complete a haven raid.**
-Theoretically, it's possible to destroy all levels of haven reinforcement in one game session but this is quite difficult.. To destroy a haven, you can use various vehicles (which should be fully fueled) or crafted explosives available to the Outlaw class. An AT mine, Rambo bolts, or GL grenades can also be effective. The effectiveness of a vehicle explosion is determined by the capacity of the fuel tank, the larger the fuel tank, the bigger and more powerful damage from explosion will be. Fuel trucks and heavy military vehicles are suitable for this purpose, but you can also achieve the same result with a large number of civilian vehicles.
+**There are no specific rules or limitations on how you can do this, just avoid using bugs.**
 
-**You’ve made several big explosions, but the haven is still looks okay and closed?**
-It's possible that this haven has several levels of reinforcement. You can tell this by the fact that the house immediately restores its original shape, whole. To destroy the house, you need to continue attacking it until it is completely destroyed. At that point, its shape will no longer return to its original form. 
+You need to destroy all levels of reinforcement and the haven itself to complete the raid and receive your reward.
+If the haven information shows it has 0 reinforcements, it doesn’t mean you’ve completed the raid; it only means you’ve destroyed the reinforcement levels, not the haven itself.
+A haven can be destroyed in one session or over multiple sessions. (It does not restore reinforcement levels on its own; only the owner can do that.)
 
-**So we destroyed the haven, and it should show us the loot inside, but it's empty. What should we do?**
-After destroying the haven, some crates may have been destroyed by explosions, while others will be given to you as a reward. There is a ~50% chance of some crates exploding. However, we recommend checking the haven again after a server restart, as some crates may load in after.
+For raiding a haven, you can use:
+* Various vehicles, but their fuel tank must be completely full! The larger the vehicle’s fuel tank, the greater the impact.
+* C4 – the most useful item for raiding (requires approximately 2-3 to remove one level of reinforcement).
+* Outlaw IED – can also be used during a raid, but its effectiveness is half that of C4.
+* Rambo bolts, grenades, and underbarrel grenades are not effective during a raid!
 
-**We recommend reinforcing your havens. Having an unprotected haven or have only one level of protection can be very risky.**
+There is approximately a 50% chance that some storages may be destroyed during the raid.
 
-***
-
-![](https://steamuserimages-a.akamaihd.net/ugc/1839156124554700992/8DB3C4F561324F41821DDC6F1740D811D64F131A/)
-
-**In the D.A.Y. mod there is the possibility to build various types of storages. The total limit on the servers goes up to 14 storages for each player, including both indoor and outdoor storage containers, all of them you can find in craft menu (there is craft menu button in your inventory)**
-
-**Caches, crates or stashes, safes that are created exclusively outside your haven**:
-* **Military Crate**
-* **Military Cache**
-* **Secret Stash**
-* **Camp Tent**
-
-**Storages that are exclusively installed inside your haven**:
-* **Chest**
-* **Gun Cabinet**
-* **Iron Safe**
-
-_Scavengers build more capacious crates, caches or storage units of any type._
+After completing the raid, the house should collapse, leaving only ruins, among which you will find all haven storages that survived the raid.
