@@ -125,7 +125,7 @@
 | AKM | ![](https://media.discordapp.net/attachments/818720617951264789/1304031754754986024/gear_arifle_akm_x_ca.png?ex=685a7fb6&is=68592e36&hm=ae6786f31da0d081b45234e4850efc822a92169d84bb7da03b464d7a0deb2696&=&format=webp&quality=lossless&width=922&height=461) | 7.62x39 | Medium | Modern Scopes | Medium | Increased weapon control |
 | VZ.58 | ![](https://i.imgur.com/iIF1hXd.png) | 7.62x39 | Medium | PSO Scopes | Medium | - |
 | VZ.58 RIS | ![](https://i.imgur.com/kTOS11V.png) | 7.62x39 | Medium | Modern Scopes, Bipod, Rifle Ghillie | Medium | Fine weapon control, +2% muzzle velocity |
-| AK-12 SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/5/57/Arma3-render-ak12glblack.png/revision/latest/scale-to-width-down/300?cb=20191006080718) | 7.62x39 | Medium | Multicaliber Suppressor, Modern Scopes | Medium | Increased weapon control |
+| AK-15/GL | ![](https://static.wikia.nocookie.net/armedassault/images/5/57/Arma3-render-ak12glblack.png/revision/latest/scale-to-width-down/300?cb=20191006080718) | 7.62x39 | Medium | TGP-C Suppressor, Modern Scopes | Medium | Increased weapon control |
 | M16 | ![](https://i.imgur.com/O1CJ13Z.png) | 5.56x45 | Low | Bipod | Medium | -4% muzzle velocity |
 | M16A2 | ![](https://i.imgur.com/O1CJ13Z.png) | 5.56x45 | Low | Bipod | Medium | - |
 | M4 Carbine | ![](https://i.imgur.com/hcWIsXv.png) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes, Bipod, Flashlight | Very High | -8% muzzle velocity |
