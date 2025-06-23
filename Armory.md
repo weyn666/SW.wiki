@@ -202,6 +202,7 @@
 | M25 White Feather | ![](https://i.imgur.com/WCBnvrL.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, +4% muzzle velocity |
 | SR-25 | ![](https://i.imgur.com/pKA0MML.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +4% muzzle velocity |
 | M110 SASS | ![](https://i.imgur.com/EU5hMT9.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +5% muzzle velocity |
+| Remington RSASS | ![](https://media.discordapp.net/attachments/1377668447260901576/1386761358305136690/gear_rsass_rifle_x_ca.png?ex=685ae1a8&is=68599028&hm=590add02f2973034ef89eaf6260e683d0064978974a87584c580620eab3033ad&=&format=webp&quality=lossless&width=461&height=230) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +5% muzzle velocity |
 | SVD | ![](https://i.imgur.com/5DEZbgS.png) | 7.62x54 | Medium | Rotor43 Suppressor, PSO Scopes, Bipod, Rifle Ghillie | High | High precision, +2% muzzle velocity |
 | SVDM | ![](https://i.imgur.com/ZDingJO.png) | 7.62x54 | Low | Rotor43 Suppressor, Modern Scopes, Rifle Ghillie | High | A-class precision, +4% muzzle velocity |
 | Mk.18 Mod 1 Mjolnir | ![](https://imgur.com/I5zkD4I.png) | .300Win | High | QThunder Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | A-class precision, +6% muzzle velocity |
