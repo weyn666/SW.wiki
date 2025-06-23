@@ -92,7 +92,7 @@
 | Winchester 1866 Collector | ![](https://i.imgur.com/YoqFi1J.png) | .45ACP | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control, +14% muzzle velocity |
 | Winchester 1886 Short | ![](https://i.imgur.com/ZBx5STH.png) | .45-70 | Low | WeaverK4, Unertl8x, Unertl32x Scopes, Bipod | Medium | Fine weapon control |
 | SKS |![](https://i.imgur.com/1c4vExf.png) | 7.62x39 | Medium | PSO Scopes | High | - |
-| Marlin 337 CMR | ![](https://i.imgur.com/bdffmDe.png) | .30-06 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod | Medium | +18% muzzle velocity |
+| Marlin 337 CMR | ![](https://i.imgur.com/bdffmDe.png) | .30-06 | Medium | Hunting Suppressor, Modern Scopes, Bipod | Medium | +18% muzzle velocity |
 | Lee Enfield Old | ![](https://i.imgur.com/XA6nHEX.png) | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | -8% muzzle velocity |
 | Lee Enfield Collector | ![](https://i.imgur.com/Jh5My5u.png) | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | High precision |
 | Kar98k | ![](https://i.imgur.com/Xe2Bh2p.png) | 7.92x57Mauser | Medium | Hunting Suppressor, WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | - |
@@ -109,9 +109,9 @@
 | Remington Model 300 | ![](https://i.imgur.com/aLCvmou.png) | .300Blackout | Low | .300BLK Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +8% muzzle velocity |
 | Old CZ-550 | ![](https://i.imgur.com/Wu6up7M.png) | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | - |
 | CZ-MC550 | ![](https://i.imgur.com/HRcGlWV.png) | .30-06 | Medium | Hunting Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | - |
-| Winchester 70 | ![](https://i.imgur.com/15ebggm.png) | .30-06 | Medium | Hunting Suppressor, Multicaliber Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | A-class precision, Fine weapon control, +8% muzzle velocity |
-| Winchester 70 Super Grade | ![](https://i.imgur.com/fRopz0P.png) | .300Winmag | High | Hunting Suppressor, Multicaliber Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Strong weapon stability, +9% muzzle velocity |
-| CZ-HA550 Hunter | ![](https://i.imgur.com/m15L8Kj.png) | .300Winmag | Medium | Hunting Suppressor, Multicaliber Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +7% muzzle velocity |
+| Winchester 70 | ![](https://i.imgur.com/15ebggm.png) | .30-06 | Medium | Hunting Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | A-class precision, Fine weapon control, +8% muzzle velocity |
+| Winchester 70 Super Grade | ![](https://i.imgur.com/fRopz0P.png) | .300Winmag | High | Hunting Suppressor, QThunder Suppressor, Muzzle Brake, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Strong weapon stability, +9% muzzle velocity |
+| CZ-HA550 Hunter | ![](https://i.imgur.com/m15L8Kj.png) | .300Winmag | Medium | Hunting Suppressor, QThunder Suppressor, MRT, WeaverK4, Unertl8x, Unertl32x, VX2, VX3 Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +7% muzzle velocity |
 
 
 ***
@@ -148,9 +148,9 @@
 | MX SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/a/a4/Arma3-render-mxblack.png/revision/latest/scale-to-width-down/250?cb=20191019041539) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight, Bipod | High | Fine weapon control |
 | MX GL Rifle | ![](https://i.imgur.com/qqCV8g5.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Flashlight | High | Fine weapon control |
 | Type 115 | ![](https://static.wikia.nocookie.net/armedassault/images/1/1b/Arma3-render-type115black.png/revision/latest?cb=20191004201518) | 6.5 | Low | 6.5 Suppressor, Modern Scopes| Very High | High fire ratio, Underbarrel .50BW |
-| ArmaLite AR-10 | ![](https://i.imgur.com/KvWldqH.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | Medium precision, +6% muzzle velocity |
-| FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | 7.62x51 | High | Multicaliber Suppressor, Bipod | High | - |
-| HK G3A3 | ![](https://media.discordapp.net/attachments/818720617951264789/1303654716781363250/gear_hkg3_rifle_x_ca.png?ex=685a7211&is=68592091&hm=821e076560bcea33a9d4f8ba80df0ba96f6a323d0a4de60f66a0026e8f0abdd0&=&format=webp&quality=lossless&width=922&height=461) | 7.62x51 | High | Multicaliber Suppressor, Modern Scopes | High | - |
+| ArmaLite AR-10 | ![](https://i.imgur.com/KvWldqH.png) | 7.62x51 | High | Bipod | High | Medium precision, +6% muzzle velocity |
+| FN FAL | ![](https://i.imgur.com/rSd9MYY.png) | 7.62x51 | High | Surefire Suppressor, Bipod | High | - |
+| HK G3A3 | ![](https://media.discordapp.net/attachments/818720617951264789/1303654716781363250/gear_hkg3_rifle_x_ca.png?ex=685a7211&is=68592091&hm=821e076560bcea33a9d4f8ba80df0ba96f6a323d0a4de60f66a0026e8f0abdd0&=&format=webp&quality=lossless&width=922&height=461) | 7.62x51 | High | Surefire Suppressor, Modern Scopes | High | - |
 
 
 ***
@@ -170,11 +170,11 @@
 ## Enhanced Battle Rifles
 | Name | UI | Ammunition | Recoil | Attachments | Fire Rate | Stats |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| FNFAL MOD OSW | ![](https://media.discordapp.net/attachments/1377668447260901576/1386747273140240484/gear_flm_rifle_x_ca.png?ex=685ad48a&is=6859830a&hm=3abf30c67a11da093fe76dbc51caeb4b8a1b21bc0e50d8aa54644cdf403ebfa3&=&format=webp&quality=lossless&width=461&height=230) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision |
-| Mk14 EBR | ![](https://i.imgur.com/FFiOJY9.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium precision |
-| HK417 | ![](https://static.wikia.nocookie.net/armedassault/images/8/8b/Arma3-render-spar17khaki.png/revision/latest/scale-to-width-down/300?cb=20191006092802) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod | High | Medium precision |
-| FN-SCAR Heavy | ![](https://i.imgur.com/qY2m262.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | High | Medium precision, +5% muzzle velocity |
-| AR-10M EBR | ![](https://i.imgur.com/5rgJfGj.png) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision |
+| FNFAL MOD OSW | ![](https://media.discordapp.net/attachments/1377668447260901576/1386747273140240484/gear_flm_rifle_x_ca.png?ex=685ad48a&is=6859830a&hm=3abf30c67a11da093fe76dbc51caeb4b8a1b21bc0e50d8aa54644cdf403ebfa3&=&format=webp&quality=lossless&width=461&height=230) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision |
+| Mk14 EBR | ![](https://i.imgur.com/FFiOJY9.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod | High | Medium precision |
+| HK417 | ![](https://static.wikia.nocookie.net/armedassault/images/8/8b/Arma3-render-spar17khaki.png/revision/latest/scale-to-width-down/300?cb=20191006092802) | 7.62x51 | Low | Surefire Suppressor, Modern Scopes, Bipod | High | Medium precision |
+| FN-SCAR Heavy | ![](https://i.imgur.com/qY2m262.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Foregrip, Flashlight, Rifle Ghillie | High | Medium precision, +5% muzzle velocity |
+| AR-10M EBR | ![](https://i.imgur.com/5rgJfGj.png) | 7.62x51 | Low | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision |
 
 ***
 
@@ -187,16 +187,16 @@
 | QBU-88 | ![](https://static.wikia.nocookie.net/armedassault/images/9/92/Arma3-render-cmr76black.png/revision/latest/scale-to-width-down/1000?cb=20191006090259) | 5.56x45 | Low | 5.56 Suppressors, Modern Scopes| High | High precision, Fine weapon control, +8% muzzle velocity |
 | MX Marksman | ![](https://i.imgur.com/ZgnEPVD.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
 | MXM SpecOps | ![](https://static.wikia.nocookie.net/armedassault/images/4/43/Arma3-render-mxmblack.png/revision/latest/scale-to-width-down/250?cb=20191019041630) | 6.5x39 | Low | 6.5 Suppressor, Modern Scopes, Bipod | High | High precision, +4% muzzle velocity |
-| M14 DMR | ![](https://i.imgur.com/kwPIPBT.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision, +1% muzzle velocity |
-| M14 RIS DMR | ![](https://i.imgur.com/kwPIPBT.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, Fine weapon stability, +1% muzzle velocity |
-| G36 DMR | ![](https://i.imgur.com/H9jG8YD.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision, High fire rate |
-| M21 Super Match | ![](https://i.imgur.com/BQmASkJ.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, +3% muzzle velocity |
-| M25 White Feather | ![](https://i.imgur.com/WCBnvrL.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, +4% muzzle velocity |
-| SR-25 | ![](https://i.imgur.com/pKA0MML.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +4% muzzle velocity |
-| M110 SASS | ![](https://i.imgur.com/EU5hMT9.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +5% muzzle velocity |
+| M14 DMR | ![](https://i.imgur.com/kwPIPBT.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium precision, +1% muzzle velocity |
+| M14 RIS DMR | ![](https://i.imgur.com/kwPIPBT.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | Medium+ precision, Fine weapon stability, +1% muzzle velocity |
+| G36 DMR | ![](https://i.imgur.com/H9jG8YD.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Foregrip, Rifle Ghillie | Very High | Medium precision, High fire rate |
+| M21 Super Match | ![](https://i.imgur.com/BQmASkJ.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, +3% muzzle velocity |
+| M25 White Feather | ![](https://i.imgur.com/WCBnvrL.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | High precision, +4% muzzle velocity |
+| SR-25 | ![](https://i.imgur.com/pKA0MML.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +4% muzzle velocity |
+| M110 SASS | ![](https://i.imgur.com/EU5hMT9.png) | 7.62x51 | Medium | Surefire Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Medium | A-class precision, +5% muzzle velocity |
 | SVD | ![](https://i.imgur.com/5DEZbgS.png) | 7.62x54 | Medium | Rotor43 Suppressor, PSO Scopes, Bipod, Rifle Ghillie | High | High precision, +2% muzzle velocity |
 | SVDM | ![](https://i.imgur.com/ZDingJO.png) | 7.62x54 | Low | Rotor43 Suppressor, Modern Scopes, Rifle Ghillie | High | A-class precision, +4% muzzle velocity |
-| Mk18 Mod 1 Mjolnir | ![](https://imgur.com/I5zkD4I.png) | .300Win | High | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | A-class precision, +6% muzzle velocity |
+| Mk18 Mod 1 Mjolnir | ![](https://imgur.com/I5zkD4I.png) | .300Win | High | QThunder Suppressor, Modern Scopes, Bipod, Rifle Ghillie | High | A-class precision, +6% muzzle velocity |
 | SVDK | ![](https://i.imgur.com/AXdPWGp.png) | 9.3x64 | High | Modern Scopes, Bipod, Rifle Ghillie | High | Armor penetration, Medium precision |
 
 ***
@@ -206,17 +206,17 @@
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Remington Grendel | ![](https://i.imgur.com/nBBmFvY.png) | 6.5 | Low | 6.5 Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, Strong weapon control, +10% muzzle velocity |
 | Remington Grendel SD | ![](https://i.imgur.com/nBBmFvY.png) | 6.5 | Low | Modern Scopes, Bipod, Rifle Ghillie | Low | Integrated Suppressor, A-class precision, Strong weapon control, +8% muzzle velocity |
-| Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +6% muzzle velocity |
+| Remington 700 | ![](https://i.imgur.com/0pmmVLt.png) | 7.62x51 | Low | Surefire Suppressor, Thunder Beast Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +6% muzzle velocity |
 | DVL-10 Saboteur | ![](https://i.imgur.com/WExh3P0.png) | 7.62x51 | Low | Modern Scopes, Bipod | Low | Integrated Suppressor, Medium precision, Increased weapon stability |
-| M24A1 | ![](https://i.imgur.com/K34U7Gz.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +12% muzzle velocity |
-| CZ-750 | ![](https://i.imgur.com/lxkHctY.png) | 7.62x51 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Very high precision, +8% muzzle velocity |
-| S&T Motiv K-14 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386749561556439163/gear_k14_rifle_x_ca.png?ex=685ad6ac&is=6859852c&hm=80d9b475b339e53e6b4088a112dc8fd62086e5e255c8020526bff1caf5dc66a2&=&format=webp&quality=lossless&width=922&height=461) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +10% muzzle velocity |
-| USMC M40A5 | ![](https://i.imgur.com/oj6NEK4.png) | 7.62x51 | Low | Multicaliber Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +14% muzzle velocity |
-| L96A1 | ![](https://i.imgur.com/meMexLs.png) | 7.62x51 | Low | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +10% muzzle velocity |
+| M24A1 | ![](https://i.imgur.com/K34U7Gz.png) | 7.62x51 | Low | Surefire Suppressor, Thunder Beast Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +12% muzzle velocity |
+| CZ-750 | ![](https://i.imgur.com/lxkHctY.png) | 7.62x51 | Medium | Surefire Suppressor, Thunder Beast Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Very high precision, +8% muzzle velocity |
+| S&T Motiv K-14 | ![](https://media.discordapp.net/attachments/1377668447260901576/1386749561556439163/gear_k14_rifle_x_ca.png?ex=685ad6ac&is=6859852c&hm=80d9b475b339e53e6b4088a112dc8fd62086e5e255c8020526bff1caf5dc66a2&=&format=webp&quality=lossless&width=922&height=461) | 7.62x51 | Low | Surefire Suppressor, Thunder Beast Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +10% muzzle velocity |
+| USMC M40A5 | ![](https://i.imgur.com/oj6NEK4.png) | 7.62x51 | Low | Surefire Suppressor, Thunder Beast Suppressor, Muzzle Brake, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +14% muzzle velocity |
+| L96A1 | ![](https://i.imgur.com/meMexLs.png) | 7.62x51 | Low | Surefire Suppressor, Thunder Beast Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +10% muzzle velocity |
 | SV-98M | ![](https://i.imgur.com/rIOiTc7.png) | 7.62x54 | Low | Rotor43 Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | A-class precision, +7% muzzle velocity |
-| M24A2 SpecOps | ![](https://i.imgur.com/1OzAkOn.png) | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
-| FN Ballista | ![](https://i.imgur.com/cjW0K2D.png) | .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
-| Barrett Mk22 MRAD | ![](https://i.imgur.com/NE8HgYi.png) | 7.62x51, .300Winmag | Medium | Multicaliber Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Multicaliber Support, Extreme precision, +7% muzzle velocity |
+| M24A2 SpecOps | ![](https://i.imgur.com/1OzAkOn.png) | .300Winmag | Medium | QThunder Suppressor, Thunder Beast Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
+| FN Ballista | ![](https://i.imgur.com/cjW0K2D.png) | .300Winmag | Medium | QThunder Suppressor, Thunder Beast Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, +12% muzzle velocity |
+| Barrett Mk22 MRAD | ![](https://i.imgur.com/NE8HgYi.png) | 7.62x51, .300Winmag | Medium | QThunder/Surefire Suppressor, Thunder Beast Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Multicaliber Support, Extreme precision, +7% muzzle velocity |
 | Barrett M98B | ![](https://i.imgur.com/E3Augx5.png) | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
 | Haenel RS-9 | ![](https://media.discordapp.net/attachments/818720617951264789/1304032502968483906/gear_haenel_rifle_x_ca.png?ex=685a8068&is=68592ee8&hm=8b68ad0fcefb21577a85fa6d7365d21c74c3bdbb4b34fc3c7c0a41e5b94fdba8&=&format=webp&quality=lossless&width=922&height=461) | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration, +8% muzzle velocity |
 | Artic Warfare Super Magnum | ![](https://media.discordapp.net/attachments/818720617951264789/1304032788227297321/gear_AWSM_rifle_x_ca.png?ex=685a80ac&is=68592f2c&hm=9212c8347002416c608bdd455fdb7a0eaa3b80edaae6bda7aa678bf0817b2890&=&format=webp&quality=lossless&width=461&height=230) | .338Lapua Magnum | High | .338Tactical Suppressor, Modern Scopes, Bipod, Rifle Ghillie | Low | Extreme precision, Armor penetration |
