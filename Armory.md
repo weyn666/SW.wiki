@@ -48,7 +48,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Makarov PM |![](https://i.imgur.com/nh7OV3u.png) | 9mm Makarov | Low | No Attachment Support | 
 | Glock 17 |![](https://i.imgur.com/8P9h5pO.png) | 9x19mm | Low | 9mm Suppressors | 
-| Glock 18 |![](https://i.imgur.com/3OLk3jw.png) | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors | 
+| Glock 18 |![](https://i.imgur.com/3OLk3jw.png) | 9x19mm | Low (Medium in FullAuto) | MRD Collimator, 9mm Suppressors | 
 | Beretta M9 |![](https://i.imgur.com/6F9Aa50.png) | 9x19mm | Low | 9mm Suppressors | 
 | Sig Sauer P220 |![](https://i.imgur.com/Q6o2XqB.png) | 9x19mm | Low | 9mm Suppressors | 
 | Beretta M9Tac |![](https://i.imgur.com/iTvK5EY.png)  | 9x19mm | Low (Medium in FullAuto) | 9mm Suppressors, Pistol Flashlight | 
