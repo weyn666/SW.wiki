@@ -95,7 +95,7 @@
 | Marlin 337 CMR | ![](https://i.imgur.com/bdffmDe.png) | .30-06 | Medium | Multicaliber Suppressor, Modern Scopes, Bipod | Medium | +18% muzzle velocity |
 | Lee Enfield Old | ![](https://i.imgur.com/XA6nHEX.png) | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | -8% muzzle velocity |
 | Lee Enfield Collector | ![](https://i.imgur.com/Jh5My5u.png) | .303British | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Medium | High precision |
-| Kar98k | ![](https://i.imgur.com/Xe2Bh2p.png) | 7.92x57Mauser | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | - |
+| Kar98k | ![](https://i.imgur.com/Xe2Bh2p.png) | 7.92x57Mauser | Medium | Hunting Suppressor, WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | - |
 | Springfield M1903 | ![](https://i.imgur.com/TEiPeFn.png) | .30-06 | Medium | WeaverK4, ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | Low | High precision |
 | M1 Garand | ![](https://i.imgur.com/uwPndE5.png) | .30-06 | Medium | ZeissZF42, Unertl8x, Unertl32x Scopes, Bipod, Rifle Ghillie | High | - |
 | SVT-40 | ![](https://i.imgur.com/PaeyFOi.png) | 7.62x54 | Medium | PSO Scopes, Bipod, Rifle Ghillie | High | - |
