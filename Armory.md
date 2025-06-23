@@ -6,7 +6,7 @@
 | [Secondary](https://github.com/weyn666/SW/wiki/Armory#secondary-weapons) |
 | [SMG](https://github.com/weyn666/SW/wiki/Armory#smg) |
 | [Shotguns](https://github.com/weyn666/SW/wiki/Armory#shotguns) |
-| [WW2, Civilian Rifles](https://github.com/weyn666/SW/wiki/Armory#ww2civilian-weapons) |
+| [WW2, Civilian Rifles](https://github.com/weyn666/SW/wiki/Armory#ww2-civilian-weapons) |
 | [Assault Rifles](https://github.com/weyn666/SW/wiki/Armory#assault-rifles) |
 | [Machineguns](https://github.com/weyn666/SW/wiki/Armory#machineguns) |
 | [Enhanced Battle Rifles](https://github.com/weyn666/SW/wiki/Armory#enhanced-battle-rifles) |
