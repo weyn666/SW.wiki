@@ -2,4 +2,4 @@
 ***
 **Death Around You** is a major A3 multiplayer modification set in post-apocalyptic setting with challenging PVP+PVE gameplay and overhaul of arma mechanics and visuals.
 
-![https://discord.com/gekeuht](https://support.discord.com/hc/user_images/fBEuvpvxwAX3_rh2KTUj1Q.png)
+![https://support.discord.com/hc/user_images/fBEuvpvxwAX3_rh2KTUj1Q.png](https://discord.com/gekeuht)
