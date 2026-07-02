@@ -207,7 +207,7 @@ The Stalkers are represented by a single class:
 ***
 
 ### 🠖 Hunter
-![](https://i.imgur.com/wwHZSKU.jpg)
+![](https://cdn.discordapp.com/attachments/1242078611608043563/1522052259041644594/hunter.jpg?ex=6a471120&is=6a45bfa0&hm=bac1bff40233cd51a8ca2dad0a8b56afc4c9fad3b2d9f2f3e76acc0ff4e55798)
 
 **The Hunters** - free for all class. Known for their ruthless and psychopathic tendencies. These biggest killers in the apocalyptic world are indifferent to how others feel or think about them and they are driven solely by the desire for violence and bloodshed. It's a rare moment to find Hunters in a group due to their merciless attitude toward all classes, even to other Hunters. They have no values or ideals. Hunters have increased movement speed and higher regeneration when consuming human meat. Additionally, they can hear the heartbeat of other players within a certain radius while under the influence of consuming human meat.
 
